@@ -40,6 +40,7 @@ h1{font-size:23px;margin:0;letter-spacing:-.4px}
   font-weight:600;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted)}
 .badge.sim{border-color:rgba(255,159,67,.4);color:#ffbe7a;background:rgba(255,159,67,.08)}
 .badge.ok{border-color:rgba(49,208,170,.4);color:#5fe0c0;background:rgba(49,208,170,.08)}
+.badge.live{border-color:rgba(49,208,170,.55);color:#7ff0d4;background:rgba(49,208,170,.14)}
 .kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}
 .kpi{background:linear-gradient(180deg,var(--panel),var(--bg-2));border:1px solid var(--line);
   border-radius:var(--radius);padding:14px 15px;box-shadow:var(--shadow)}

@@ -1,5 +1,14 @@
 # RoadGuard AI
 
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen?style=flat-square)](https://roadguard-ai-ggnt.onrender.com)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat-square)](LICENSE)
+[![Tests](https://img.shields.io/badge/tests-53%20passing-brightgreen?style=flat-square)](tests/test_roadguard.py)
+[![Python](https://img.shields.io/badge/python-3.11-blue?style=flat-square)](requirements.txt)
+
+**Live demo: <https://roadguard-ai-ggnt.onrender.com>** - the whole app, running on a free
+instance. It sleeps when idle, so the first request can take up to a minute to wake it. It runs
+with no SAP key, so the SAP order read shows the mock; everything else is the real build.
+
 Road risk intelligence for SAP maintenance planning, on the **national Egyptian road
 network**. RoadGuard scores every road segment, explains why with numbers it can point at,
 plans the set of maintenance orders that removes the most risk under a budget and crew
@@ -9,15 +18,15 @@ Execution feeds back so the risk model and each intervention's measured effect a
 Built from the SAP internship concept deck ("AI agent x SAP: from road risk intelligence to
 SAP action").
 
-**What this is evidenced to do, and what it is not.** On a simulated ground truth whose hidden
-component is known, the ranking recovers **89% of the achievable ordering** (Spearman 0.738 against
-a ceiling of 0.833; 95% CI on the share 0.865-0.905) and orders the network better than the current
-practice rule (0.738 against 0.529). It is **not** evidenced to beat that rule on the top-25 list
-(0.213 against 0.240, intervals overlapping), and the pre-specified external check against CAPMAS
-named corridors **failed at its primary endpoint** (6 of 25, lift 1.98, p = 0.094) while passing at
-50 and 100. Two further asset types were built and **support no claim**: rail, and street flooding,
-where two pre-registered tests came back flat. The priority index is a maintenance priority, not an
-accident probability, and the plan built on it is a prioritisation rather than a forecast.
+> **What this is evidenced to do, and what it is not.** On a simulated ground truth whose hidden
+> component is known, the ranking recovers **89% of the achievable ordering** (Spearman 0.738 against
+> a ceiling of 0.833; 95% CI on the share 0.865-0.905) and orders the network better than the current
+> practice rule (0.738 against 0.529). It is **not** evidenced to beat that rule on the top-25 list
+> (0.213 against 0.240, intervals overlapping), and the pre-specified external check against CAPMAS
+> named corridors **failed at its primary endpoint** (6 of 25, lift 1.98, p = 0.094) while passing at
+> 50 and 100. Two further asset types were built and **support no claim**: rail, and street flooding,
+> where two pre-registered tests came back flat. The priority index is a maintenance priority, not an
+> accident probability, and the plan built on it is a prioritisation rather than a forecast.
 
 > **Mixed real and simulated data, labelled per field.** Road geometry, highway class, names,
 > lane counts, speed limits, surface and lighting tags come from OpenStreetMap where OSM
@@ -459,9 +468,17 @@ the payload or replaced by the template.
 |---|---|
 | ![Vision](docs/screenshots/segment_cv.png) | ![Plan](docs/screenshots/plan.png) |
 
-| SAP orders and approval | Audit trail |
+| SAP orders and approval | Live maintenance orders read from the SAP sandbox |
 |---|---|
-| ![Orders](docs/screenshots/orders.png) | ![Audit](docs/screenshots/audit.png) |
+| ![Orders](docs/screenshots/orders.png) | ![Live SAP orders](docs/screenshots/sap_live_orders.png) |
+
+| Data readiness: what is real, what is missing, what it costs |
+|---|
+| ![Readiness](docs/screenshots/readiness.png) |
+
+| Audit trail |
+|---|
+| ![Audit](docs/screenshots/audit.png) |
 
 | About the data: what is real, what is simulated, licences, limits |
 |---|

@@ -490,6 +490,45 @@ class ODataClientTests(unittest.TestCase):
         self.assertEqual(out["value"][0]["AssetId"], "EG-CAI-RD-0001")
         self.assertTrue(gw.health()["backend"] == "odata")
 
+    def test_api_key_goes_in_the_apikey_header(self):
+        c = self.sap.ODataClient("https://sandbox.api.sap.com", "s4hanacloud/sap/opu/odata/sap/API_MAINTENANCEORDER",
+                                 api_key="K" * 8)
+        self.assertEqual(c.headers["APIKey"], "K" * 8)
+        self.assertNotIn("Authorization", c.headers)
+
+    def test_maintenance_orders_reads_the_real_service_and_compacts_rows(self):
+        body = ('{"d":{"results":[{"MaintenanceOrder":"4000000",'
+                '"MaintenanceOrderDesc":"Mechanical Inspection for Pump",'
+                '"MaintenanceOrderType":"YBA2",'
+                '"MaintOrdBasicStartDate":"/Date(1501027200000)/",'
+                '"MaintOrdBasicEndDate":"/Date(1501113600000)/",'
+                '"MainWorkCenter":"RES-0300"}]}}')
+
+        def fetch(url, headers, timeout=10.0):
+            assert "MaintenanceOrder" in url, url
+            assert headers.get("APIKey") == "k" * 32, headers
+            return 200, body
+
+        client = self.sap.ODataClient("https://sandbox.api.sap.com",
+                                      "s4hanacloud/sap/opu/odata/sap/API_MAINTENANCEORDER",
+                                      api_key="k" * 32, fetch=fetch)
+        out = self.sap.SapGateway(None, client).maintenance_orders(top=1)
+        self.assertEqual(out["backend"], "odata")
+        self.assertEqual(out["entity_set"], "MaintenanceOrder")
+        self.assertEqual(out["value"][0]["order"], "4000000")
+        self.assertEqual(out["value"][0]["start"], "2017-07-26")
+        self.assertEqual(out["value"][0]["work_center"], "RES-0300")
+
+    def test_maintenance_orders_says_why_when_the_service_fails(self):
+        def fetch(url, headers, timeout=10.0):
+            return 401, '{"error":"unauthorized"}'
+
+        client = self.sap.ODataClient("https://sandbox.api.sap.com", "svc", api_key="k", fetch=fetch)
+        out = self.sap.SapGateway(None, client).maintenance_orders()
+        self.assertEqual(out["backend"], "mock")
+        self.assertEqual(out["value"], [])
+        self.assertIn("401", out["reason"])
+
     def test_no_base_url_means_mock_and_says_why(self):
         class Mock:
             @staticmethod

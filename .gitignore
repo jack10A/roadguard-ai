@@ -8,3 +8,7 @@ data/mapillary/
 docs/real_frames/
 data/egy_adm0.geojson
 data/world.json
+.env
+.env.*
+!.env.example
+*.env

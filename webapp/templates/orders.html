@@ -6,7 +6,54 @@
     <h1>{{ t('Maintenance orders') }}</h1>
     <div class="sub">{% if lang == 'ar' %}يقترح RoadGuard مسودات، ويعتمدها مدير الصيانة. الاعتماد يُنشئ الأمر في واجهة SAP التجريبية.{% else %}RoadGuard proposes drafts. A maintenance manager approves. Approval creates the order in the mock SAP API.{% endif %}</div>
   </div>
+  {% if live.backend == 'odata' %}
+  <span class="badge live">{% if lang == 'ar' %}قراءة حقيقية من SAP، والمسودات في المحاكي{% else %}Live read from SAP, drafts in the mock{% endif %}</span>
+  {% else %}
   <span class="badge sim">{{ t('Mock SAP system') }}</span>
+  {% endif %}
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <h2>{% if lang == 'ar' %}أوامر صيانة حقيقية من SAP{% else %}Live maintenance orders from SAP{% endif %}</h2>
+    {% if live.backend == 'odata' %}
+      <span class="badge live">{% if lang == 'ar' %}SAP متصل{% else %}Live SAP sandbox{% endif %}</span>
+    {% else %}
+      <span class="badge sim">{% if lang == 'ar' %}غير متصل{% else %}Not connected{% endif %}</span>
+    {% endif %}
+  </div>
+  <div class="card-body dim" style="font-size:12.5px">
+    {% if lang == 'ar' %}مقروءة من خدمة SAP المهيأة عبر OData. مسودات RoadGuard منفصلة في الأسفل.{% else %}Read from the configured SAP service over OData. RoadGuard's own drafts stay separate, below.{% endif %}
+    {% if live.backend == 'odata' %}
+      <span class="mono" style="font-size:11.5px">{{ live.entity_set }} @ {{ live.service }}</span>
+    {% else %}
+      <span class="mono" style="font-size:11.5px">{{ live.reason }}</span>
+    {% endif %}
+  </div>
+  {% if live.value %}
+  <table>
+    <thead><tr>
+      <th>{% if lang == 'ar' %}الأمر{% else %}Order{% endif %}</th>
+      <th>{% if lang == 'ar' %}الوصف{% else %}Description{% endif %}</th>
+      <th>{% if lang == 'ar' %}النوع{% else %}Type{% endif %}</th>
+      <th>{% if lang == 'ar' %}البداية{% else %}Start{% endif %}</th>
+      <th>{% if lang == 'ar' %}النهاية{% else %}End{% endif %}</th>
+      <th>{% if lang == 'ar' %}مركز العمل{% else %}Work center{% endif %}</th>
+    </tr></thead>
+    <tbody>
+    {% for o in live.value %}
+      <tr>
+        <td class="mono">{{ o.order }}</td>
+        <td>{{ o.description }}</td>
+        <td class="mono">{{ o.type }}</td>
+        <td class="mono dim">{{ o.start }}</td>
+        <td class="mono dim">{{ o.end }}</td>
+        <td class="mono dim">{{ o.work_center }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
 </div>
 
 <div class="card">

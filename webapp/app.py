@@ -411,7 +411,7 @@ def plan_page():
 @app.route("/orders")
 def orders_page():
     return render_template("orders.html", orders=store.list_orders(), kpis=kpis(),
-                           sap_key=SAP_API_KEY)
+                           sap_key=SAP_API_KEY, live=SAP.maintenance_orders(top=8))
 
 
 @app.route("/audit")
@@ -679,6 +679,17 @@ def sap_orders():
     if guard:
         return guard
     return jsonify({"value": [o for o in store.list_orders() if o["status"] == "APPROVED"]})
+
+
+@app.route("/api/sap/live-orders")
+def sap_live_orders():
+    """Read real maintenance orders from the configured SAP service (sandbox).
+
+    Separate from the mock OData surface above on purpose: this one goes out to
+    SAP, and reports which backend answered plus why, so nothing can claim a
+    live connection it does not have.
+    """
+    return jsonify(SAP.maintenance_orders(top=10))
 
 
 @app.route("/healthz")
