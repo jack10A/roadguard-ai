@@ -1,0 +1,118 @@
+{
+ "source": "CAPMAS Annual Bulletin of Car and Train Accidents 2025 (71-21121-2025), figures cited not redistributed",
+ "rail_2025": {
+  "accidents": 170,
+  "deaths": 39,
+  "injured": 139,
+  "serious_accidents": 28,
+  "passengers_millions": 247.9,
+  "deaths_others_liability": 36,
+  "deaths_enr_liability": 3,
+  "person_accident_deaths": 496
+ },
+ "road_2025": {
+  "deaths": 5829,
+  "injured": 84553
+ },
+ "weights": {
+  "rail": {
+   "casualties_per_event": 1.047,
+   "deaths_per_casualty": 0.2191,
+   "deaths_per_event": 0.2294,
+   "cruelty_rate": 21.9
+  },
+  "road": {
+   "deaths_per_casualty": 0.0689,
+   "cruelty_rate": 6.9,
+   "deaths_per_event_by_assumption": {
+    "1.0": 0.0689,
+    "1.4": 0.0965,
+    "2.0": 0.1379
+   }
+  }
+ },
+ "rows": [
+  {
+   "asset": "roads",
+   "scenario": "tight",
+   "egp_per_event": 1011347,
+   "deaths_per_event": 0.0965,
+   "egp_per_death_avoided": {
+    "1.0": 14678476,
+    "1.4": 10480280,
+    "2.0": 7333916
+   },
+   "sensitivity": {
+    "1.0": 14678476,
+    "1.4": 10480280,
+    "2.0": 7333916
+   }
+  },
+  {
+   "asset": "roads",
+   "scenario": "medium",
+   "egp_per_event": 1179849,
+   "deaths_per_event": 0.0965,
+   "egp_per_death_avoided": {
+    "1.0": 17124078,
+    "1.4": 12226415,
+    "2.0": 8555830
+   },
+   "sensitivity": {
+    "1.0": 17124078,
+    "1.4": 12226415,
+    "2.0": 8555830
+   }
+  },
+  {
+   "asset": "roads",
+   "scenario": "loose",
+   "egp_per_event": 1255756,
+   "deaths_per_event": 0.0965,
+   "egp_per_death_avoided": {
+    "1.0": 18225776,
+    "1.4": 13013016,
+    "2.0": 9106280
+   },
+   "sensitivity": {
+    "1.0": 18225776,
+    "1.4": 13013016,
+    "2.0": 9106280
+   }
+  },
+  {
+   "asset": "rail",
+   "scenario": "tight",
+   "egp_per_event": 4047514,
+   "deaths_per_event": 0.2294,
+   "egp_per_death_avoided": {
+    "1.0": 17643915,
+    "1.4": 17643915,
+    "2.0": 17643915
+   }
+  },
+  {
+   "asset": "rail",
+   "scenario": "medium",
+   "egp_per_event": 6535891,
+   "deaths_per_event": 0.2294,
+   "egp_per_death_avoided": {
+    "1.0": 28491242,
+    "1.4": 28491242,
+    "2.0": 28491242
+   }
+  },
+  {
+   "asset": "rail",
+   "scenario": "loose",
+   "egp_per_event": 10469707,
+   "deaths_per_event": 0.2294,
+   "egp_per_death_avoided": {
+    "1.0": 45639525,
+    "1.4": 45639525,
+    "2.0": 45639525
+   }
+  }
+ ],
+ "note": "Deaths per event is the weight. Road casualties per accident is assumed (1.0 / 1.4 / 2.0) because CAPMAS publishes no road accident count."
+}

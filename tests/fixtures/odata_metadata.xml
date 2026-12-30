@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0" xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx">
+  <edmx:DataServices m:DataServiceVersion="2.0" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata">
+    <Schema Namespace="ZROADGUARD_SRV" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+      <EntityType Name="Asset"><Key><PropertyRef Name="AssetId"/></Key><Property Name="AssetId" Type="Edm.String" Nullable="false"/><Property Name="Corridor" Type="Edm.String"/><Property Name="LengthKm" Type="Edm.Decimal"/></EntityType>
+      <EntityType Name="Team"><Key><PropertyRef Name="TeamId"/></Key><Property Name="TeamId" Type="Edm.String" Nullable="false"/></EntityType>
+      <EntityType Name="Material"><Key><PropertyRef Name="MaterialId"/></Key><Property Name="MaterialId" Type="Edm.String" Nullable="false"/></EntityType>
+      <EntityType Name="MaintenanceOrderDraft"><Key><PropertyRef Name="DraftId"/></Key><Property Name="DraftId" Type="Edm.String" Nullable="false"/><Property Name="SegmentId" Type="Edm.String"/></EntityType>
+      <EntityContainer Name="ZROADGUARD_SRV_Entities" m:IsDefaultEntityContainer="true">
+        <EntitySet Name="Assets" EntityType="ZROADGUARD_SRV.Asset"/>
+        <EntitySet Name="Teams" EntityType="ZROADGUARD_SRV.Team"/>
+        <EntitySet Name="Materials" EntityType="ZROADGUARD_SRV.Material"/>
+        <EntitySet Name="MaintenanceOrderDrafts" EntityType="ZROADGUARD_SRV.MaintenanceOrderDraft"/>
+      </EntityContainer>
+    </Schema>
+  </edmx:DataServices>
+</edmx:Edmx>

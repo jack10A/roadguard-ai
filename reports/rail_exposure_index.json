@@ -1,0 +1,93 @@
+{
+ "worldpop_cells_assigned": 183701,
+ "segments_with_population": 3672,
+ "index": {
+  "n": 14,
+  "top_decile_cut": 412,
+  "in_top_decile": 4,
+  "in_top_25": 1,
+  "median_rank": 1274.0,
+  "ranks": [
+   7,
+   46,
+   46,
+   226,
+   456,
+   1046,
+   1274,
+   1274,
+   1308,
+   1378,
+   1708,
+   1708,
+   2025,
+   2757
+  ]
+ },
+ "crossings_x_traffic": {
+  "n": 14,
+  "top_decile_cut": 412,
+  "in_top_decile": 4,
+  "in_top_25": 1,
+  "median_rank": 1097.0,
+  "ranks": [
+   9,
+   57,
+   57,
+   306,
+   456,
+   1039,
+   1097,
+   1097,
+   1935,
+   2551,
+   2745,
+   2745,
+   3348,
+   3609
+  ]
+ },
+ "population_only": {
+  "n": 14,
+  "top_decile_cut": 412,
+  "in_top_decile": 2,
+  "in_top_25": 0,
+  "median_rank": 1046.5,
+  "ranks": [
+   165,
+   221,
+   583,
+   622,
+   622,
+   809,
+   982,
+   1111,
+   1238,
+   1238,
+   2213,
+   2355,
+   2355,
+   2367
+  ]
+ },
+ "regional": {
+  "share": {
+   "Central": 0.269,
+   "East Delta": 0.448,
+   "West Delta": 0.1,
+   "Mid Delta": 0.125,
+   "Mid Region": 0.023,
+   "South": 0.035
+  },
+  "actual": {
+   "Central": 36,
+   "East Delta": 16,
+   "West Delta": 19,
+   "Mid Delta": 41,
+   "Mid Region": 41,
+   "South": 17
+  },
+  "spearman": -0.486,
+  "n_regions": 6
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "source": "CAPMAS Annual Bulletin of Car and Train Accidents 2025 (ref 71-21121-2025, issued 25 Jun 2026); cited, not redistributed",
+ "prespec": "reports/capmas_prespec.md (committed before this run)",
+ "segments": 1999,
+ "hit_segments": 259,
+ "corridors_matched": {
+  "Cairo-Ismailia-Port Said desert": 18,
+  "Cairo ring road": 149,
+  "Cairo-Ismailia agricultural": 8,
+  "Cairo-Alexandria desert": 36,
+  "Cairo-Alexandria agricultural": 35,
+  "Cairo-Fayoum desert": 13
+ },
+ "endpoints": {
+  "k25": {
+   "hits_in_top_k": 6,
+   "share_on_corridors": 0.24,
+   "base_share_by_length": 0.1215,
+   "lift": 1.975,
+   "lift_ci95": [
+    0.988,
+    3.95
+   ],
+   "hyper_p_value": 0.093992,
+   "hyper_p95_count": 7,
+   "significant": false,
+   "primary": true
+  },
+  "k50": {
+   "hits_in_top_k": 13,
+   "share_on_corridors": 0.26,
+   "base_share_by_length": 0.1215,
+   "lift": 2.14,
+   "lift_ci95": [
+    1.317,
+    3.456
+   ],
+   "hyper_p_value": 0.008842,
+   "hyper_p95_count": 12,
+   "significant": true,
+   "primary": false
+  },
+  "k100": {
+   "hits_in_top_k": 29,
+   "share_on_corridors": 0.29,
+   "base_share_by_length": 0.1215,
+   "lift": 2.387,
+   "lift_ci95": [
+    1.646,
+    3.127
+   ],
+   "hyper_p_value": 1e-05,
+   "hyper_p95_count": 20,
+   "significant": true,
+   "primary": false
+  }
+ },
+ "verdict": "falsified: not above the null's 95th percentile",
+ "governorates": {
+  "deaths_per_100k": {
+   "spearman": -0.194,
+   "ci95": [
+    -0.561,
+    0.235
+   ],
+   "n": 27
+  },
+  "deaths_per_100km": {
+   "spearman": 0.538,
+   "ci95": [
+    0.135,
+    0.796
+   ],
+   "n": 27
+  }
+ },
+ "governorate_rows": [
+  {
+   "governorate": "Cairo",
+   "segments": 116,
+   "km": 221.5,
+   "our_mean_risk": 63.0345,
+   "deaths": 779,
+   "deaths_per_100k": 7.47,
+   "deaths_per_100km": 351.72
+  },
+  {
+   "governorate": "Beheira",
+   "segments": 66,
+   "km": 141.4,
+   "our_mean_risk": 41.8561,
+   "deaths": 713,
+   "deaths_per_100k": 10.1,
+   "deaths_per_100km": 504.21
+  },
+  {
+   "governorate": "Dakahlia",
+   "segments": 55,
+   "km": 102.1,
+   "our_mean_risk": 64.7873,
+   "deaths": 421,
+   "deaths_per_100k": 5.86,
+   "deaths_per_100km": 412.43
+  },
+  {
+   "governorate": "Alexandria",
+   "segments": 52,
+   "km": 105.1,
+   "our_mean_risk": 62.1346,
+   "deaths": 365,
+   "deaths_per_100k": 6.48,
+   "deaths_per_100km": 347.39
+  },
+  {
+   "governorate": "Giza",
+   "segments": 176,
+   "km": 384.1,
+   "our_mean_risk": 40.2932,
+   "deaths": 325,
+   "deaths_per_100k": 3.33,
+   "deaths_per_100km": 84.61
+  },
+  {
+   "governorate": "Minya",
+   "segments": 100,
+   "km": 221.8,
+   "our_mean_risk": 51.518,
+   "deaths": 323,
+   "deaths_per_100k": 4.92,
+   "deaths_per_100km": 145.64
+  },
+  {
+   "governorate": "Gharbia",
+   "segments": 16,
+   "km": 27.6,
+   "our_mean_risk": 57.525,
+   "deaths": 297,
+   "deaths_per_100k": 5.36,
+   "deaths_per_100km": 1075.74
+  },
+  {
+   "governorate": "Sharqia",
+   "segments": 70,
+   "km": 137.1,
+   "our_mean_risk": 69.19,
+   "deaths": 294,
+   "deaths_per_100k": 3.63,
+   "deaths_per_100km": 214.4
+  },
+  {
+   "governorate": "Ismailia",
+   "segments": 53,
+   "km": 106.3,
+   "our_mean_risk": 66.4811,
+   "deaths": 271,
+   "deaths_per_100k": 18.17,
+   "deaths_per_100km": 254.9
+  },
+  {
+   "governorate": "Damietta",
+   "segments": 21,
+   "km": 39.2,
+   "our_mean_risk": 75.7143,
+   "deaths": 249,
+   "deaths_per_100k": 15.13,
+   "deaths_per_100km": 635.11
+  },
+  {
+   "governorate": "Qalyubia",
+   "segments": 33,
+   "km": 57.6,
+   "our_mean_risk": 57.7667,
+   "deaths": 238,
+   "deaths_per_100k": 3.8,
+   "deaths_per_100km": 413.36
+  },
+  {
+   "governorate": "Monufia",
+   "segments": 20,
+   "km": 39.3,
+   "our_mean_risk": 68.98,
+   "deaths": 232,
+   "deaths_per_100k": 4.79,
+   "deaths_per_100km": 590.9
+  },
+  {
+   "governorate": "Matrouh",
+   "segments": 179,
+   "km": 404.1,
+   "our_mean_risk": 42.3944,
+   "deaths": 222,
+   "deaths_per_100k": 4.99,
+   "deaths_per_100km": 54.93
+  },
+  {
+   "governorate": "Aswan",
+   "segments": 80,
+   "km": 171.8,
+   "our_mean_risk": 50.005,
+   "deaths": 157,
+   "deaths_per_100k": 9.21,
+   "deaths_per_100km": 91.41
+  },
+  {
+   "governorate": "Beni Suef",
+   "segments": 42,
+   "km": 92.5,
+   "our_mean_risk": 68.8714,
+   "deaths": 131,
+   "deaths_per_100k": 3.53,
+   "deaths_per_100km": 141.59
+  },
+  {
+   "governorate": "Sohag",
+   "segments": 38,
+   "km": 79.1,
+   "our_mean_risk": 53.0658,
+   "deaths": 117,
+   "deaths_per_100k": 1.97,
+   "deaths_per_100km": 147.87
+  },
+  {
+   "governorate": "Asyut",
+   "segments": 52,
+   "km": 99.5,
+   "our_mean_risk": 58.9462,
+   "deaths": 112,
+   "deaths_per_100k": 2.13,
+   "deaths_per_100km": 112.61
+  },
+  {
+   "governorate": "Faiyum",
+   "segments": 24,
+   "km": 55.1,
+   "our_mean_risk": 63.4667,
+   "deaths": 112,
+   "deaths_per_100k": 2.66,
+   "deaths_per_100km": 203.4
+  },
+  {
+   "governorate": "Red Sea",
+   "segments": 196,
+   "km": 427.6,
+   "our_mean_risk": 52.4148,
+   "deaths": 88,
+   "deaths_per_100k": 21.75,
+   "deaths_per_100km": 20.58
+  },
+  {
+   "governorate": "New Valley",
+   "segments": 285,
+   "km": 602.6,
+   "our_mean_risk": 38.0533,
+   "deaths": 71,
+   "deaths_per_100k": 26.76,
+   "deaths_per_100km": 11.78
+  },
+  {
+   "governorate": "Qena",
+   "segments": 43,
+   "km": 84.3,
+   "our_mean_risk": 52.0372,
+   "deaths": 66,
+   "deaths_per_100k": 1.75,
+   "deaths_per_100km": 78.34
+  },
+  {
+   "governorate": "South Sinai",
+   "segments": 86,
+   "km": 180.2,
+   "our_mean_risk": 30.243,
+   "deaths": 63,
+   "deaths_per_100k": 56.25,
+   "deaths_per_100km": 34.96
+  },
+  {
+   "governorate": "Kafr el-Sheikh",
+   "segments": 18,
+   "km": 37.4,
+   "our_mean_risk": 68.0167,
+   "deaths": 54,
+   "deaths_per_100k": 1.42,
+   "deaths_per_100km": 144.54
+  },
+  {
+   "governorate": "Port Said",
+   "segments": 18,
+   "km": 40.6,
+   "our_mean_risk": 71.8333,
+   "deaths": 46,
+   "deaths_per_100k": 5.75,
+   "deaths_per_100km": 113.16
+  },
+  {
+   "governorate": "Suez",
+   "segments": 78,
+   "km": 164.3,
+   "our_mean_risk": 59.7833,
+   "deaths": 35,
+   "deaths_per_100k": 4.33,
+   "deaths_per_100km": 21.31
+  },
+  {
+   "governorate": "North Sinai",
+   "segments": 74,
+   "km": 162.9,
+   "our_mean_risk": 26.827,
+   "deaths": 27,
+   "deaths_per_100k": 5.47,
+   "deaths_per_100km": 16.57
+  },
+  {
+   "governorate": "Luxor",
+   "segments": 8,
+   "km": 14.2,
+   "our_mean_risk": 58.2,
+   "deaths": 21,
+   "deaths_per_100k": 1.45,
+   "deaths_per_100km": 147.8
+  }
+ ]
+}

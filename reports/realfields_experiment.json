@@ -1,0 +1,54 @@
+{
+ "seeds": [
+  20261230,
+  20260101,
+  20260704
+ ],
+ "variants": {
+  "baseline": {
+   "precision@10": 0.3,
+   "precision@25": 0.2133,
+   "precision@50": 0.3533,
+   "ndcg@25": 0.7204,
+   "per_seed_p25": [
+    0.2,
+    0.24,
+    0.2
+   ]
+  },
+  "surface": {
+   "precision@10": 0.2667,
+   "precision@25": 0.24,
+   "precision@50": 0.3533,
+   "ndcg@25": 0.6966,
+   "per_seed_p25": [
+    0.24,
+    0.28,
+    0.2
+   ]
+  },
+  "mapillary": {
+   "precision@10": 0.2667,
+   "precision@25": 0.2267,
+   "precision@50": 0.3267,
+   "ndcg@25": 0.7053,
+   "per_seed_p25": [
+    0.2,
+    0.28,
+    0.2
+   ]
+  },
+  "both": {
+   "precision@10": 0.2667,
+   "precision@25": 0.2267,
+   "precision@50": 0.3267,
+   "ndcg@25": 0.7053,
+   "per_seed_p25": [
+    0.2,
+    0.28,
+    0.2
+   ]
+  }
+ },
+ "realistic_inspection": false
+}

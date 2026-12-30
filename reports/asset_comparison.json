@@ -1,0 +1,74 @@
+{
+ "seed": 20261230,
+ "roads": [
+  {
+   "scenario": "tight",
+   "budget": 30000000,
+   "orders": 25,
+   "spend": 18922300,
+   "model_avoided": 141.93,
+   "true_avoided": 18.71,
+   "network_risk": 2349.3,
+   "egp_per_true_event": 1011347,
+   "true_share_of_risk": 0.796
+  },
+  {
+   "scenario": "medium",
+   "budget": 80000000,
+   "orders": 66,
+   "spend": 50438550,
+   "model_avoided": 314.73,
+   "true_avoided": 42.75,
+   "network_risk": 2349.3,
+   "egp_per_true_event": 1179849,
+   "true_share_of_risk": 1.82
+  },
+  {
+   "scenario": "loose",
+   "budget": 200000000,
+   "orders": 147,
+   "spend": 113419880,
+   "model_avoided": 563.49,
+   "true_avoided": 90.32,
+   "network_risk": 2349.3,
+   "egp_per_true_event": 1255756,
+   "true_share_of_risk": 3.845
+  }
+ ],
+ "rail": [
+  {
+   "scenario": "tight",
+   "budget": 30000000,
+   "orders": 18,
+   "spend": 29951600,
+   "model_avoided": 10.11,
+   "true_avoided": 7.4,
+   "network_risk": 311.4,
+   "egp_per_true_event": 4047514,
+   "true_share_of_risk": 2.376
+  },
+  {
+   "scenario": "medium",
+   "budget": 80000000,
+   "orders": 42,
+   "spend": 79999300,
+   "model_avoided": 16.45,
+   "true_avoided": 12.24,
+   "network_risk": 311.4,
+   "egp_per_true_event": 6535891,
+   "true_share_of_risk": 3.931
+  },
+  {
+   "scenario": "loose",
+   "budget": 200000000,
+   "orders": 89,
+   "spend": 199971400,
+   "model_avoided": 24.0,
+   "true_avoided": 19.1,
+   "network_risk": 311.4,
+   "egp_per_true_event": 10469707,
+   "true_share_of_risk": 6.134
+  }
+ ],
+ "note": "same solver, same constraints, separate simulations; road incidents and train accidents are different events, so compare cost per event avoided, not events"
+}

@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}جاهزية البيانات والخطة المسعّرة - RoadGuard AI{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>جاهزية البيانات، والخطة المسعّرة بأرقام منشورة</h1>
+    <div class="sub">ما يجب أن تحتويه البيانات المفتوحة لكي يعمل هذا النوع من النمذجة، مقيساً على ما احتوته فعلاً في ثلاثة أنواع أصول - والخطة التي تبقى قائمة بعد هذه الاختبارات.</div>
+  </div>
+  <span class="badge sim">دليل، لا تنبؤ</span>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>خمسة اختبارات وما قسناه</h2></div>
+  <table>
+    <thead><tr><th>#</th><th>الاختبار</th><th>العتبة</th><th>ما قسناه</th><th>النتيجة</th></tr></thead>
+    <tbody>
+    {% for t in ready.tests %}
+      <tr>
+        <td class="dim num">{{ t.n }}</td>
+        <td><b>{{ t.test_ar or t.test }}</b></td>
+        <td class="dim">{{ t.threshold_ar or t.threshold }}</td>
+        <td>{{ t.measured_ar or t.measured }}</td>
+        <td>{% if t.pass %}<span class="badge ok">نجاح</span>{% else %}<span class="badge sim">فشل</span>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>ماذا يعني ذلك لكل نوع أصل</h2></div>
+  <table>
+    <thead><tr><th>نوع الأصل</th><th>الحكم</th><th>السبب</th></tr></thead>
+    <tbody>
+    {% for v in ready.verdicts %}
+      <tr>
+        <td><b>{{ v.asset_ar or v.asset }}</b></td>
+        <td><span class="badge {{ 'ok' if v.verdict == 'Ordering claim only' else 'sim' }}">{{ v.verdict_ar or v.verdict }}</span></td>
+        <td class="dim">{{ v.why_ar or v.why }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <div class="card-body">
+    <p class="dim" style="font-size:12.5px">اثنان من ثلاثة أنواع أصول كانا سيُوقفان عند الاختبار الثاني أو الثالث قبل تركيب أي نموذج. العتبات مستمدة من ثلاث حالات في بلد واحد: انضباط بداية، لا أداة مُتحقَّق منها.</p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>الخطة، مسعّرة بأرقام منشورة فقط</h2>
+    <div>
+      {% for b in budgets %}
+        <a class="btn {{ 'primary' if b == chosen else 'ghost' }}" href="/readiness?budget={{ b }}">{{ b }}M EGP</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% if sel %}
+  <div class="card-body">
+    <p class="dim" style="font-size:12.5px">النموذج يحدد <b>أين</b> تذهب الأموال. وما تشتريه مسعّر فقط بتكلفة منشورة لكل وفاة وإصابة جسيمة مُتجنَّبة: تقرير iRAP مصر الفني 2014 (البنك الدولي/GARBLT، AUS17950)، الجدول 17، مذكوراً بجانب كل رقم. ترقيع الرصف وأعمال الصرف لا يوجد لهما رقم منشور يمكن الدفاع عنه، فاستُبعدا من حساب المنفعة ويظهران كغير مُقيَّمين.</p>
+    <div class="kpi-grid" style="grid-template-columns:repeat(4,1fr)">
+      <div class="kpi"><div class="label">المُنفق</div><div class="value">{{ '%.1f'|format(sel.spent_egp/1e6) }}M</div><div class="note">جنيه، أسعار ٢٠١٤</div></div>
+      <div class="kpi"><div class="label">المقاطع</div><div class="value">{{ sel.segments }}</div><div class="note">{{ sel.km }} km</div></div>
+      <div class="kpi"><div class="label">وفيات وإصابات جسيمة مُتجنَّبة</div><div class="value">{{ sel.fsi_avoided_cited }}</div><div class="note">range {{ sel.fsi_avoided_range[0] }}-{{ sel.fsi_avoided_range[1] }}</div></div>
+      <div class="kpi"><div class="label">التكلفة لكل إصابة</div><div class="value">{{ '{:,}'.format(sel.cost_per_fsi_cited_blended) }}</div><div class="note">EGP, blended</div></div>
+    </div>
+    <table>
+      <thead><tr><th>المقطع</th><th>الطريق</th><th>المعالجة</th><th class="num">كم</th><th class="num">التكلفة (جنيه)</th><th class="num">مُتجنَّب</th><th class="num">التكلفة لكل إصابة (منشورة)</th></tr></thead>
+      <tbody>
+      {% for c in sel.top %}
+        <tr>
+          <td class="mono"><a href="/segment/{{ c.segment_id }}">{{ c.segment_id }}</a></td>
+          <td>{{ c.name }}</td>
+          <td>{{ c.treatment }}</td>
+          <td class="num">{{ c.km }}</td>
+          <td class="num">{{ '{:,}'.format(c.cost|int) }}</td>
+          <td class="num">{{ c.fsi_avoided_cited|round(1) }}</td>
+          <td class="num">{{ '{:,}'.format(c.cost_per_fsi_cited) }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="dim" style="font-size:12.5px">مدى المنفعة هو حد النموذج المقيس مطبَّقاً على الخطة: الترتيب يستعيد ٠٫٨٨٥ من الترتيب الممكن (فاصل ٠٫٨٦٥-٠٫٩٠٥)، فالخطة المبنية عليه تبلغ على الأكثر هذه الحصة. الخطة ترتيب أولويات لا تنبؤ بإصابات مُتجنَّبة في مواقع مسمّاة: النموذج مُدلَّل على أنه يرتّب الشبكة أفضل من قاعدة ثابتة (سبيرمان ٠٫٧٣٨ مقابل ٠٫٥٢٩) وغير مُدلَّل على أنه يتفوق عليها في قائمة أعلى ٢٥ (٠٫٢١٣ مقابل ٠٫٢٤٠). وأسعار iRAP أسعار ٢٠١٤ على شبكة مختلفة، دون تعديل تضخم.</p>
+  </div>
+  {% else %}
+  <div class="card-body"><p class="dim">لا مخرجات خطة بعد: شغّل <code>python3 scripts/build_plan.py</code>.</p></div>
+  {% endif %}
+</div>
+{% endblock %}

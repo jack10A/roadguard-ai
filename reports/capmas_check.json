@@ -1,0 +1,282 @@
+{
+ "source": "CAPMAS Annual Bulletin of Car and Train Accidents 2025 (ref 71-21121-2025, issued 25 Jun 2026); figures cited, not redistributed",
+ "governorates": [
+  {
+   "governorate": "Cairo",
+   "segments": 116,
+   "km": 221.5,
+   "our_mean_risk": 57.2259,
+   "capmas_deaths_2025": 779,
+   "deaths_per_100k": 7.5,
+   "deaths_per_100km_network": 351.7
+  },
+  {
+   "governorate": "Beheira",
+   "segments": 66,
+   "km": 141.4,
+   "our_mean_risk": 42.1621,
+   "capmas_deaths_2025": 713,
+   "deaths_per_100k": 10.1,
+   "deaths_per_100km_network": 504.2
+  },
+  {
+   "governorate": "Dakahlia",
+   "segments": 55,
+   "km": 102.1,
+   "our_mean_risk": 61.9473,
+   "capmas_deaths_2025": 421,
+   "deaths_per_100k": 5.9,
+   "deaths_per_100km_network": 412.4
+  },
+  {
+   "governorate": "Alexandria",
+   "segments": 52,
+   "km": 105.1,
+   "our_mean_risk": 56.9346,
+   "capmas_deaths_2025": 365,
+   "deaths_per_100k": 6.5,
+   "deaths_per_100km_network": 347.4
+  },
+  {
+   "governorate": "Giza",
+   "segments": 176,
+   "km": 384.1,
+   "our_mean_risk": 43.8858,
+   "capmas_deaths_2025": 325,
+   "deaths_per_100k": 3.3,
+   "deaths_per_100km_network": 84.6
+  },
+  {
+   "governorate": "Minya",
+   "segments": 100,
+   "km": 221.8,
+   "our_mean_risk": 53.998,
+   "capmas_deaths_2025": 323,
+   "deaths_per_100k": 4.9,
+   "deaths_per_100km_network": 145.6
+  },
+  {
+   "governorate": "Gharbia",
+   "segments": 16,
+   "km": 27.6,
+   "our_mean_risk": 61.9125,
+   "capmas_deaths_2025": 297,
+   "deaths_per_100k": 5.4,
+   "deaths_per_100km_network": 1075.7
+  },
+  {
+   "governorate": "Sharqia",
+   "segments": 70,
+   "km": 137.1,
+   "our_mean_risk": 64.4757,
+   "capmas_deaths_2025": 294,
+   "deaths_per_100k": 3.6,
+   "deaths_per_100km_network": 214.4
+  },
+  {
+   "governorate": "Ismailia",
+   "segments": 53,
+   "km": 106.3,
+   "our_mean_risk": 65.6755,
+   "capmas_deaths_2025": 271,
+   "deaths_per_100k": 18.2,
+   "deaths_per_100km_network": 254.9
+  },
+  {
+   "governorate": "Damietta",
+   "segments": 21,
+   "km": 39.2,
+   "our_mean_risk": 71.2571,
+   "capmas_deaths_2025": 249,
+   "deaths_per_100k": 15.1,
+   "deaths_per_100km_network": 635.1
+  },
+  {
+   "governorate": "Qalyubia",
+   "segments": 33,
+   "km": 57.6,
+   "our_mean_risk": 62.3606,
+   "capmas_deaths_2025": 238,
+   "deaths_per_100k": 3.8,
+   "deaths_per_100km_network": 413.4
+  },
+  {
+   "governorate": "Monufia",
+   "segments": 20,
+   "km": 39.3,
+   "our_mean_risk": 69.59,
+   "capmas_deaths_2025": 232,
+   "deaths_per_100k": 4.8,
+   "deaths_per_100km_network": 590.9
+  },
+  {
+   "governorate": "Matrouh",
+   "segments": 179,
+   "km": 404.1,
+   "our_mean_risk": 41.4201,
+   "capmas_deaths_2025": 222,
+   "deaths_per_100k": 5.0,
+   "deaths_per_100km_network": 54.9
+  },
+  {
+   "governorate": "Aswan",
+   "segments": 80,
+   "km": 171.8,
+   "our_mean_risk": 58.5537,
+   "capmas_deaths_2025": 157,
+   "deaths_per_100k": 9.2,
+   "deaths_per_100km_network": 91.4
+  },
+  {
+   "governorate": "Beni Suef",
+   "segments": 42,
+   "km": 92.5,
+   "our_mean_risk": 59.8762,
+   "capmas_deaths_2025": 131,
+   "deaths_per_100k": 3.5,
+   "deaths_per_100km_network": 141.6
+  },
+  {
+   "governorate": "Sohag",
+   "segments": 38,
+   "km": 79.1,
+   "our_mean_risk": 51.4289,
+   "capmas_deaths_2025": 117,
+   "deaths_per_100k": 2.0,
+   "deaths_per_100km_network": 147.9
+  },
+  {
+   "governorate": "Asyut",
+   "segments": 52,
+   "km": 99.5,
+   "our_mean_risk": 57.0308,
+   "capmas_deaths_2025": 112,
+   "deaths_per_100k": 2.1,
+   "deaths_per_100km_network": 112.6
+  },
+  {
+   "governorate": "Faiyum",
+   "segments": 24,
+   "km": 55.1,
+   "our_mean_risk": 58.55,
+   "capmas_deaths_2025": 112,
+   "deaths_per_100k": 2.7,
+   "deaths_per_100km_network": 203.4
+  },
+  {
+   "governorate": "Red Sea",
+   "segments": 196,
+   "km": 427.6,
+   "our_mean_risk": 49.7362,
+   "capmas_deaths_2025": 88,
+   "deaths_per_100k": 21.7,
+   "deaths_per_100km_network": 20.6
+  },
+  {
+   "governorate": "New Valley",
+   "segments": 285,
+   "km": 602.6,
+   "our_mean_risk": 41.5561,
+   "capmas_deaths_2025": 71,
+   "deaths_per_100k": 26.8,
+   "deaths_per_100km_network": 11.8
+  },
+  {
+   "governorate": "Qena",
+   "segments": 43,
+   "km": 84.3,
+   "our_mean_risk": 50.0093,
+   "capmas_deaths_2025": 66,
+   "deaths_per_100k": 1.8,
+   "deaths_per_100km_network": 78.3
+  },
+  {
+   "governorate": "South Sinai",
+   "segments": 86,
+   "km": 180.2,
+   "our_mean_risk": 31.5395,
+   "capmas_deaths_2025": 63,
+   "deaths_per_100k": 56.2,
+   "deaths_per_100km_network": 35.0
+  },
+  {
+   "governorate": "Kafr el-Sheikh",
+   "segments": 18,
+   "km": 37.4,
+   "our_mean_risk": 72.25,
+   "capmas_deaths_2025": 54,
+   "deaths_per_100k": 1.4,
+   "deaths_per_100km_network": 144.5
+  },
+  {
+   "governorate": "Port Said",
+   "segments": 18,
+   "km": 40.6,
+   "our_mean_risk": 67.6778,
+   "capmas_deaths_2025": 46,
+   "deaths_per_100k": 5.8,
+   "deaths_per_100km_network": 113.2
+  },
+  {
+   "governorate": "Suez",
+   "segments": 78,
+   "km": 164.3,
+   "our_mean_risk": 61.4474,
+   "capmas_deaths_2025": 35,
+   "deaths_per_100k": 4.3,
+   "deaths_per_100km_network": 21.3
+  },
+  {
+   "governorate": "North Sinai",
+   "segments": 74,
+   "km": 162.9,
+   "our_mean_risk": 27.8459,
+   "capmas_deaths_2025": 27,
+   "deaths_per_100k": 5.5,
+   "deaths_per_100km_network": 16.6
+  },
+  {
+   "governorate": "Luxor",
+   "segments": 8,
+   "km": 14.2,
+   "our_mean_risk": 42.7125,
+   "capmas_deaths_2025": 21,
+   "deaths_per_100k": 1.5,
+   "deaths_per_100km_network": 147.8
+  }
+ ],
+ "spearman_mean_risk_vs_deaths_per_100k": -0.137,
+ "spearman_mean_risk_vs_deaths_per_100km": 0.57,
+ "blackspot": {
+  "corridors_matched": {
+   "Cairo ring road": 149,
+   "Cairo-Alexandria agricultural": 35,
+   "Cairo-Ismailia-Port Said desert": 18,
+   "Cairo-Ismailia agricultural": 8,
+   "Cairo-Alexandria desert": 36,
+   "Cairo-Fayoum desert": 13
+  },
+  "segments": 259,
+  "km": 510,
+  "share_of_network": 0.122,
+  "mean_risk_on_blackspots": 67.1,
+  "mean_risk_network": 50.0,
+  "enrichment": {
+   "top25": {
+    "share_on_blackspot_corridors": 0.6,
+    "share_of_network_by_length": 0.122,
+    "lift": 4.94
+   },
+   "top50": {
+    "share_on_blackspot_corridors": 0.42,
+    "share_of_network_by_length": 0.122,
+    "lift": 3.46
+   },
+   "top100": {
+    "share_on_blackspot_corridors": 0.3,
+    "share_of_network_by_length": 0.122,
+    "lift": 2.47
+   }
+  }
+ }
+}

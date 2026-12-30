@@ -1,0 +1,20 @@
+{
+ "n": 60,
+ "counts": {
+  "crossing collision": 36,
+  "derailment": 5,
+  "road vehicle or person struck": 11,
+  "train collision": 4,
+  "other": 3,
+  "fire": 1
+ },
+ "deaths_by_cause": {
+  "crossing collision": 60,
+  "derailment": 35,
+  "road vehicle or person struck": 20,
+  "train collision": 84,
+  "other": 12,
+  "fire": 28
+ },
+ "total_stated_deaths": 239
+}

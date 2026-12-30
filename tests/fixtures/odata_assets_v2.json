@@ -1,0 +1,4 @@
+{"d":{"results":[
+  {"AssetId":"EG-CAI-RD-0001","FunctionalLocation":"CAI-ROAD-0001-0.0","Corridor":"Cairo ring road","LengthKm":"2.1","HighwayClass":"trunk"},
+  {"AssetId":"EG-CAI-RD-0002","FunctionalLocation":"CAI-ROAD-0002-2.1","Corridor":"Cairo-Alexandria desert","LengthKm":"1.8","HighwayClass":"motorway"}
+]}}

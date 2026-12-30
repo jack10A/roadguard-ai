@@ -1,0 +1,29 @@
+{
+ "l2": 3.0,
+ "valid_acc": 0.693,
+ "rdd_test_acc": 0.468,
+ "our_frames": {
+  "0.3": {
+   "threshold": 0.3,
+   "accuracy": 0.177,
+   "recall": 1.0,
+   "precision": 0.168,
+   "balanced": 0.506
+  },
+  "0.5": {
+   "threshold": 0.5,
+   "accuracy": 0.182,
+   "recall": 0.909,
+   "precision": 0.159,
+   "balanced": 0.473
+  },
+  "0.7": {
+   "threshold": 0.7,
+   "accuracy": 0.288,
+   "recall": 0.727,
+   "precision": 0.154,
+   "balanced": 0.464
+  }
+ },
+ "n_frames": 198
+}

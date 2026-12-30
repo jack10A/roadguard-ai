@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Road against rail' if lang != 'ar' else 'الطريق مقابل السكة' }} - RoadGuard AI{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>{{ 'What a pound buys: road against rail' if lang != 'ar' else 'ماذا يشتري الجنيه: الطرق مقابل السكك' }}</h1>
+    <div class="sub">{{ 'One solver, one constraint set, two asset types. Each plan is scored by the model and against that asset type\'s own hidden truth.' if lang != 'ar' else 'مُحلِّل واحد، ونفس القيود، ونوعان من الأصول. كل خطة تُقيَّم بالنموذج وبالحقيقة المخفية لذلك النوع.' }}</div>
+  </div>
+  <span class="badge sim">{{ 'Simulated' if lang != 'ar' else 'محاكاة' }}</span>
+</div>
+
+{% if comparison %}
+<div class="card">
+  <div class="card-head"><h2>{{ 'Cost per event avoided' if lang != 'ar' else 'تكلفة كل حادث تم تجنبه' }}</h2>
+    <span class="dim" style="font-size:12px">seed {{ comparison.seed }}</span></div>
+  <table>
+    <thead><tr>
+      <th>{{ 'Scenario' if lang != 'ar' else 'السيناريو' }}</th>
+      <th>{{ 'Asset' if lang != 'ar' else 'الأصل' }}</th>
+      <th class="num">{{ 'Orders' if lang != 'ar' else 'الأوامر' }}</th>
+      <th class="num">{{ 'Spend (EGP)' if lang != 'ar' else 'الإنفاق (جنيه)' }}</th>
+      <th class="num">{{ 'Avoided (model)' if lang != 'ar' else 'متجنَّب (النموذج)' }}</th>
+      <th class="num">{{ 'Avoided (true)' if lang != 'ar' else 'متجنَّب (الحقيقة)' }}</th>
+      <th class="num">{{ 'EGP per true event' if lang != 'ar' else 'جنيه لكل حادث' }}</th>
+      <th class="num">{{ 'Share of network risk' if lang != 'ar' else 'نسبة من مخاطر الشبكة' }}</th>
+    </tr></thead>
+    <tbody>
+    {% for side, label in [('roads', 'Roads' if lang != 'ar' else 'الطرق'), ('rail', 'Rail' if lang != 'ar' else 'السكك')] %}
+      {% for r in comparison[side] %}
+      <tr>
+        <td>{{ r.scenario }}</td>
+        <td>{{ label }}</td>
+        <td class="num">{{ r.orders }}</td>
+        <td class="num">{{ '{:,.0f}'.format(r.spend) }}</td>
+        <td class="num">{{ '%.1f'|format(r.model_avoided) }}</td>
+        <td class="num">{{ '%.1f'|format(r.true_avoided) }}</td>
+        <td class="num">{{ '{:,.0f}'.format(r.egp_per_true_event) if r.egp_per_true_event else 'n/a' }}</td>
+        <td class="num">{{ '%.2f'|format(r.true_share_of_risk) }}%</td>
+      </tr>
+      {% endfor %}
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+
+{% if severity %}
+<div class="card" style="margin-top:16px">
+  <div class="card-head"><h2>{{ 'With severity weights: cost per statistical death avoided' if lang != 'ar' else 'بأوزان الخطورة: تكلفة كل وفاة إحصائية يتم تجنبها' }}</h2>
+    <span class="dim" style="font-size:12px">CAPMAS 2025</span></div>
+  <table>
+    <thead><tr>
+      <th>{{ 'Asset' if lang != 'ar' else 'الأصل' }}</th>
+      <th class="num">{{ 'Deaths per event' if lang != 'ar' else 'وفيات لكل حادث' }}</th>
+      <th class="num">{{ 'EGP per death avoided (tight)' if lang != 'ar' else 'جنيه لكل وفاة (ضيق)' }}</th>
+      <th class="num">{{ 'EGP per death avoided (medium)' if lang != 'ar' else 'جنيه لكل وفاة (متوسط)' }}</th>
+      <th class="num">{{ 'EGP per death avoided (loose)' if lang != 'ar' else 'جنيه لكل وفاة (واسع)' }}</th>
+    </tr></thead>
+    <tbody>
+    {% for asset, label in [('roads', 'Roads' if lang != 'ar' else 'الطرق'), ('rail', 'Rail' if lang != 'ar' else 'السكك')] %}
+      {% set rs = severity.rows | selectattr('asset', 'equalto', asset) | list %}
+      {% if rs %}
+      <tr>
+        <td>{{ label }}</td>
+        <td class="num">{{ '%.3f'|format(rs[0].deaths_per_event) }}</td>
+        {% for r in rs %}
+        <td class="num">{{ '{:,.0f}'.format(r.egp_per_death_avoided['1.4'] if asset == 'roads' else r.egp_per_death_avoided['1.0']) }}</td>
+        {% endfor %}
+      </tr>
+      {% endif %}
+    {% endfor %}
+    </tbody>
+  </table>
+  <div class="card-body">
+    <p class="dim" style="font-size:13px">{{ 'Weight is CAPMAS 2025 deaths per event: 39 deaths over 170 train accidents for rail; 5,829 deaths over 84,553 injuries for road, with casualties per road accident assumed at 1.4 (CAPMAS publishes no road accident count, so the road row moves between 7.3M and 18.2M EGP across 1.0-2.0). 36 of the 39 rail deaths were in other-party-liability accidents at level crossings, so rail spending at crossings substitutes for road safety spending rather than adding to it.' if lang != 'ar' else 'الوزن هو عدد الوفيات لكل حادث حسب الجهاز المركزي 2025: 39 وفاة على 170 حادث قطار للسكك؛ و5,829 وفاة على 84,553 مصابًا للطرق، مع افتراض 1.4 مصاب لكل حادث طريق (الجهاز لا ينشر عدد حوادث الطرق، فيتحرك صف الطرق بين 7.3 و18.2 مليون جنيه عند 1.0-2.0). 36 من 39 وفاة السكك كانت في حوادث مسئولية الغير عند المزلقانات، أي أن الإنفاق على المزلقانات يحل محل الإنفاق على سلامة الطرق ولا يُضاف إليه.' }}</p>
+  </div>
+</div>
+{% endif %}
+
+<div class="card" style="margin-top:16px">
+  <div class="card-head"><h2>{{ 'How to read it' if lang != 'ar' else 'كيف تقرأها' }}</h2></div>
+  <div class="card-body">
+    <ul class="about-list">
+      <li>{{ 'A road incident and a train accident are different events with different severity, so the two "avoided" columns are not commensurable on their own. The severity card above weights each event by CAPMAS deaths per event; without a value of a statistical life, the defensible comparison is EGP per statistical death avoided.' if lang != 'ar' else 'حادث الطريق وحادث القطار حدثان مختلفان بخطورة مختلفة، لذا العمودان غير قابلين للمقارنة المباشرة بمفردهما. بطاقة الخطورة أعلاه تزن كل حادث بعدد الوفيات لكل حادث حسب الجهاز المركزي؛ وبدون قيمة مالية للحياة، المقارنة الدفاعية هي تكلفة كل وفاة إحصائية يتم تجنبها.' }}</li>
+      <li>{{ 'Both sides are simulated: road incidents from the road generator, train accidents from the rail one. Neither is a real accident record.' if lang != 'ar' else 'الطرفان مُحاكيان: حوادث الطرق من مولّد الطرق، وحوادث القطارات من مولّد السكك. لا أحدهما سجل حوادث حقيقي.' }}</li>
+      <li>{{ 'The rail model\'s external check against CAPMAS is weak (regional rank correlation -0.09), so its cost-per-event is the least trustworthy figure here.' if lang != 'ar' else 'التحقق الخارجي لنموذج السكك مقابل الجهاز المركزي ضعيف (ارتباط الرتب -0.09)، لذا رقم تكلفة الحادث فيه هو الأقل موثوقية.' }}</li>
+    </ul>
+  </div>
+</div>
+{% else %}
+<div class="card"><div class="card-body"><p>{{ 'Run scripts/compare_assets.py to generate the comparison.' if lang != 'ar' else 'شغّل scripts/compare_assets.py لتوليد المقارنة.' }}</p></div></div>
+{% endif %}
+{% endblock %}

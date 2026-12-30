@@ -1,0 +1,275 @@
+{
+ "seed": 20261230,
+ "distinct_segments": 11,
+ "incidents": 20,
+ "placed": 14,
+ "unplaced": 6,
+ "hit_rates": {
+  "top10": {
+   "hits": 0,
+   "distinct_hits": 0,
+   "share_of_incidents": 0.0,
+   "network_share_km": 0.0029,
+   "lift": 0.0
+  },
+  "top25": {
+   "hits": 1,
+   "distinct_hits": 1,
+   "share_of_incidents": 0.071,
+   "network_share_km": 0.008,
+   "lift": 8.95
+  },
+  "top50": {
+   "hits": 1,
+   "distinct_hits": 1,
+   "share_of_incidents": 0.071,
+   "network_share_km": 0.0155,
+   "lift": 4.6
+  },
+  "top100": {
+   "hits": 1,
+   "distinct_hits": 1,
+   "share_of_incidents": 0.071,
+   "network_share_km": 0.0295,
+   "lift": 2.42
+  }
+ },
+ "placed_incidents": [
+  {
+   "date": "2016-09-07",
+   "place_ar": "العياط",
+   "place_en": "Ayyat",
+   "killed": 5,
+   "injured": 27,
+   "cause": "derailment, overspeeding at Kobri El-Bleida",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%AD%D9%88%D8%A7%D8%AF%D8%AB_%D8%B3%D9%83%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1",
+   "station": "العياط",
+   "station_lat": 29.6200582,
+   "station_lon": 31.2557025,
+   "segment_id": "EGR-4098",
+   "distance_km": 0.09,
+   "rank": 2486
+  },
+  {
+   "date": "2017-08-31",
+   "place_ar": "الحضرة",
+   "place_en": "Al-Hadra",
+   "killed": 1,
+   "injured": 2,
+   "cause": "level crossing, car hit by Matrouh train",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%AD%D9%88%D8%A7%D8%AF%D8%AB_%D8%B3%D9%83%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1",
+   "station": "الحضرة",
+   "station_lat": 31.204076,
+   "station_lon": 29.9299316,
+   "segment_id": "EGR-3374",
+   "distance_km": 0.09,
+   "rank": 2154
+  },
+  {
+   "date": "2018-02-28",
+   "place_ar": "كوم حمادة",
+   "place_en": "Kom Hamada",
+   "killed": 12,
+   "injured": 39,
+   "cause": "freight train collided with passenger train, Beheira",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%AD%D9%88%D8%A7%D8%AF%D8%AB_%D8%B3%D9%83%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1",
+   "station": "كوم حمادة",
+   "station_lat": 30.7593783,
+   "station_lon": 30.697802,
+   "segment_id": "EGR-2744",
+   "distance_km": 0.2,
+   "rank": 379
+  },
+  {
+   "date": "2019-02-27",
+   "place_ar": "محطة رمسيس",
+   "place_en": "Ramses Station",
+   "killed": 28,
+   "injured": 52,
+   "cause": "train hit buffer stop and exploded, Cairo",
+   "source": "https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt",
+   "station": "محطة رمسيس",
+   "station_lat": 30.0629785,
+   "station_lon": 31.2460533,
+   "segment_id": "EGR-1737",
+   "distance_km": 0.08,
+   "rank": 621
+  },
+  {
+   "date": "2019-02-27",
+   "place_ar": "مطروح",
+   "place_en": "Matrouh",
+   "killed": 1,
+   "injured": 6,
+   "cause": "level crossing, truck hit on Matrouh-Alexandria line",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%AD%D9%88%D8%A7%D8%AF%D8%AB_%D8%B3%D9%83%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1",
+   "station": "مرسى مطروح",
+   "station_lat": 31.3485785,
+   "station_lon": 27.2443664,
+   "segment_id": "EGR-2037",
+   "distance_km": 0.18,
+   "rank": 3616
+  },
+  {
+   "date": "2021-04-15",
+   "place_ar": "منية القمح",
+   "place_en": "Minya al-Qamh",
+   "killed": 0,
+   "injured": 15,
+   "cause": "derailment, Cairo-Mansoura train, Sharqia",
+   "source": "https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt",
+   "station": "منيا القمح",
+   "station_lat": 30.5146824,
+   "station_lon": 31.34161,
+   "segment_id": "EGR-3293",
+   "distance_km": 0.05,
+   "rank": 455
+  },
+  {
+   "date": "2021-04-27",
+   "place_ar": "الإسماعيلية",
+   "place_en": "Ismailia",
+   "killed": 1,
+   "injured": 3,
+   "cause": "level crossing, brick truck, Suez",
+   "source": "https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt",
+   "station": "الإسماعيلية",
+   "station_lat": 30.5933313,
+   "station_lon": 32.2700587,
+   "segment_id": "EGR-3545",
+   "distance_km": 0.11,
+   "rank": 2787
+  },
+  {
+   "date": "2023-03-07",
+   "place_ar": "قليوب",
+   "place_en": "Qalyub",
+   "killed": 4,
+   "injured": 23,
+   "cause": "train hit end of track at station platform",
+   "source": "https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt",
+   "station": "قليوب",
+   "station_lat": 30.1797847,
+   "station_lon": 31.2254317,
+   "segment_id": "EGR-2935",
+   "distance_km": 0.04,
+   "rank": 3279
+  },
+  {
+   "date": "2024-08-21",
+   "place_ar": "برج العرب",
+   "place_en": "Borg El Arab",
+   "killed": 2,
+   "injured": 0,
+   "cause": "level crossing, truck, Alexandria",
+   "source": "https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt",
+   "station": "برج العرب",
+   "station_lat": 30.8955044,
+   "station_lon": 29.5488069,
+   "segment_id": "EGR-0836",
+   "distance_km": 0.21,
+   "rank": 1894
+  },
+  {
+   "date": "2024-09-14",
+   "place_ar": "الزقازيق",
+   "place_en": "Zagazig",
+   "killed": 4,
+   "injured": 49,
+   "cause": "collision between two passenger trains at block 5",
+   "source": "https://english.ahram.org.eg/NewsContentP/1/531826/Egypt/Three-killed,--injured-after-two-trains-collided-i.aspx",
+   "station": "الزقازيق",
+   "station_lat": 30.5822027,
+   "station_lon": 31.5020111,
+   "segment_id": "EGR-1534",
+   "distance_km": 0.15,
+   "rank": 16
+  },
+  {
+   "date": "2024-10-13",
+   "place_ar": "المنيا",
+   "place_en": "Minya",
+   "killed": 2,
+   "injured": 21,
+   "cause": "collision near Maqousa crossing, two cars into Ibrahimia canal",
+   "source": "https://www.almasryalyoum.com/news/details/3281659",
+   "station": "المنيا",
+   "station_lat": 28.0967978,
+   "station_lon": 30.7534861,
+   "segment_id": "EGR-0920",
+   "distance_km": 0.47,
+   "rank": 3027
+  },
+  {
+   "date": "2025-03-13",
+   "place_ar": "الإسماعيلية",
+   "place_en": "Ismailia",
+   "killed": 8,
+   "injured": 8,
+   "cause": "unauthorised level crossing, train hit minibus",
+   "source": "https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt",
+   "station": "الإسماعيلية",
+   "station_lat": 30.5933313,
+   "station_lon": 32.2700587,
+   "segment_id": "EGR-3545",
+   "distance_km": 0.11,
+   "rank": 2787
+  },
+  {
+   "date": "2025-08-30",
+   "place_ar": "مطروح",
+   "place_en": "Matrouh",
+   "killed": 3,
+   "injured": 94,
+   "cause": "derailment of Matrouh-Cairo passenger train",
+   "source": "https://www.bbc.com/news/articles/c627yqd3zwpo",
+   "station": "مرسى مطروح",
+   "station_lat": 31.3485785,
+   "station_lon": 27.2443664,
+   "segment_id": "EGR-2037",
+   "distance_km": 0.18,
+   "rank": 3616
+  },
+  {
+   "date": "2026-11-08",
+   "place_ar": "العياط",
+   "place_en": "Ayyat",
+   "killed": 7,
+   "injured": 125,
+   "cause": "rear-end collision, Giza-Faiyum train into stationary Cairo-Aswan train",
+   "source": "https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt",
+   "station": "العياط",
+   "station_lat": 29.6200582,
+   "station_lon": 31.2557025,
+   "segment_id": "EGR-4098",
+   "distance_km": 0.09,
+   "rank": 2486
+  }
+ ],
+ "unplaced_incidents": [
+  {
+   "date": "2016-01-31",
+   "place": "Giza"
+  },
+  {
+   "date": "2017-08-11",
+   "place": "Khorshid"
+  },
+  {
+   "date": "2021-03-26",
+   "place": "Tahta"
+  },
+  {
+   "date": "2021-04-18",
+   "place": "Toukh"
+  },
+  {
+   "date": "2022-06-17",
+   "place": "Mallawi"
+  },
+  {
+   "date": "2022-06-23",
+   "place": "El-Bostan"
+  }
+ ]
+}

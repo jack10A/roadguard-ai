@@ -1,0 +1,80 @@
+{
+ "tiles_needed": 157,
+ "tiles_present": 157,
+ "tiles_gb_on_disk": 35.7,
+ "index": {
+  "seconds": 0.2,
+  "tiles_indexed": 0,
+  "tiles_cached": 157,
+  "frames": 142470
+ },
+ "join": {
+  "segments_with_frames": 227,
+  "frames_indexed": 142470,
+  "frames_picked": 680
+ },
+ "extract": {
+  "seconds": 5.2,
+  "frames_written": 665,
+  "tars_read": 136,
+  "gb_read": 25.9
+ },
+ "classify": {
+  "seconds": 18.6,
+  "frames_classified": 665
+ },
+ "observation": {
+  "segments": 227,
+  "disk_mb_frames": 130.5
+ },
+ "purged_gb": 35.7,
+ "eval": {
+  "coverage": {
+   "segments": 227,
+   "of_segments": 1999,
+   "share_segments": 0.1136,
+   "km": 470.4,
+   "share_km": 0.112
+  },
+  "deployed_no_cv_feed": {
+   "p10": 0.5,
+   "p25": 0.4,
+   "p50": 0.56
+  },
+  "real_cv_fallback_role": {
+   "p10": 0.5,
+   "p25": 0.4,
+   "p50": 0.56
+  },
+  "covered_segments_where_fallback_applies": 9,
+  "real_cv_as_primary_condition": {
+   "p10": 0.4,
+   "p25": 0.28,
+   "p50": 0.54
+  },
+  "pavement_class_counts": {
+   "GOOD": 196,
+   "DEGRADED": 31
+  },
+  "lighting_counts": {
+   "LIT": 186,
+   "UNLIT": 41
+  },
+  "frames_per_segment": {
+   "mean": 3.32,
+   "min": 2,
+   "max": 7
+  },
+  "capture_years": {
+   "2015": 7,
+   "2017": 8,
+   "2018": 49,
+   "2020": 22,
+   "2021": 93,
+   "2022": 41,
+   "2023": 4,
+   "2024": 3
+  }
+ },
+ "seconds_total": 28.0
+}

@@ -1,0 +1,305 @@
+{% extends "base.html" %}
+{% block title %}About - RoadGuard AI{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>About this prototype</h1>
+    <div class="sub">What is real, what is simulated, where the data comes from, what the numbers mean and what they cannot support.</div>
+  </div>
+  <span class="badge sim">Read this before the numbers</span>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>In one paragraph</h2></div>
+  <div class="card-body">
+    <p>RoadGuard AI is a decision-support prototype built for an SAP internship project. The
+    pipeline is real: a risk model fitted to outcomes, a constrained maintenance planner, a mock
+    SAP order flow with an approval step and a hash-chained audit trail, and an explanation layer
+    whose every number is checked against the score before it is shown.</p>
+    <p><strong>The road network is real. The incidents, road condition, costs, crews and
+    maintenance history are simulated.</strong> Nothing here connects to a real SAP system, and no
+    figure in this app describes a real Egyptian road. The priority index is a percentile of
+    predicted risk inside this simulated network: it is a maintenance priority, not an accident
+    probability.</p>
+    <p><strong>The same engine now runs on railways as a second asset type</strong> (4,128 segments,
+    6,494 km), to show that the method transfers beyond roads. The rail network geometry, the
+    national train frequency and the CAPMAS accident counts are real; the rail incident process,
+    costs and crews are simulated, and unlike the road side the rail ranking has no demonstrated
+    predictive validity: four exposure definitions, four negatives. The rail card below sets out
+    exactly which is which.</p>
+    <p>Every field carries a provenance label, and the interface says which is which wherever a
+    number appears.</p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>Inputs: real or simulated, source and licence</h2>
+    <span class="dim" style="font-size:12px">{{ kpis.segments }} segments &middot; {{ kpis.km }} km</span></div>
+  <table>
+    <thead><tr><th>Input</th><th>Status</th><th>Source</th><th>Licence</th><th class="num">Coverage</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Road geometry, class, name, lanes, speed, surface tag, lit tag, bridges</td>
+        <td><span class="pill APPROVED">Real</span></td>
+        <td>OpenStreetMap, via Overpass</td>
+        <td>ODbL 1.0, &copy; OpenStreetMap contributors</td>
+        <td class="num">100% geometry; speed 39%, lanes 50%, surface 54%, lit 2%</td>
+      </tr>
+      <tr>
+        <td>Traffic volume (AADT) and truck share</td>
+        <td><span class="pill APPROVED">Real</span> on 105 segments</td>
+        <td>Transport for Cairo 2024 traffic counts, joined by exact <span class="mono">osm_way_id</span>; the counted value is the segment's true AADT, and the model sees a +/-5% observation of it</td>
+        <td>Open data (Transport for Cairo)</td>
+        <td class="num">5.3%</td>
+      </tr>
+      <tr>
+        <td>Street-level imagery, and the pavement and lighting class derived from it</td>
+        <td><span class="pill MEDIUM">Real imagery, model class</span></td>
+        <td>Mapillary, contributor frames; classifier trained on 576 hand-labelled Egyptian frames</td>
+        <td>CC BY-SA 4.0, contributors named per frame</td>
+        <td class="num">11.4% of segments, 470 km</td>
+      </tr>
+      <tr>
+        <td>Incidents, latent pavement condition, maintenance costs, crew capacity, weather, the historical manager's decisions</td>
+        <td><span class="pill REJECTED">Simulated</span></td>
+        <td>Generator in <span class="mono">roadguard/sim.py</span> with hidden per-region coefficients and an unobservable per-segment effect</td>
+        <td>n/a</td>
+        <td class="num">0% real</td>
+      </tr>
+      <tr>
+        <td>External crash statistics, used only as a check</td>
+        <td><span class="pill APPROVED">Real</span>, never shipped</td>
+        <td>CAPMAS Annual Bulletin of Car and Train Accidents 2025, ref 71-21121-2025</td>
+        <td>Cited with attribution; no table redistributed</td>
+        <td class="num">6 black-spot roads, 259 segments</td>
+      </tr>
+      <tr>
+        <td>Star rating</td>
+        <td><span class="pill MEDIUM">Our own</span></td>
+        <td>iRAP Star Rating Score structure applied to current OSM attributes</td>
+        <td>Methodology cited; not a certified iRAP rating</td>
+        <td class="num">100% of segments</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>Rail: the second asset type, and what is real in it</h2>
+    <span class="dim" style="font-size:12px">{{ kpis.rail_segments or 4128 }} segments &middot; {{ kpis.rail_km or 6494 }} km</span></div>
+  <table>
+    <thead><tr><th>Input</th><th>Status</th><th>Source</th><th>Licence</th><th class="num">Coverage</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Rail geometry, stations, level crossings</td>
+        <td><span class="pill APPROVED">Real</span></td>
+        <td>OpenStreetMap, via Overpass</td>
+        <td>ODbL 1.0, &copy; OpenStreetMap contributors</td>
+        <td class="num">4,128 segments, 6,494 km, 724 stations, 4,670 tagged crossings</td>
+      </tr>
+      <tr>
+        <td>Rail line attributes: gauge, electrification, track count, line speed</td>
+        <td><span class="pill MEDIUM">Real, mostly missing</span></td>
+        <td>OpenStreetMap tags</td>
+        <td>ODbL 1.0</td>
+        <td class="num">gauge 75%, electrified 65%, tracks 4%, maxspeed 2%</td>
+      </tr>
+      <tr>
+        <td>Train frequency</td>
+        <td><span class="pill MEDIUM">Real national total, modelled split</span></td>
+        <td>894 daily trips (ENR chairman, Dostor, 3 Mar 2024); ~900 trains/day (transport ministry via Daily News Egypt, 2026); 9,570 km network and 705 stations (EBRD, 2024)</td>
+        <td>Cited, not redistributed</td>
+        <td class="num">national only; no open split by line or district</td>
+      </tr>
+      <tr>
+        <td>Train accidents by ENR region, 2025</td>
+        <td><span class="pill APPROVED">Real</span>, never shipped</td>
+        <td>CAPMAS Annual Bulletin of Car and Train Accidents 2025, table 30</td>
+        <td>Cited with attribution; no table redistributed</td>
+        <td class="num">6 regions, 170 accidents, 39 deaths</td>
+      </tr>
+      <tr>
+        <td>Individual rail accidents with a location</td>
+        <td><span class="pill MEDIUM">Real, news subset</span></td>
+        <td>20 accidents 2016-2026 from the Wikipedia accident lists and the reporting they cite</td>
+        <td>Facts cited with source URL per incident</td>
+        <td class="num">14 placeable at a station; news over-reports fatal events</td>
+      </tr>
+      <tr>
+        <td>Rail incident process, effects, costs, crew capacity</td>
+        <td><span class="pill REJECTED">Simulated</span></td>
+        <td>Generator in <span class="mono">roadguard/rail.py</span>, same structure as the road generator</td>
+        <td>n/a</td>
+        <td class="num">0% real</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="card-body">
+    <p class="dim" style="font-size:13px">What the rail side does not have: a demonstrated predictive claim. Four exposure definitions, four negatives against CAPMAS 2025 regional counts - OSM track-km -0.49, the real 894 daily trips split by tags -0.60, real per-station timetables from 649 stations -0.14, and the same timetables with segments assigned by ENR's own published area labels -0.26. Against 14 placeable real accidents, 1 falls in the top 25 segments. Correcting our region boundaries to ENR's own areas was worth doing - our latitude heuristic gave Cairo 2,185 km against ENR's 1,038 - and it still does not rescue the ranking. The simulated-truth test passes (precision at 25 of 0.587) because the model reproduces its own generator, which is not evidence about Egypt. A plain exposure index built from level crossings, road traffic and WorldPop population beside the line was tested against 44 located accidents from Arabic news archives: at a shortlist of 100 segments it puts 3 real accident sites where chance gives 1, and at a shortlist of 25 it puts none. Crossings carry no weight in the fitted model while population does, and once accidents are weighted by deaths only 4% of the severity weight lands in the top decile. Real accidents do sit closer to level crossings than random points (median 2.1 km against 3.6 km), so the mechanism is real; the locator is not. Tightening the accident locations - 22 placed at a named crossing, 19 at a village, 43 of 60 placeable at all - did not improve the ranking, which rules out measurement error as the explanation. Of the 23 accident reports that name a crossing and can be located, only 8 have an OSM crossing within 500 m, so the crossings themselves are largely unmapped: that, not the model, is why a crossing-level analysis stops here. Rail's honest claim is that the engine generalises across asset types and the method transfers - not that its ranking works. Rail's death toll is also mostly a road-user problem: 36 of 39 rail deaths in 2025 were at level crossings and other third-party accidents.</p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>What the evaluation shows, and how far it goes</h2></div>
+  <div class="card-body">
+    {% if eval_numbers %}
+    <p>Scored against a hidden six-month future that no model saw, averaged over
+    {{ eval_numbers.seeds }} simulation seeds of {{ eval_numbers.n_segments }} segments each.
+    95% intervals below come from {{ eval_numbers.n_boot }} segment-level bootstrap resamples
+    in every seed. With {{ eval_numbers.n_segments }} segments and a 25-item list, precision
+    intervals are wide and overlapping; the rank correlations are not.</p>
+    <table style="margin:10px 0">
+      <thead><tr><th>Ranking</th><th class="num">precision@10</th><th class="num">precision@25</th></tr></thead>
+      <tbody>
+        <tr><td>Current practice (manager heuristic)</td><td class="num">{{ '%.3f'|format(eval_numbers.manager_p10) }}</td><td class="num">{{ '%.3f'|format(eval_numbers.manager_p25) }}</td></tr>
+        <tr><td>Learned from past decisions</td><td class="num">{{ '%.3f'|format(eval_numbers.ltr_p10) }}</td><td class="num">{{ '%.3f'|format(eval_numbers.ltr_p25) }}</td></tr>
+        <tr><td>Outcome model, ranked by rate</td><td class="num">{{ '%.3f'|format(eval_numbers.rate_p10) }}</td><td class="num">{{ '%.3f'|format(eval_numbers.rate_p25) }}</td></tr>
+        <tr><td><strong>Outcome model, ranked by expected incidents (deployed)</strong></td><td class="num"><strong>{{ '%.3f'|format(eval_numbers.deployed_p10) }}</strong></td><td class="num"><strong>{{ '%.3f'|format(eval_numbers.deployed_p25) }}</strong></td></tr>
+        <tr><td>Ceiling: best possible from the observed attributes and history</td><td class="num">0.400</td><td class="num">0.480</td></tr>
+        <tr><td>Chance</td><td class="num">0.005</td><td class="num">0.0125</td></tr>
+      </tbody>
+    </table>
+    <p><strong>The model recovers 89% of the achievable ordering</strong> (Spearman
+    {{ '%.3f'|format(eval_numbers.deployed_spearman) if eval_numbers else '0.738' }}
+    [{{ eval_numbers.deployed_spearman_ci if eval_numbers else '0.72-0.76' }}] against the ceiling's
+    {{ '%.3f'|format(eval_numbers.ceiling_spearman) if eval_numbers else '0.833' }}
+    [{{ eval_numbers.ceiling_spearman_ci if eval_numbers else '0.82-0.85' }}]; the share's own 95%
+    interval is {{ '%.2f-%.2f'|format(eval_numbers.share_ci[0], eval_numbers.share_ci[1]) if eval_numbers and eval_numbers.share_ci else '0.87-0.91' }},
+    and 88-90% at every setting of the hidden-SD sweep). The remaining 11% is unobservable by construction: it is the enforcement and
+    driver-behaviour factor that varies between roads matching on every measured attribute, and no
+    open dataset for Egypt carries it. That is the claim to hold us to, not an absolute score.</p>
+    <p class="dim" style="font-size:12.5px">precision@k = share of the ranking's top k that sits in the
+    true top k. Deployed p@25 {{ '%.3f'|format(eval_numbers.deployed_p25) if eval_numbers else '0.213' }}
+    [{{ eval_numbers.deployed_p25_ci if eval_numbers else '0.09-0.40' }}] against the manager rule's
+    {{ '%.3f'|format(eval_numbers.manager_p25) if eval_numbers else '0.240' }}
+    [{{ eval_numbers.manager_p25_ci if eval_numbers else '0.08-0.40' }}]: the two are not
+    distinguishable at this sample size, which is why the claim is made on rank correlation. With 25 items on {{ kpis.segments }} segments the interval is wide
+    (about {{ eval_numbers.deployed_ci }}), and the step from the rate ranking to the deployed one is
+    positive in every seed but not statistically separable on a single seed. The report says that
+    rather than claiming significance.</p>
+    {% endif %}
+    <p><strong>The ceiling, stated plainly.</strong> These numbers validate the method, not Egyptian
+    roads: the incidents are generated, so a perfect score here would still say nothing about a real
+    network. A leakage check backs that up: removing every incident-derived feature, and separately
+    shuffling the incident history, leaves the score unchanged, so the ranking comes from the static
+    attributes the simulation itself uses to generate crashes. It is a test of recovering the
+    generator, and the only real-world evidence is a pre-specified external test against the ten
+    routes CAPMAS names as most dangerous (<code>reports/capmas_test.md</code>): the model's top 50
+    and top 100 are enriched there about twofold (lift 2.14, p = 0.009; lift 2.39, p &lt; 0.0001),
+    and the pre-specified primary endpoint at the 25-item list the app shows <strong>failed</strong>
+    (6 of 25, lift 1.98, interval 0.99-3.95, p = 0.094). A kilometre-level version of that test was
+    attempted and is not possible against this network, which samples corridors in 2 km units
+    rather than representing them (<code>reports/capmas_km_feasibility.md</code>).
+    "Current practice" in the table is our own hand-written rule, not a published benchmark. Nothing
+    here is first of its kind: the World Bank scored OSM segments from Mapillary imagery in Nairobi
+    from 2019, and the star rating is an attribute-only ranking, not an iRAP assessment against speed
+    and road-user type. With a model-trusting planner about two thirds of the oracle's achievable benefit is left
+    on the table, and the binding constraint is the model's uncertainty rather than the optimiser.
+    The camera feed does not improve the ranking in any role tested, and the imagery contains no
+    failed pavement at all, so the classifier is binary because the source is.</p>
+    <p>Full numbers, intervals and the component ablation: <span class="mono">reports/technical_report.pdf</span>,
+    <span class="mono">reports/eval_report.md</span>, <span class="mono">reports/ablations.md</span>.</p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>What did not work</h2></div>
+  <div class="card-body">
+    <ul class="about-list">
+      <li><strong>Learning from the agency's own decisions</strong> learns the manager's bias, not the
+      risk: its ordering tracks the manager's (Spearman {{ '%.2f'|format(eval_numbers.ltr_spearman) if eval_numbers and eval_numbers.ltr_spearman is defined else '0.62' }}
+      against {{ '%.2f'|format(eval_numbers.spearman) if eval_numbers and eval_numbers.spearman is defined else '0.74' }} for the deployed model), even though its top-25 list overlaps the truth as often
+      (precision@25 {{ '%.3f'|format(eval_numbers.ltr_p25) if eval_numbers else '0.293' }} against
+      {{ '%.3f'|format(eval_numbers.deployed_p25) if eval_numbers else '0.213' }}).</li>
+      <li><strong>Per-segment random intercepts</strong> and <strong>temporal features</strong> both made
+      the ranking worse (0.240 and 0.187): they add variance the counts cannot support.</li>
+      <li><strong>Gradient boosting</strong> ranked below the linear model on every metric (0.160).</li>
+      <li><strong>No open substitute for the inspection record changes the ranking measurably</strong>:
+      with OSM surface NDCG@25 0.697, with the camera classes 0.705, against 0.720 with the simulated
+      inspection, and precision@25 level inside seed noise. Under the earlier generator these looked
+      like clear losses (0.480 to 0.347 and 0.387); that finding did not survive the generator change
+      and is withdrawn.</li>
+      <li><strong>Outcome calibration</strong> does not change the order. It is in the app so the
+      displayed forecast is honest, and it is not counted as a gain.</li>
+      <li><strong>The MILP planner does not beat a bare ranked list</strong> on true benefit under the
+      medium budget. Its value is a feasible plan with a stated bound.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>Limits, in plain language</h2></div>
+  <div class="card-body">
+    <ul class="about-list">
+      <li>There is no real incident data. Every crash in this app is generated.</li>
+      <li>There is no real road-condition survey. Condition is the strongest predictor in the model
+      and it is invented.</li>
+      <li>Traffic counts are real on 105 of {{ kpis.segments }} segments and simulated elsewhere.</li>
+      <li>Speed, lanes and surface are tagged on 39-54% of segments; lighting on 2%. Missing values
+      are simulated from a regional profile and flagged as such.</li>
+      <li>The camera covers 11.4% of the network and is a fallback, never a ranking lever.</li>
+      <li>The star rating is an approximation of the iRAP model, not a certified rating.</li>
+      <li>Top-25 precision on {{ kpis.segments }} segments has wide intervals; three seeds is three
+      draws.</li>
+      <li>The planner's own "incidents avoided" figure is optimistic. The evaluation scores plans
+      against the hidden truth instead, and those are the numbers to quote.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>Reproduce the numbers</h2></div>
+  <div class="card-body">
+    <pre class="about-pre">git clone &lt;this repo&gt; &amp;&amp; cd roadguard
+python3 -m pip install -r requirements.txt
+make all          # data -> network -> world -> models -> evaluation -> vision -> CAPMAS -> tests
+make ablations    # the component table and the boosting experiment
+make report       # the technical report as a PDF
+make test         # 32 tests
+make app          # this app on http://127.0.0.1:5000</pre>
+    <p class="dim" style="font-size:12.5px">Everything is seeded, so the reports come out identical on
+    every run. The real-imagery pass needs <span class="mono">python3 scripts/fetch_data.py --mapillary 4</span>
+    first, because those tiles are large and are not downloaded by default.</p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>Licences and attribution</h2></div>
+  <div class="card-body">
+    <ul class="about-list">
+      <li><strong>OpenStreetMap</strong> - ODbL 1.0, &copy; OpenStreetMap contributors. Geometry,
+      names, classes and tags.</li>
+      <li><strong>Mapillary</strong> - CC BY-SA 4.0. Frames are used for pavement and lighting
+      classification; contributors are named per frame in
+      <span class="mono">data/vision_observations_real.json</span>.</li>
+      <li><strong>Transport for Cairo</strong> - open traffic-count data, 2024, joined by
+      <span class="mono">osm_id</span>.</li>
+      <li><strong>CAPMAS</strong> - Annual Bulletin of Car and Train Accidents 2025 (ref
+      71-21121-2025). Figures are cited with attribution for an external check; no table is
+      redistributed.</li>
+      <li><strong>iRAP</strong> - Star Rating Score structure and the 2014 Egypt technical report,
+      cited. The star rating here is our own application of the method, not a certified rating.</li>
+      <li><strong>Road-damage dataset</strong> (HuggingFace, Apache-2.0) - used for one
+      cross-dataset test only, not adopted into the app.</li>
+      <li><strong>Not used:</strong> Planet/PlanetScope-derived layers (non-commercial licence), and
+      the request-only EGY_PDD pavement dataset.</li>
+      <li><strong>SAP:</strong> the SAP layer is a mock. A real OData client is built and tested
+      against recorded responses, but it has not been connected to a live SAP system yet, so
+      nothing here is a SAP integration and the API says <span class="mono">"backend": "mock"</span>.</li>
+      <li>No personal data is collected, there is no analytics, and the local database holds only the
+      order drafts you create in this demo.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>What would change the answer</h2></div>
+  <div class="card-body">
+    <p>Real incident records with exposure data, a real inspection programme, counted traffic on more
+    than 5% of the network, and a panel longer than 36 months so an intervention's effect can be
+    measured before and after. The architecture already reserves a slot for each: the panel builder,
+    the effect estimator and the feedback module take real data without a rewrite. Until then this is
+    a working method with a simulated reality attached, and it says so on every page.</p>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,4 @@
+{"@odata.context":"$metadata#Assets","value":[
+  {"AssetId":"EG-CAI-RD-0001","Corridor":"Cairo ring road","LengthKm":2.1},
+  {"AssetId":"EG-CAI-RD-0002","Corridor":"Cairo-Alexandria desert","LengthKm":1.8}
+]}

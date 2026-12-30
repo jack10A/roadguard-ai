@@ -1,0 +1,91 @@
+{
+ "n_frames": 240,
+ "n_train": 171,
+ "n_test": 69,
+ "test_groups": [
+  "373_389_2017-07-19",
+  "373_389_2018-05-23",
+  "373_389_2020-10-11",
+  "393_373_2021-04-02"
+ ],
+ "crop": [
+  0.15,
+  0.35,
+  0.85,
+  0.7
+ ],
+ "pavement": {
+  "accuracy": 0.754,
+  "balanced_accuracy": 0.694,
+  "per_class": {
+   "GOOD": {
+    "recall": 0.837,
+    "precision": 0.82,
+    "n": 49
+   },
+   "DEGRADED": {
+    "recall": 0.55,
+    "precision": 0.579,
+    "n": 20
+   }
+  },
+  "n": 69,
+  "majority_baseline": 0.71,
+  "train_class_counts": {
+   "GOOD": 116,
+   "DEGRADED": 13
+  }
+ },
+ "lighting": {
+  "accuracy": 0.725,
+  "balanced_accuracy": 0.734,
+  "per_class": {
+   "LIT": {
+    "recall": 0.698,
+    "precision": 0.833,
+    "n": 43
+   },
+   "UNLIT": {
+    "recall": 0.769,
+    "precision": 0.606,
+    "n": 26
+   }
+  },
+  "n": 69,
+  "majority_baseline": 0.623
+ },
+ "synthetic_model_on_real_pavement": {
+  "accuracy": 0.478,
+  "balanced_accuracy": 0.618,
+  "per_class": {
+   "GOOD": {
+    "recall": 0.286,
+    "precision": 0.933,
+    "n": 49
+   },
+   "DEGRADED": {
+    "recall": 0.95,
+    "precision": 0.352,
+    "n": 20
+   }
+  },
+  "n": 69
+ },
+ "synthetic_model_on_real_lighting": {
+  "accuracy": 0.333,
+  "balanced_accuracy": 0.344,
+  "per_class": {
+   "LIT": {
+    "recall": 0.302,
+    "precision": 0.448,
+    "n": 43
+   },
+   "UNLIT": {
+    "recall": 0.385,
+    "precision": 0.25,
+    "n": 26
+   }
+  },
+  "n": 69
+ }
+}

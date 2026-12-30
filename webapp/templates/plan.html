@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+{% block title %}Maintenance plan - RoadGuard AI{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>{{ t('Maintenance plan') }}</h1>
+    <div class="sub">{% if lang == 'ar' %}{{ t('Choose the set of orders that removes the most risk under a budget, crew-day and crew-skill constraint.') }}{% else %}Choose the set of orders that removes the most risk under a budget, crew-day and crew-skill constraint.{% endif %}</div>
+  </div>
+  <span class="badge sim">{{ t('Simulated costs and crews') }}</span>
+</div>
+
+<div class="grid-detail">
+  <div class="card">
+    <div class="card-head"><h2>{{ t('Planning controls') }}</h2><span class="dim" style="font-size:12px">{{ t('solved exactly (MILP)') }}</span></div>
+    <div class="card-body">
+      <div class="control">
+        <label><span>{{ t('Budget') }}</span><span class="mono" id="budgetVal">{{ t('EGP 80,000,000') }}</span></label>
+        <input type="range" id="budget" min="2000000" max="300000000" step="1000000" value="80000000"
+               oninput="document.getElementById('budgetVal').textContent='EGP '+(+this.value).toLocaleString()">
+      </div>
+      <div class="control">
+        <label><span>{{ t('Crew days available') }}</span><span class="mono" id="daysVal">400</span></label>
+        <input type="range" id="days" min="20" max="1500" step="10" value="400"
+               oninput="document.getElementById('daysVal').textContent=this.value">
+      </div>
+      <div class="control">
+        <label><span>{{ t('Planner') }}</span><span></span></label>
+        <select id="method">
+          <option value="milp">{{ t('Exact constrained optimum (MILP)') }}</option>
+          <option value="greedy">{{ t('Greedy: best effect per EGP') }}</option>
+          <option value="ranked">{{ t('Baseline: fix the top-ranked segments') }}</option>
+        </select>
+      </div>
+      <div class="btn-row">
+        <button class="btn primary" onclick="runPlan()">{{ t('Run planner') }}</button>
+        <button class="btn ghost" id="createBtn" onclick="createDrafts()" disabled>{{ t('Create order drafts') }}</button>
+      </div>
+      <div class="dim" style="font-size:12px;margin-top:12px">
+        {% if lang == 'ar' %}قواعد الحوكمة المطبَّقة: تدخل واحد لكل مقطع، وحدود مهارات الأطقم، ويجب
+        تغطية المقاطع العشرة الأعلى خطراً.{% else %}Governance rules applied: one intervention per segment, crew-skill limits, and the ten highest-risk
+        segments must be covered.{% endif %}
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h2>{{ t('Measured effects') }}</h2><span class="dim" style="font-size:12px">{{ t('closed loop, before/after') }}</span></div>
+    <table>
+      <thead><tr><th>{{ t('Intervention') }}</th><th class="num">{{ t('Orders') }}</th><th class="num">{{ t('Predicted') }}</th><th class="num">{{ t('Observed') }}</th><th class="num">{{ t('Measured effect') }}</th></tr></thead>
+      <tbody>
+      {% for k, e in effects.items() %}
+        <tr><td>{{ k }}</td><td class="num">{{ e.n_orders }}</td>
+          <td class="num">{{ e.predicted_incidents }}</td><td class="num">{{ e.observed_incidents }}</td>
+          <td class="num">{{ (e.empirical_effect*100)|round(1) }}%</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <div class="card-body dim" style="font-size:12px">
+      {% if lang == 'ar' %}مقدَّرة من الأوامر التاريخية: الحوادث المتوقعة دون عمل مقابل الحوادث
+      المرصودة فعلاً في الأشهر الستة بعد الإنجاز. الأنواع بلا تاريخ تحصل على أثر تصميم مخصوم.{% else %}Estimated from the historical orders: predicted incidents without work versus incidents actually
+      observed in the six months after completion. Types with no history get a discounted design effect.{% endif %}
+    </div>
+  </div>
+</div>
+
+<div id="results" style="margin-top:16px"></div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let LAST_PLAN = null;
+const _q = new URLSearchParams(location.search);
+if (_q.get('budget')) { document.getElementById('budget').value = _q.get('budget'); document.getElementById('budgetVal').textContent = 'EGP ' + (+_q.get('budget')).toLocaleString(); }
+if (_q.get('days')) { document.getElementById('days').value = _q.get('days'); document.getElementById('daysVal').textContent = _q.get('days'); }
+if (location.hash === '#run') { window.addEventListener('load', () => setTimeout(runPlan, 300)); }
+async function runPlan(){
+  const body = {budget:+document.getElementById('budget').value,
+                crew_days:+document.getElementById('days').value,
+                method:document.getElementById('method').value};
+  const res = await fetch('/api/plan', {method:'POST', headers:{'Content-Type':'application/json'},
+                                        body:JSON.stringify(body)});
+  const data = await res.json();
+  LAST_PLAN = data;
+  render(data);
+}
+function render(data){
+  const p = data.plan, alt = data.ranked_baseline;
+  const rows = p.orders.map(o => `<tr>
+      <td class="mono">${o.segment_id}</td><td>${o.name}</td>
+      <td>${o.label}</td><td class="num">EGP ${o.cost_egp.toLocaleString()}</td>
+      <td class="num">${o.crew_days}</td><td>${o.team_name}</td>
+      <td class="num">${o.est_incidents_avoided.toFixed(2)}</td></tr>`).join('');
+  document.getElementById('results').innerHTML = `
+  <div class="kpi-grid" style="grid-template-columns:repeat(4,1fr)">
+    <div class="kpi"><div class="label">Orders in plan</div><div class="value">${p.n_orders}</div>
+      <div class="note">${p.critical_covered} of the top ${p.coverage_target || 10} eligible covered</div></div>
+    <div class="kpi"><div class="label">Budget used</div><div class="value">EGP ${(p.budget_used/1e6).toFixed(2)}M</div>
+      <div class="note">of EGP ${(p.budget/1e6).toFixed(1)}M</div></div>
+    <div class="kpi"><div class="label">Crew days used</div><div class="value">${p.crew_days_used}</div>
+      <div class="note">of ${p.crew_days}</div></div>
+    <div class="kpi"><div class="label">Incidents avoided</div><div class="value">${p.est_incidents_avoided}</div>
+      <div class="note">model estimate, ${p.cost_per_incident_avoided ? 'EGP '+p.cost_per_incident_avoided.toLocaleString()+' each' : ''}</div></div>
+  </div>
+  ${p.coverage_shortfall ? `<div class="card" style="border-color:#f59e0b;margin-bottom:16px">
+    <div class="card-head"><h2 style="color:#f59e0b">Governance rule not fully met</h2>
+      <span class="dim" style="font-size:12px">coverage target ${p.coverage_target}</span></div>
+    <div class="card-body">
+      The plan covers <b>${p.critical_covered}</b> of the <b>${p.coverage_target}</b> highest-risk eligible
+      segments. <b>${p.coverage_shortfall}</b> are not covered because the remaining resurfacing work on them
+      costs more than the budget left. Raise the budget or the crew days, or accept the gap explicitly -
+      the planner will not silently skip them.
+    </div></div>` : ''}
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head"><h2>Selected orders</h2><span class="dim" style="font-size:12px">run ${data.run_id}</span></div>
+      <table><thead><tr><th>Segment</th><th>Corridor</th><th>Intervention</th><th class="num">Cost</th>
+        <th class="num">Days</th><th>Crew</th><th class="num">Effect</th></tr></thead>
+        <tbody>${rows || '<tr><td colspan="7" class="empty">No orders fit these constraints.</td></tr>'}</tbody></table>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Planner comparison</h2><span class="dim" style="font-size:12px">same budget and crew days</span></div>
+      <table>
+        <thead><tr><th>Method</th><th class="num">Orders</th><th class="num">Budget</th><th class="num">Incidents avoided</th></tr></thead>
+        <tbody>
+          <tr><td>Selected: ${p.n_orders ? document.getElementById('method').selectedOptions[0].text : '-'}</td>
+              <td class="num">${p.n_orders}</td><td class="num">EGP ${p.budget_used.toLocaleString()}</td>
+              <td class="num"><b>${p.est_incidents_avoided}</b></td></tr>
+          <tr><td>Rank-and-fix baseline</td><td class="num">${alt.n_orders}</td>
+              <td class="num">EGP ${alt.budget_used.toLocaleString()}</td>
+              <td class="num">${alt.est_incidents_avoided}</td></tr>
+        </tbody>
+      </table>
+      <div class="card-body dim" style="font-size:12px">
+        The baseline fixes the highest-scoring segments in order and ignores cost and crew days.
+        Network expected incidents over the horizon: ${data.network_expected_incidents_6m}.
+      </div>
+    </div>
+  </div>`;
+  document.getElementById('createBtn').disabled = p.n_orders === 0;
+}
+async function createDrafts(){
+  if(!LAST_PLAN) return;
+  const orders = LAST_PLAN.plan.orders.map(o => ({segment_id:o.segment_id, intervention:o.type,
+    team_id:o.team_id, rationale:`Planned order: ${o.label} on ${o.segment_id}. Expected ${o.est_incidents_avoided} incidents avoided for EGP ${o.cost_egp.toLocaleString()}.`}));
+  const res = await fetch('/api/orders/bulk', {method:'POST', headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({orders, actor:'roadguard-agent'})});
+  const data = await res.json();
+  toast(data.created+' order drafts created - review them in SAP orders');
+  setTimeout(()=>location.href='/orders', 1300);
+}
+</script>
+{% endblock %}

@@ -1,0 +1,967 @@
+{
+ "rule": "Hand-labelled from 12-up contact sheets (480x360 per frame), one labeller. Pavement: GOOD = intact surface, crisp markings, no visible cracking/potholes/patching; FAIR = patching, edge break-up, sand or debris on the carriageway, worn markings; POOR = rutting, alligator cracking, potholes or missing surface over a visible stretch; SKIP = the road surface is not visible enough to judge (dashboard fills the lower frame, toll booth, glare, or the camera is inside the vehicle). Lighting: LIT = street-lighting columns along the carriageway; UNLIT = none; SKIP = cannot tell.",
+ "labels": {
+  "1": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "2": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "3": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "4": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "5": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "6": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "7": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "8": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "9": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "10": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "11": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "12": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "13": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "14": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "15": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "16": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "17": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "18": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "19": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "20": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "21": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "22": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "23": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "24": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "25": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "26": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "27": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "28": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "29": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "30": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "31": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "32": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "33": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "34": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "35": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "36": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "37": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "38": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "39": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "40": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "41": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "42": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "43": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "44": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "45": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "46": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "47": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "48": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "49": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "50": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "51": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "52": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "53": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "54": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "55": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "56": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "57": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "58": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "59": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "60": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "61": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "62": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "63": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "64": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "65": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "66": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "67": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "68": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "69": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "70": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "71": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "72": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "73": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "74": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "75": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "76": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "77": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "78": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "79": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "80": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "81": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "82": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "83": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "84": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "85": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "86": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "87": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "88": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "89": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "90": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "91": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "92": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "93": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "94": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "95": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "96": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "97": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "98": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "99": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "100": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "101": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "102": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "103": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "104": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "105": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "106": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "107": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "108": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "109": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "110": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "111": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "112": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "113": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "114": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "115": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "116": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "117": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "118": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "119": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "120": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "121": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "122": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "123": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "124": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "125": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "126": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "127": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "128": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "129": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "130": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "131": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "132": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "133": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "134": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "135": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "136": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "137": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "138": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "139": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "140": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "141": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "142": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "143": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "144": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "145": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "146": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "147": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "148": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "149": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "150": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "151": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "152": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "153": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "154": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "155": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "156": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "157": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "158": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "159": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "160": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "161": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "162": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "163": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "164": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "165": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "166": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "167": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "168": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "169": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "170": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "171": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "172": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "173": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "174": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "175": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "176": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "177": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "178": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "179": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "180": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "181": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "182": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "183": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "184": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT"
+  },
+  "185": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "186": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "187": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "188": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "189": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "190": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "191": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "192": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "193": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "194": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "195": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "196": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "197": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "198": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "199": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "200": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "201": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "202": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "203": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "204": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "205": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "206": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "207": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "208": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "209": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "210": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "211": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "212": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "213": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "214": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "215": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "216": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "217": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "218": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "219": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "220": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "221": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "222": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "223": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "224": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "225": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "226": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "227": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "228": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "229": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "230": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "231": {
+   "pavement": "SKIP",
+   "lighting": "SKIP"
+  },
+  "232": {
+   "pavement": "FAIR",
+   "lighting": "LIT"
+  },
+  "233": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "234": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  },
+  "235": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "236": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "237": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "238": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "239": {
+   "pavement": "GOOD",
+   "lighting": "LIT"
+  },
+  "240": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT"
+  }
+ },
+ "n": 12,
+ "labelled": 240
+}

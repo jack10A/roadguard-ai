@@ -1,0 +1,195 @@
+{
+ "segments": 1999,
+ "fields": [
+  {
+   "field": "geometry",
+   "source": "OpenStreetMap (Overpass API)",
+   "licence": "ODbL 1.0",
+   "date": "30 Dec 2026",
+   "what": "way geometry, snapped to 1,999 segments",
+   "coverage_real_pct": 100.0,
+   "labels": {
+    "osm": 1999
+   }
+  },
+  {
+   "field": "name",
+   "source": "OpenStreetMap",
+   "licence": "ODbL 1.0",
+   "date": "30 Dec 2026",
+   "what": "road name in Arabic, used for the CAPMAS match",
+   "coverage_real_pct": 100.0,
+   "labels": {
+    "osm": 1999
+   }
+  },
+  {
+   "field": "highway_class",
+   "source": "OpenStreetMap",
+   "licence": "ODbL 1.0",
+   "date": "30 Dec 2026",
+   "what": "motorway/trunk/primary/... tag",
+   "coverage_real_pct": 100.0,
+   "labels": {
+    "osm": 1999
+   }
+  },
+  {
+   "field": "lanes",
+   "source": "OpenStreetMap",
+   "licence": "ODbL 1.0",
+   "date": "30 Dec 2026",
+   "what": "lanes tag where mapped",
+   "coverage_real_pct": 50.0,
+   "labels": {
+    "osm": 999,
+    "simulated": 1000
+   }
+  },
+  {
+   "field": "speed_kph",
+   "source": "OpenStreetMap",
+   "licence": "ODbL 1.0",
+   "date": "30 Dec 2026",
+   "what": "maxspeed tag where mapped",
+   "coverage_real_pct": 38.7,
+   "labels": {
+    "simulated": 1226,
+    "osm": 773
+   }
+  },
+  {
+   "field": "surface",
+   "source": "OpenStreetMap",
+   "licence": "ODbL 1.0",
+   "date": "30 Dec 2026",
+   "what": "surface tag where mapped",
+   "coverage_real_pct": 54.4,
+   "labels": {
+    "osm": 1087,
+    "simulated": 912
+   }
+  },
+  {
+   "field": "lit",
+   "source": "OpenStreetMap",
+   "licence": "ODbL 1.0",
+   "date": "30 Dec 2026",
+   "what": "lit=yes/no where mapped",
+   "coverage_real_pct": 2.3,
+   "labels": {
+    "simulated": 1953,
+    "osm": 46
+   }
+  },
+  {
+   "field": "aadt",
+   "source": "Transport for Cairo 2024 traffic count survey",
+   "licence": "ODbL 1.0 / CC BY 4.0",
+   "date": "2024 survey",
+   "what": "145 directional counts at 60 locations, joined to OSM ways",
+   "coverage_real_pct": 5.3,
+   "labels": {
+    "simulated": 1894,
+    "TfC 2024 survey (real)": 105
+   }
+  },
+  {
+   "field": "truck_share",
+   "source": "Transport for Cairo 2024 survey",
+   "licence": "ODbL 1.0 / CC BY 4.0",
+   "date": "2024 survey",
+   "what": "vehicle composition where counted",
+   "coverage_real_pct": 5.3,
+   "labels": {
+    "simulated": 1894,
+    "TfC 2024 survey (real)": 105
+   }
+  },
+  {
+   "field": "pavement_condition",
+   "source": "simulated inspection",
+   "licence": "-",
+   "date": "-",
+   "what": "PCI from a procedural generator, not a survey",
+   "coverage_real_pct": 0.0,
+   "labels": {
+    "simulated inspection": 1999
+   }
+  },
+  {
+   "field": "incidents",
+   "source": "simulated",
+   "licence": "-",
+   "date": "-",
+   "what": "Poisson draws from the latent rate; the ground truth of the evaluation",
+   "coverage_real_pct": 0.0,
+   "labels": {
+    "simulated": 1999
+   }
+  },
+  {
+   "field": "costs",
+   "source": "simulated",
+   "licence": "-",
+   "date": "-",
+   "what": "unit costs from the concept deck",
+   "coverage_real_pct": 0.0,
+   "labels": {
+    "simulated": 1999
+   }
+  },
+  {
+   "field": "junction_density",
+   "source": "simulated",
+   "licence": "-",
+   "date": "-",
+   "what": "generated; could be derived from OSM nodes and is not",
+   "coverage_real_pct": 0.0,
+   "labels": {
+    "simulated": 1999
+   }
+  },
+  {
+   "field": "fog_index",
+   "source": "simulated",
+   "licence": "-",
+   "date": "-",
+   "what": "generated climate proxy",
+   "coverage_real_pct": 0.0,
+   "labels": {
+    "simulated": 1999
+   }
+  }
+ ],
+ "extra_sources": [
+  {
+   "item": "Governorate boundaries",
+   "source": "geoBoundaries ADM1 (EGY)",
+   "licence": "CC BY 4.0",
+   "date": "30 Dec 2026",
+   "use": "used for the governorate-level CAPMAS correlation"
+  },
+  {
+   "item": "Black-spot corridors",
+   "source": "CAPMAS Annual Bulletin of Car and Train Accidents 2025, ref 71-21121-2025",
+   "licence": "no explicit open licence - cited, not redistributed",
+   "date": "issued 25 Jun 2026",
+   "use": "ten named routes; used only as an external check, never as a model input"
+  },
+  {
+   "item": "Street-level imagery (CV module)",
+   "source": "Mapillary",
+   "licence": "CC BY-SA 4.0",
+   "date": "2020-2021 captures",
+   "use": "227 segments (470 km, 11.4%) have a real pavement/lighting observation"
+  },
+  {
+   "item": "Rail network",
+   "source": "OpenStreetMap",
+   "licence": "ODbL 1.0",
+   "date": "30 Dec 2026",
+   "use": "second asset type: 4,670 crossings, 724 stations, no predictive claim"
+  }
+ ]
+}

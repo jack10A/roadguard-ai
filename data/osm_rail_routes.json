@@ -1,0 +1,567 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-30T15:43:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 280689,
+  "tags": {
+    "name": "خط الإسكندرية-أسوان",
+    "name:ar": "خط الإسكندرية-أسوان",
+    "name:de": "Alexandria-Assuan-Linie",
+    "name:en": "Alexandria-Aswan line",
+    "name:fr": "Ligne Alexandrie-Assouan",
+    "network": "EG-railway",
+    "public_transport:version": "2",
+    "route": "train",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 1659746,
+  "tags": {
+    "colour": "#389D48",
+    "from": "נהריה",
+    "name": "נהריה => באר שבע",
+    "name:ar": "نهاريا => بئر السبع",
+    "name:en": "Nahariyya => Beer Sheva",
+    "name:he": "נהריה => באר שבע",
+    "operator": "רכבת ישראל",
+    "ref": "0",
+    "route": "train",
+    "to": "באר שבע מרכז",
+    "type": "route",
+    "wikidata": "Q802822"
+  }
+},
+{
+  "type": "relation",
+  "id": 1659747,
+  "tags": {
+    "colour": "#389D48",
+    "from": "באר שבע מרכז",
+    "name": "באר שבע => נהריה",
+    "name:ar": "بئر السبع => نهاريا",
+    "name:en": "Beer Sheva => Nahariyya",
+    "name:he": "באר שבע => נהריה",
+    "operator": "רכבת ישראל",
+    "ref": "0",
+    "route": "train",
+    "to": "נהריה",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 1659773,
+  "tags": {
+    "colour": "#1F234A",
+    "from": "Ashkelon",
+    "name": "אשקלון => בנימינה",
+    "name:en": "Ashkelon ⇒ Binyamina",
+    "name:he": "אשקלון => בנימינה",
+    "operator": "רכבת ישראל",
+    "public_transport:version": "2",
+    "ref": "2",
+    "route": "train",
+    "to": "Binyamina",
+    "type": "route",
+    "wikidata": "Q130474963"
+  }
+},
+{
+  "type": "relation",
+  "id": 1659774,
+  "tags": {
+    "colour": "#1F234A",
+    "from": "בנימינה",
+    "name": "בנימינה => אשקלון",
+    "name:en": "Binyamina ⇒ Ashkelon",
+    "name:he": "בנימינה => אשקלון",
+    "operator": "רכבת ישראל",
+    "public_transport:version": "2",
+    "ref": "2",
+    "route": "train",
+    "to": "אשקלון",
+    "type": "route",
+    "wikidata": "Q130474963"
+  }
+},
+{
+  "type": "relation",
+  "id": 1660319,
+  "tags": {
+    "colour": "#A37243",
+    "from": "דימונה",
+    "name": "דימונה => באר שבע",
+    "name:ar": "ديمونا => بئر السبع",
+    "name:en": "Dimona => Beer Sheva",
+    "name:he": "דימונה => באר שבע",
+    "operator": "רכבת ישראל",
+    "ref": "8",
+    "route": "train",
+    "to": "באר שבע צפון",
+    "type": "route",
+    "wikidata": "Q7518666"
+  }
+},
+{
+  "type": "relation",
+  "id": 1660971,
+  "tags": {
+    "colour": "#5AADDD",
+    "from": "בית שמש",
+    "name": "ירושלים מלחה => תל אביב סבידור",
+    "name:en": "Jerusalem Malha => Tel Aviv Center Savidor",
+    "name:he": "ירושלים מלחה => תל אביב סבידור",
+    "operator": "רכבת ישראל",
+    "public_transport:version": "2",
+    "ref": "5",
+    "route": "train",
+    "to": "נתניה",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 1660972,
+  "tags": {
+    "colour": "#5AADDD",
+    "from": "נתניה",
+    "name": "תל אביב סבידור => ירושלים מלחה",
+    "name:en": "Tel Aviv Center Savidor => Jerusalem Malha",
+    "name:he": "תל אביב סבידור => ירושלים מלחה",
+    "operator": "רכבת ישראל",
+    "public_transport:version": "2",
+    "ref": "5",
+    "route": "train",
+    "to": "בית שמש",
+    "type": "route",
+    "wikidata": "Q74951"
+  }
+},
+{
+  "type": "relation",
+  "id": 1660995,
+  "tags": {
+    "colour": "#A37243",
+    "from": "Beer Sheva",
+    "name": "באר שבע => דימונה",
+    "name:ar": "بئر السبع => ديمونا",
+    "name:en": "Beer Sheva => Dimona",
+    "name:he": "באר שבע => דימונה",
+    "operator": "רכבת ישראל",
+    "ref": "8",
+    "route": "train",
+    "to": "Dimona",
+    "type": "route",
+    "wikidata": "Q7518666"
+  }
+},
+{
+  "type": "relation",
+  "id": 1824729,
+  "tags": {
+    "colour": "red",
+    "from": "הדסה עין כרם",
+    "from:en": "Hadassa En Kerem",
+    "from:he": "הדסה עין כרם",
+    "name": "הרכבת הקלה בירושלים - הקו האדום",
+    "name:ar": "القطار الخفيف في القدس - خط أحمر",
+    "name:de": "Rote Linie Stadtbahn Jerusalem",
+    "name:en": "Red Line Jerusalem Light Rail",
+    "name:he": "הקו האדום רכבת קלה ירושלים",
+    "name:yi": "די רויטע ליניע ירושלים לייכטע באנען",
+    "network": "ירושלים",
+    "network:en": "Jerusalem",
+    "network:he": "ירושלים",
+    "operator": "כפיר",
+    "operator:en": "Cfir",
+    "operator:he": "כפיר",
+    "public_transport:version": "2",
+    "ref": "L1",
+    "route": "light_rail",
+    "to": "נווה יעקב – צפון",
+    "to:en": "Neve Ya'akov – North",
+    "to:he": "נווה יעקב – צפון",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2746760,
+  "tags": {
+    "colour": "red",
+    "from": "נווה יעקב – צפון",
+    "from:en": "Neve Ya'akov – North",
+    "from:he": "נווה יעקב – צפון",
+    "gtfs:route_id:IL-MOT": "10747",
+    "gtfs:shape_id:IL-MOT": "155254",
+    "name": "הרכבת הקלה בירושלים - הקו האדום",
+    "name:ar": "القطار الخفيف في القدس - خط أحمر",
+    "name:de": "Rote Linie Stadtbahn Jerusalem",
+    "name:en": "Red Line Jerusalem Light Rail",
+    "name:he": "הרכבת הקלה בירושלים - הקו האדום",
+    "name:yi": "די רויטע ליניע ירושלים לייכטע באנען",
+    "network": "ירושלים",
+    "network:en": "Jerusalem",
+    "network:he": "ירושלים",
+    "operator": "כפיר",
+    "operator:en": "Cfir",
+    "operator:he": "כפיר",
+    "public_transport:version": "2",
+    "ref": "L1",
+    "route": "light_rail",
+    "to": "הדסה עין כרם",
+    "to:en": "Hadassah Ein Kerem",
+    "to:he": "הדסה עין כרם",
+    "type": "route",
+    "website": "https://www.cfir.co.il",
+    "wikidata": "Q12406939",
+    "wikipedia": "he:הקו האדום של הרכבת הקלה בירושלים"
+  }
+},
+{
+  "type": "relation",
+  "id": 2752701,
+  "tags": {
+    "fixme": "name, name:he mismatch. Flagged by SafwatHalaby_bot-nameCopy",
+    "name": "קו הרכבת המהיר לירושלים (till 2018)",
+    "name:en": "High-speed railway to Jerusalem",
+    "name:he": "קו הרכבת המהיר לירושלים",
+    "operator": "Israel Railways",
+    "route": "train",
+    "type": "route",
+    "wikidata": "Q573513"
+  }
+},
+{
+  "type": "relation",
+  "id": 5300628,
+  "tags": {
+    "name": "خط الاسماعيلية-القاهرة",
+    "name:ar": "خط الاسماعيلية-القاهرة",
+    "name:de": "Ismailia-Cairo Linie",
+    "name:en": "Ismailia-Cairo line",
+    "name:fr": "Ligne Ismailia-Cairo",
+    "network": "EG-railway",
+    "note": "Arabic name was translated with online tools might be incorrect",
+    "public_transport:version": "2",
+    "route": "train",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 5300629,
+  "tags": {
+    "name": "Mansoura-Cairo line",
+    "network": "EG-railway",
+    "public_transport:version": "2",
+    "route": "train",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 7142343,
+  "tags": {
+    "colour": "#ED1D26",
+    "fixme": "מאוד לא מעודכן",
+    "from": "אשקלון",
+    "from:en": "Be'er Sheva – Center",
+    "name": "באר שבע מרכז ⇐ הוד השרון - סוקולוב",
+    "name:en": "Be'er Sheva – Center ⇒ Hod HaSharon-Sokolov",
+    "name:he": "באר שבע מרכז ⇐ הוד השרון - סוקולוב",
+    "operator": "רכבת ישראל",
+    "public_transport:version": "2",
+    "ref": "6",
+    "route": "train",
+    "to": "הרצליה",
+    "to:en": "Hod HaSharon-Sokolov",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 7142347,
+  "tags": {
+    "colour": "#ED1D26",
+    "fixme": "מאוד לא מעודכן",
+    "from": "הוד השרון - סוקולוב",
+    "from:en": "Hod HaSharon-Sokolov",
+    "name": "הוד השרון - סוקולוב ⇐ באר שבע מרכז",
+    "name:ar": "هود هشارون-سوكولوف ⇐ بئر السبع-مركز",
+    "name:en": "Hod HaSharon-Sokolov ⇒ Be'er Sheva – Center",
+    "name:he": "הוד השרון - סוקולוב ⇐ באר שבע מרכז",
+    "operator": "רכבת ישראל",
+    "public_transport:version": "2",
+    "ref": "6",
+    "route": "train",
+    "to": "באר שבע מרכז",
+    "to:en": "Be'er Sheva – Center",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 14350100,
+  "tags": {
+    "colour": "darkred",
+    "from": "مدينة المعارف",
+    "name": "القطار الكهربائي الخفيف",
+    "name:en": "Cairo Light Rail Transit: Adly Mansour → Knowledge City",
+    "name:fr": "Service branche Ramadan (Adly Mansour → Knowledge City)",
+    "network": "القطار الكهربائي الخفيف",
+    "network:wikidata": "Q89843133",
+    "operator": "RATP Dev",
+    "public_transport:version": "2",
+    "ref": "LRT",
+    "route": "train",
+    "to": "عدلى منصور",
+    "type": "route",
+    "wikidata": "Q125121893"
+  }
+},
+{
+  "type": "relation",
+  "id": 14350101,
+  "tags": {
+    "colour": "darkred",
+    "from": "عدلى منصور",
+    "name": "القطار الكهربائي الخفيف",
+    "name:en": "Cairo Light Rail Transit: Knowledge City → Adly Mansour",
+    "name:fr": "Service branche Ramadan (Knowledge City → Adly Mansour)",
+    "network": "القطار الكهربائي الخفيف",
+    "operator": "RATP Dev",
+    "public_transport:version": "2",
+    "ref": "LRT",
+    "route": "train",
+    "to": "مدينة المعارف",
+    "type": "route",
+    "wikidata": "Q125121893"
+  }
+},
+{
+  "type": "relation",
+  "id": 14350102,
+  "tags": {
+    "colour": "darkred",
+    "duration": "45",
+    "from": "مدينة الفنون و الثقافة",
+    "name": "القطار الكهربائي الخفيف",
+    "name:en": "Cairo Light Rail Transit",
+    "name:fr": "branche Nouvelle Capitale Administrative (vers A. Mansour)",
+    "network": "القطار الكهربائي الخفيف",
+    "operator": "RATP Dev",
+    "public_transport:version": "2",
+    "ref": "LRT",
+    "route": "train",
+    "to": "عدلى منصور",
+    "type": "route",
+    "wikidata": "Q125123069"
+  }
+},
+{
+  "type": "relation",
+  "id": 14350112,
+  "tags": {
+    "colour": "darkred",
+    "duration": "45",
+    "from": "عدلى منصور",
+    "name": "القطار الكهربائي الخفيف",
+    "name:en": "Cairo Light Rail Transit",
+    "name:fr": "branche Nouvelle Capitale Administrative (vers N. Cap. Adm.))",
+    "network": "القطار الكهربائي الخفيف",
+    "operator": "RATP Dev",
+    "public_transport:version": "2",
+    "ref": "LRT",
+    "route": "train",
+    "to": "مدينة الفنون و الثقافة",
+    "type": "route",
+    "wikidata": "Q125123069"
+  }
+},
+{
+  "type": "relation",
+  "id": 14633452,
+  "tags": {
+    "colour": "red",
+    "from": "גבעת המבתר",
+    "from:en": "Giv'at HaMivtar",
+    "from:he": "גבעת המבתר",
+    "gtfs:route_id:IL-MOT": "29438",
+    "gtfs:shape_id:IL-MOT": "155256",
+    "name": "הרכבת הקלה בירושלים - הקו האדום",
+    "name:ar": "القطار الخفيف في القدس - خط أحمر",
+    "name:de": "Rote Linie Stadtbahn Jerusalem",
+    "name:en": "Red Line Jerusalem Light Rail",
+    "name:he": "הרכבת הקלה בירושלים - הקו האדום",
+    "name:yi": "די רויטע ליניע ירושלים לייכטע באנען",
+    "network": "ירושלים",
+    "network:en": "Jerusalem",
+    "network:he": "ירושלים",
+    "operator": "כפיר",
+    "operator:en": "Cfir",
+    "operator:he": "כפיר",
+    "public_transport:version": "2",
+    "ref": "L1",
+    "route": "light_rail",
+    "to": "הדסה עין כרם",
+    "to:en": "Hadassa En Kerem",
+    "to:he": "הדסה עין כרם",
+    "type": "route",
+    "website": "https://www.cfir.co.il"
+  }
+},
+{
+  "type": "relation",
+  "id": 20675797,
+  "tags": {
+    "from": "Mansoura",
+    "name": "Mansoura-Cairo line",
+    "network": "EG-railway",
+    "public_transport:version": "2",
+    "route": "train",
+    "to": "Cairo",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 21253878,
+  "tags": {
+    "colour": "#FEBE15",
+    "from": "הגן הטכנולוגי מלחה",
+    "from:en": "Malha Tech Park",
+    "from:he": "הגן הטכנולוגי מלחה",
+    "gtfs:route_id:IL-MOT": "45201",
+    "gtfs:shape_id:IL-MOT": "167264",
+    "name": "הרכבת הקלה בירושלים - הקו הצהוב",
+    "name:ar": "القطار الخفيف في القدس - خط أصفر",
+    "name:de": "Gelbe Linie Stadtbahn Jerusalem",
+    "name:en": "Yellow Line Jerusalem Light Rail",
+    "name:he": "הרכבת הקלה בירושלים - הקו הצהוב",
+    "name:yi": "די געלע ליניע ירושלים לייכטע באנען",
+    "network": "ירושלים",
+    "network:en": "Jerusalem",
+    "network:he": "ירושלים",
+    "operator": "כפיר",
+    "operator:en": "Cfir",
+    "operator:he": "כפיר",
+    "public_transport:version": "2",
+    "ref": "L3",
+    "route": "light_rail",
+    "to": "שער שכם",
+    "to:en": "Damascus Gate",
+    "to:he": "שער שכם",
+    "type": "route",
+    "website": "https://www.cfir.co.il",
+    "wikidata": "Q65249957"
+  }
+},
+{
+  "type": "relation",
+  "id": 21253879,
+  "tags": {
+    "colour": "#FEBE15",
+    "from": "שער שכם",
+    "from:en": "Damascus Gate",
+    "from:he": "שער שכם",
+    "gtfs:route_id:IL-MOT": "45200",
+    "gtfs:shape_id:IL-MOT": "167263",
+    "name": "הרכבת הקלה בירושלים - הקו הצהוב",
+    "name:ar": "القطار الخفيف في القدس - خط أصفر",
+    "name:de": "Gelbe Linie Stadtbahn Jerusalem",
+    "name:en": "Yellow Line Jerusalem Light Rail",
+    "name:fr": "ligne jaune L3",
+    "name:he": "הרכבת הקלה בירושלים - הקו הצהוב",
+    "name:yi": "די געלע ליניע ירושלים לייכטע באנען",
+    "network": "ירושלים",
+    "network:en": "Jerusalem",
+    "network:he": "ירושלים",
+    "operator": "כפיר",
+    "operator:en": "Cfir",
+    "operator:he": "כפיר",
+    "public_transport:version": "2",
+    "ref": "L3",
+    "route": "light_rail",
+    "to": "הגן הטכנולוגי מלחה",
+    "to:en": "Malha Tech Park",
+    "to:he": "הגן הטכנולוגי מלחה",
+    "type": "route",
+    "website": "https://www.cfir.co.il",
+    "wikidata": "Q65249957"
+  }
+},
+{
+  "type": "relation",
+  "id": 22787468,
+  "tags": {
+    "colour": "green",
+    "from": "גילה – מערב",
+    "from:en": "Gilo – West",
+    "from:he": "גילה – מערב",
+    "name": "הרכבת הקלה בירושלים - הקו הירוק",
+    "name:ar": "القطار الخفيف في القدس - خط أخضر",
+    "name:de": "Grüne Linie Stadtbahn Jerusalem",
+    "name:en": "Green Line Jerusalem Light Rail",
+    "name:he": "הרכבת הקלה בירושלים - הקו הירוק",
+    "name:yi": "די גרינע ליניע ירושלים לייכטע באנען",
+    "network": "ירושלים",
+    "network:en": "Jerusalem",
+    "network:he": "ירושלים",
+    "operator": "כפיר",
+    "operator:en": "Cfir",
+    "operator:he": "כפיר",
+    "public_transport:version": "2",
+    "ref": "L4",
+    "route": "light_rail",
+    "to": "הטורים",
+    "to:en": "HaTurim",
+    "to:he": "הטורים",
+    "type": "route",
+    "website": "https://www.cfir.co.il",
+    "wikidata": "Q39074382"
+  }
+},
+{
+  "type": "relation",
+  "id": 22788698,
+  "tags": {
+    "colour": "green",
+    "from": "הטורים",
+    "from:en": "HaTurim",
+    "from:he": "הטורים",
+    "name": "הרכבת הקלה בירושלים - הקו הירוק",
+    "name:ar": "القطار الخفيف في القدس - خط أخضر",
+    "name:de": "Grüne Linie Stadtbahn Jerusalem",
+    "name:en": "Green Line Jerusalem Light Rail",
+    "name:he": "הרכבת הקלה בירושלים - הקו הירוק",
+    "name:yi": "די גרינע ליניע ירושלים לייכטע באנען",
+    "network": "ירושלים",
+    "network:en": "Jerusalem",
+    "network:he": "ירושלים",
+    "operator": "כפיר",
+    "operator:en": "Cfir",
+    "operator:he": "כפיר",
+    "public_transport:version": "2",
+    "ref": "L4",
+    "route": "light_rail",
+    "to": "גילה – מערב",
+    "to:en": "Gilo – West",
+    "to:he": "גילה – מערב",
+    "type": "route",
+    "website": "https://www.cfir.co.il",
+    "wikidata": "Q39074382"
+  }
+}
+
+  ]
+}

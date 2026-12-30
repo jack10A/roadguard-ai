@@ -1,0 +1,62 @@
+{
+ "units": 7574,
+ "positives": 215,
+ "positive_rate": 0.0284,
+ "events": 37,
+ "street_resolved_events": 31,
+ "wet_only": true,
+ "precision": {
+  "@25": {
+   "observed": 0.0,
+   "null_median": 0.04,
+   "null_p95": 0.08,
+   "p_value": 1.0,
+   "lift_over_rate": 0.0,
+   "k": 25
+  },
+  "@50": {
+   "observed": 0.04,
+   "null_median": 0.02,
+   "null_p95": 0.08,
+   "p_value": 0.4128,
+   "lift_over_rate": 1.41,
+   "k": 50
+  },
+  "@100": {
+   "observed": 0.06,
+   "null_median": 0.03,
+   "null_p95": 0.06,
+   "p_value": 0.0614,
+   "lift_over_rate": 2.11,
+   "k": 100
+  }
+ },
+ "auc": {
+  "observed": 0.4845,
+  "ci95": [
+   0.4457,
+   0.5225
+  ]
+ },
+ "mean_percentile_rank_positives": 0.4849,
+ "mean_percentile_rank_all": 0.5,
+ "by_city": {
+  "cairo": {
+   "units": 3574,
+   "positives": 91,
+   "precision@25": 0.04,
+   "null_p95@25": 0.08,
+   "auc": 0.4701
+  },
+  "alexandria": {
+   "units": 4000,
+   "positives": 124,
+   "precision@25": 0.04,
+   "null_p95@25": 0.08,
+   "auc": 0.4961
+  }
+ },
+ "spearman_score_vs_event_count": -0.0175,
+ "verdict": "test did not show the score working at this label quality",
+ "success_rule": "p@25 above permutation p95 and AUC CI lower bound > 0.5"
+}

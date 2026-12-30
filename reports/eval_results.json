@@ -1,0 +1,1528 @@
+{
+ "seeds": [
+  20261230,
+  20260101,
+  20260704
+ ],
+ "runs": [
+  {
+   "seed": 20261230,
+   "models": {
+    "manager": {
+     "precision": {
+      "@10": 0.0,
+      "@25": 0.12,
+      "@50": 0.24
+     },
+     "capture": {
+      "@10": 0.0118,
+      "@25": 0.0281,
+      "@50": 0.0534
+     },
+     "ndcg@25": 0.5783,
+     "spearman": 0.5184,
+     "serious_capture@25": 0.0286,
+     "precision@25_missing_lighting": 0.387
+    },
+    "deck": {
+     "precision": {
+      "@10": 0.0,
+      "@25": 0.04,
+      "@50": 0.1
+     },
+     "capture": {
+      "@10": 0.0081,
+      "@25": 0.0167,
+      "@50": 0.0367
+     },
+     "ndcg@25": 0.3863,
+     "spearman": 0.3829,
+     "serious_capture@25": 0.0105,
+     "precision@25_missing_lighting": 0.2478
+    },
+    "ltr": {
+     "precision": {
+      "@10": 0.1,
+      "@25": 0.2,
+      "@50": 0.28
+     },
+     "capture": {
+      "@10": 0.0139,
+      "@25": 0.0318,
+      "@50": 0.0583
+     },
+     "ndcg@25": 0.6126,
+     "spearman": 0.5996,
+     "serious_capture@25": 0.0271,
+     "precision@25_missing_lighting": 0.4435
+    },
+    "outcome": {
+     "precision": {
+      "@10": 0.2,
+      "@25": 0.16,
+      "@50": 0.34
+     },
+     "capture": {
+      "@10": 0.0155,
+      "@25": 0.0322,
+      "@50": 0.066
+     },
+     "ndcg@25": 0.6395,
+     "spearman": 0.7279,
+     "serious_capture@25": 0.0301,
+     "precision@25_missing_lighting": 0.4739
+    },
+    "outcome_count": {
+     "precision": {
+      "@10": 0.4,
+      "@25": 0.2,
+      "@50": 0.34
+     },
+     "capture": {
+      "@10": 0.0175,
+      "@25": 0.0346,
+      "@50": 0.0701
+     },
+     "ndcg@25": 0.7136,
+     "spearman": 0.7473,
+     "serious_capture@25": 0.0377,
+     "precision@25_missing_lighting": 0.513
+    },
+    "oracle": {
+     "precision": {
+      "@10": 1.0,
+      "@25": 1.0,
+      "@50": 1.0
+     },
+     "capture": {
+      "@10": 0.0261,
+      "@25": 0.0489,
+      "@50": 0.0888
+     },
+     "ndcg@25": 1.0,
+     "spearman": 1.0,
+     "serious_capture@25": 0.0497
+    }
+   },
+   "plan": {
+    "network_expected_incidents_6m": 2418.7,
+    "scenarios": {
+     "tight": {
+      "budget_egp": 30000000,
+      "crew_days": 150,
+      "planners": {
+       "ranked": {
+        "n_orders": 24,
+        "budget_used": 18439470,
+        "budget": 30000000,
+        "crew_days_used": 93.5,
+        "crew_days": 150,
+        "est_incidents_avoided": 124.34,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 148299.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 16.584,
+        "risk_reduction_pct": 0.69,
+        "regret_vs_oracle": 0.756
+       },
+       "greedy": {
+        "n_orders": 29,
+        "budget_used": 18548600,
+        "budget": 30000000,
+        "crew_days_used": 95.1,
+        "crew_days": 150,
+        "est_incidents_avoided": 144.8,
+        "critical_covered": 9,
+        "cost_per_incident_avoided": 128101.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 20.841,
+        "risk_reduction_pct": 0.86,
+        "regret_vs_oracle": 0.6934
+       },
+       "milp": {
+        "n_orders": 28,
+        "budget_used": 18773440,
+        "budget": 30000000,
+        "crew_days_used": 95.8,
+        "crew_days": 150,
+        "est_incidents_avoided": 145.01,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 129459.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 22.932,
+        "risk_reduction_pct": 0.95,
+        "regret_vs_oracle": 0.6626
+       },
+       "oracle": {
+        "n_orders": 36,
+        "budget_used": 25624910,
+        "crew_days_used": 134.3,
+        "true_benefit": 67.967,
+        "risk_reduction_pct": 2.81,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     },
+     "medium": {
+      "budget_egp": 80000000,
+      "crew_days": 400,
+      "planners": {
+       "ranked": {
+        "n_orders": 64,
+        "budget_used": 50135150,
+        "budget": 80000000,
+        "crew_days_used": 254.9,
+        "crew_days": 400,
+        "est_incidents_avoided": 277.14,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 180901.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 44.217,
+        "risk_reduction_pct": 1.83,
+        "regret_vs_oracle": 0.6954
+       },
+       "greedy": {
+        "n_orders": 72,
+        "budget_used": 49784590,
+        "budget": 80000000,
+        "crew_days_used": 254.6,
+        "crew_days": 400,
+        "est_incidents_avoided": 293.54,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 169601.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 51.024,
+        "risk_reduction_pct": 2.11,
+        "regret_vs_oracle": 0.6485
+       },
+       "milp": {
+        "n_orders": 71,
+        "budget_used": 50066660,
+        "budget": 80000000,
+        "crew_days_used": 255.5,
+        "crew_days": 400,
+        "est_incidents_avoided": 294.35,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 170090.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 48.897,
+        "risk_reduction_pct": 2.02,
+        "regret_vs_oracle": 0.6631
+       },
+       "oracle": {
+        "n_orders": 90,
+        "budget_used": 68998620,
+        "crew_days_used": 360.4,
+        "true_benefit": 145.148,
+        "risk_reduction_pct": 6.0,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     },
+     "loose": {
+      "budget_egp": 200000000,
+      "crew_days": 900,
+      "planners": {
+       "ranked": {
+        "n_orders": 140,
+        "budget_used": 112940640,
+        "budget": 200000000,
+        "crew_days_used": 573.1,
+        "crew_days": 900,
+        "est_incidents_avoided": 484.31,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 233198.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 90.449,
+        "risk_reduction_pct": 3.74,
+        "regret_vs_oracle": 0.6587
+       },
+       "greedy": {
+        "n_orders": 153,
+        "budget_used": 112860800,
+        "budget": 200000000,
+        "crew_days_used": 574.6,
+        "crew_days": 900,
+        "est_incidents_avoided": 502.22,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 224724.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 92.594,
+        "risk_reduction_pct": 3.83,
+        "regret_vs_oracle": 0.6506
+       },
+       "milp": {
+        "n_orders": 152,
+        "budget_used": 112997190,
+        "budget": 200000000,
+        "crew_days_used": 575.0,
+        "crew_days": 900,
+        "est_incidents_avoided": 502.41,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 224912.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 92.498,
+        "risk_reduction_pct": 3.82,
+        "regret_vs_oracle": 0.6509
+       },
+       "oracle": {
+        "n_orders": 193,
+        "budget_used": 151813360,
+        "crew_days_used": 794.9,
+        "true_benefit": 264.981,
+        "risk_reduction_pct": 10.96,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     }
+    }
+   },
+   "explanations": {
+    "deterministic": {
+     "n": 120,
+     "sentence_support_rate": 1.0,
+     "claim_support_rate": 1.0,
+     "explanations_with_error": 0
+    },
+    "corrupted_injected": {
+     "n": 120,
+     "sentence_support_rate": 0.8222,
+     "claim_support_rate": 0.9451,
+     "explanations_with_error": 102
+    },
+    "simulated_llm_error_rate_0.5": {
+     "n": 120,
+     "sentence_support_rate": 0.6426,
+     "claim_support_rate": 0.8894,
+     "explanations_with_error": 118
+    },
+    "verifier_detection_rate": 0.85,
+    "verifier_false_alarm_rate": 0.0,
+    "simulated_llm_detection_rate": 0.9833,
+    "sentences_per_explanation": 9.0,
+    "words_per_explanation": 157.6,
+    "numbers_per_explanation": 29.3
+   },
+   "data": {
+    "segments": 1999,
+    "incidents_history": 9338,
+    "orders_history": 837,
+    "future_realized": 2454,
+    "future_expected": 2418.7,
+    "corridors": 174,
+    "total_km": 4199.1
+   }
+  },
+  {
+   "seed": 20260101,
+   "models": {
+    "manager": {
+     "precision": {
+      "@10": 0.3,
+      "@25": 0.28,
+      "@50": 0.3
+     },
+     "capture": {
+      "@10": 0.0117,
+      "@25": 0.0351,
+      "@50": 0.0643
+     },
+     "ndcg@25": 0.5841,
+     "spearman": 0.5144,
+     "serious_capture@25": 0.0245,
+     "precision@25_missing_lighting": 0.3689
+    },
+    "deck": {
+     "precision": {
+      "@10": 0.1,
+      "@25": 0.04,
+      "@50": 0.12
+     },
+     "capture": {
+      "@10": 0.0092,
+      "@25": 0.0205,
+      "@50": 0.033
+     },
+     "ndcg@25": 0.3982,
+     "spearman": 0.3824,
+     "serious_capture@25": 0.0168,
+     "precision@25_missing_lighting": 0.24
+    },
+    "ltr": {
+     "precision": {
+      "@10": 0.3,
+      "@25": 0.36,
+      "@50": 0.36
+     },
+     "capture": {
+      "@10": 0.0121,
+      "@25": 0.038,
+      "@50": 0.0672
+     },
+     "ndcg@25": 0.5988,
+     "spearman": 0.6091,
+     "serious_capture@25": 0.0291,
+     "precision@25_missing_lighting": 0.4089
+    },
+    "outcome": {
+     "precision": {
+      "@10": 0.1,
+      "@25": 0.28,
+      "@50": 0.4
+     },
+     "capture": {
+      "@10": 0.0109,
+      "@25": 0.0359,
+      "@50": 0.0697
+     },
+     "ndcg@25": 0.6442,
+     "spearman": 0.7129,
+     "serious_capture@25": 0.0306,
+     "precision@25_missing_lighting": 0.5067
+    },
+    "outcome_count": {
+     "precision": {
+      "@10": 0.3,
+      "@25": 0.24,
+      "@50": 0.38
+     },
+     "capture": {
+      "@10": 0.0163,
+      "@25": 0.0359,
+      "@50": 0.0722
+     },
+     "ndcg@25": 0.6717,
+     "spearman": 0.7178,
+     "serious_capture@25": 0.0291,
+     "precision@25_missing_lighting": 0.4844
+    },
+    "oracle": {
+     "precision": {
+      "@10": 1.0,
+      "@25": 1.0,
+      "@50": 1.0
+     },
+     "capture": {
+      "@10": 0.028,
+      "@25": 0.0568,
+      "@50": 0.0923
+     },
+     "ndcg@25": 1.0,
+     "spearman": 1.0,
+     "serious_capture@25": 0.0566
+    }
+   },
+   "plan": {
+    "network_expected_incidents_6m": 2444.3,
+    "scenarios": {
+     "tight": {
+      "budget_egp": 30000000,
+      "crew_days": 150,
+      "planners": {
+       "ranked": {
+        "n_orders": 24,
+        "budget_used": 18511520,
+        "budget": 30000000,
+        "crew_days_used": 94.3,
+        "crew_days": 150,
+        "est_incidents_avoided": 122.88,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 150642.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 18.054,
+        "risk_reduction_pct": 0.74,
+        "regret_vs_oracle": 0.7356
+       },
+       "greedy": {
+        "n_orders": 29,
+        "budget_used": 18578850,
+        "budget": 30000000,
+        "crew_days_used": 95.2,
+        "crew_days": 150,
+        "est_incidents_avoided": 143.48,
+        "critical_covered": 8,
+        "cost_per_incident_avoided": 129483.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 22.844,
+        "risk_reduction_pct": 0.93,
+        "regret_vs_oracle": 0.6655
+       },
+       "milp": {
+        "n_orders": 28,
+        "budget_used": 18716670,
+        "budget": 30000000,
+        "crew_days_used": 95.7,
+        "crew_days": 150,
+        "est_incidents_avoided": 141.59,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 132192.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 21.751,
+        "risk_reduction_pct": 0.89,
+        "regret_vs_oracle": 0.6815
+       },
+       "oracle": {
+        "n_orders": 38,
+        "budget_used": 25525800,
+        "crew_days_used": 134.1,
+        "true_benefit": 68.289,
+        "risk_reduction_pct": 2.79,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     },
+     "medium": {
+      "budget_egp": 80000000,
+      "crew_days": 400,
+      "planners": {
+       "ranked": {
+        "n_orders": 64,
+        "budget_used": 49844290,
+        "budget": 80000000,
+        "crew_days_used": 253.3,
+        "crew_days": 400,
+        "est_incidents_avoided": 272.04,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 183226.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 44.667,
+        "risk_reduction_pct": 1.83,
+        "regret_vs_oracle": 0.6951
+       },
+       "greedy": {
+        "n_orders": 70,
+        "budget_used": 50053190,
+        "budget": 80000000,
+        "crew_days_used": 254.9,
+        "crew_days": 400,
+        "est_incidents_avoided": 289.59,
+        "critical_covered": 9,
+        "cost_per_incident_avoided": 172840.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 46.063,
+        "risk_reduction_pct": 1.88,
+        "regret_vs_oracle": 0.6856
+       },
+       "milp": {
+        "n_orders": 70,
+        "budget_used": 50210720,
+        "budget": 80000000,
+        "crew_days_used": 255.5,
+        "crew_days": 400,
+        "est_incidents_avoided": 289.0,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 173742.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 46.072,
+        "risk_reduction_pct": 1.88,
+        "regret_vs_oracle": 0.6855
+       },
+       "oracle": {
+        "n_orders": 93,
+        "budget_used": 70970340,
+        "crew_days_used": 370.0,
+        "true_benefit": 146.515,
+        "risk_reduction_pct": 5.99,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     },
+     "loose": {
+      "budget_egp": 200000000,
+      "crew_days": 900,
+      "planners": {
+       "ranked": {
+        "n_orders": 143,
+        "budget_used": 112455300,
+        "budget": 200000000,
+        "crew_days_used": 571.4,
+        "crew_days": 900,
+        "est_incidents_avoided": 478.54,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 234999.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 83.547,
+        "risk_reduction_pct": 3.42,
+        "regret_vs_oracle": 0.687
+       },
+       "greedy": {
+        "n_orders": 150,
+        "budget_used": 112546910,
+        "budget": 200000000,
+        "crew_days_used": 573.0,
+        "crew_days": 900,
+        "est_incidents_avoided": 487.6,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 230817.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 90.635,
+        "risk_reduction_pct": 3.71,
+        "regret_vs_oracle": 0.6604
+       },
+       "milp": {
+        "n_orders": 150,
+        "budget_used": 113025690,
+        "budget": 200000000,
+        "crew_days_used": 575.0,
+        "crew_days": 900,
+        "est_incidents_avoided": 488.62,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 231314.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 88.729,
+        "risk_reduction_pct": 3.63,
+        "regret_vs_oracle": 0.6676
+       },
+       "oracle": {
+        "n_orders": 197,
+        "budget_used": 159218570,
+        "crew_days_used": 829.0,
+        "true_benefit": 266.925,
+        "risk_reduction_pct": 10.92,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     }
+    }
+   },
+   "explanations": {
+    "deterministic": {
+     "n": 120,
+     "sentence_support_rate": 1.0,
+     "claim_support_rate": 1.0,
+     "explanations_with_error": 0
+    },
+    "corrupted_injected": {
+     "n": 120,
+     "sentence_support_rate": 0.8195,
+     "claim_support_rate": 0.9443,
+     "explanations_with_error": 102
+    },
+    "simulated_llm_error_rate_0.5": {
+     "n": 120,
+     "sentence_support_rate": 0.6435,
+     "claim_support_rate": 0.8897,
+     "explanations_with_error": 118
+    },
+    "verifier_detection_rate": 0.85,
+    "verifier_false_alarm_rate": 0.0,
+    "simulated_llm_detection_rate": 0.9833,
+    "sentences_per_explanation": 9.0,
+    "words_per_explanation": 158.1,
+    "numbers_per_explanation": 29.3
+   },
+   "data": {
+    "segments": 1999,
+    "incidents_history": 9553,
+    "orders_history": 815,
+    "future_realized": 2395,
+    "future_expected": 2444.3,
+    "corridors": 174,
+    "total_km": 4199.1
+   }
+  },
+  {
+   "seed": 20260704,
+   "models": {
+    "manager": {
+     "precision": {
+      "@10": 0.3,
+      "@25": 0.32,
+      "@50": 0.4
+     },
+     "capture": {
+      "@10": 0.0187,
+      "@25": 0.0374,
+      "@50": 0.0673
+     },
+     "ndcg@25": 0.6547,
+     "spearman": 0.5565,
+     "serious_capture@25": 0.0331,
+     "precision@25_missing_lighting": 0.4372
+    },
+    "deck": {
+     "precision": {
+      "@10": 0.0,
+      "@25": 0.0,
+      "@50": 0.0
+     },
+     "capture": {
+      "@10": 0.0076,
+      "@25": 0.0191,
+      "@50": 0.0382
+     },
+     "ndcg@25": 0.3286,
+     "spearman": 0.4301,
+     "serious_capture@25": 0.0159,
+     "precision@25_missing_lighting": 0.2605
+    },
+    "ltr": {
+     "precision": {
+      "@10": 0.2,
+      "@25": 0.32,
+      "@50": 0.36
+     },
+     "capture": {
+      "@10": 0.0171,
+      "@25": 0.0338,
+      "@50": 0.0689
+     },
+     "ndcg@25": 0.7628,
+     "spearman": 0.6404,
+     "serious_capture@25": 0.0288,
+     "precision@25_missing_lighting": 0.4512
+    },
+    "outcome": {
+     "precision": {
+      "@10": 0.2,
+      "@25": 0.16,
+      "@50": 0.32
+     },
+     "capture": {
+      "@10": 0.0139,
+      "@25": 0.0295,
+      "@50": 0.0593
+     },
+     "ndcg@25": 0.7282,
+     "spearman": 0.7614,
+     "serious_capture@25": 0.0245,
+     "precision@25_missing_lighting": 0.507
+    },
+    "outcome_count": {
+     "precision": {
+      "@10": 0.2,
+      "@25": 0.2,
+      "@50": 0.34
+     },
+     "capture": {
+      "@10": 0.0155,
+      "@25": 0.0366,
+      "@50": 0.0633
+     },
+     "ndcg@25": 0.7674,
+     "spearman": 0.7489,
+     "serious_capture@25": 0.0346,
+     "precision@25_missing_lighting": 0.5442
+    },
+    "oracle": {
+     "precision": {
+      "@10": 1.0,
+      "@25": 1.0,
+      "@50": 1.0
+     },
+     "capture": {
+      "@10": 0.0239,
+      "@25": 0.0533,
+      "@50": 0.092
+     },
+     "ndcg@25": 1.0,
+     "spearman": 1.0,
+     "serious_capture@25": 0.0548
+    }
+   },
+   "plan": {
+    "network_expected_incidents_6m": 2469.7,
+    "scenarios": {
+     "tight": {
+      "budget_egp": 30000000,
+      "crew_days": 150,
+      "planners": {
+       "ranked": {
+        "n_orders": 25,
+        "budget_used": 18446260,
+        "budget": 30000000,
+        "crew_days_used": 93.8,
+        "crew_days": 150,
+        "est_incidents_avoided": 95.3,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 193560.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 18.085,
+        "risk_reduction_pct": 0.73,
+        "regret_vs_oracle": 0.7375
+       },
+       "greedy": {
+        "n_orders": 27,
+        "budget_used": 18269940,
+        "budget": 30000000,
+        "crew_days_used": 93.3,
+        "crew_days": 150,
+        "est_incidents_avoided": 104.26,
+        "critical_covered": 8,
+        "cost_per_incident_avoided": 175232.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 21.541,
+        "risk_reduction_pct": 0.87,
+        "regret_vs_oracle": 0.6874
+       },
+       "milp": {
+        "n_orders": 26,
+        "budget_used": 18746310,
+        "budget": 30000000,
+        "crew_days_used": 95.8,
+        "crew_days": 150,
+        "est_incidents_avoided": 102.83,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 182296.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 21.968,
+        "risk_reduction_pct": 0.89,
+        "regret_vs_oracle": 0.6812
+       },
+       "oracle": {
+        "n_orders": 37,
+        "budget_used": 26631770,
+        "crew_days_used": 138.9,
+        "true_benefit": 68.902,
+        "risk_reduction_pct": 2.79,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     },
+     "medium": {
+      "budget_egp": 80000000,
+      "crew_days": 400,
+      "planners": {
+       "ranked": {
+        "n_orders": 63,
+        "budget_used": 50087920,
+        "budget": 80000000,
+        "crew_days_used": 254.8,
+        "crew_days": 400,
+        "est_incidents_avoided": 203.34,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 246332.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 43.978,
+        "risk_reduction_pct": 1.78,
+        "regret_vs_oracle": 0.7065
+       },
+       "greedy": {
+        "n_orders": 69,
+        "budget_used": 49774970,
+        "budget": 80000000,
+        "crew_days_used": 254.2,
+        "crew_days": 400,
+        "est_incidents_avoided": 212.64,
+        "critical_covered": 9,
+        "cost_per_incident_avoided": 234084.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 47.137,
+        "risk_reduction_pct": 1.91,
+        "regret_vs_oracle": 0.6854
+       },
+       "milp": {
+        "n_orders": 69,
+        "budget_used": 50191540,
+        "budget": 80000000,
+        "crew_days_used": 255.5,
+        "crew_days": 400,
+        "est_incidents_avoided": 213.2,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 235420.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 46.209,
+        "risk_reduction_pct": 1.87,
+        "regret_vs_oracle": 0.6916
+       },
+       "oracle": {
+        "n_orders": 91,
+        "budget_used": 69383890,
+        "crew_days_used": 362.1,
+        "true_benefit": 149.831,
+        "risk_reduction_pct": 6.07,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     },
+     "loose": {
+      "budget_egp": 200000000,
+      "crew_days": 900,
+      "planners": {
+       "ranked": {
+        "n_orders": 140,
+        "budget_used": 112989730,
+        "budget": 200000000,
+        "crew_days_used": 573.9,
+        "crew_days": 900,
+        "est_incidents_avoided": 350.0,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 322827.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 89.45,
+        "risk_reduction_pct": 3.62,
+        "regret_vs_oracle": 0.6732
+       },
+       "greedy": {
+        "n_orders": 150,
+        "budget_used": 112400470,
+        "budget": 200000000,
+        "crew_days_used": 573.0,
+        "crew_days": 900,
+        "est_incidents_avoided": 356.48,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 315304.0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 95.917,
+        "risk_reduction_pct": 3.88,
+        "regret_vs_oracle": 0.6496
+       },
+       "milp": {
+        "n_orders": 150,
+        "budget_used": 113039590,
+        "budget": 200000000,
+        "crew_days_used": 575.0,
+        "crew_days": 900,
+        "est_incidents_avoided": 357.33,
+        "critical_covered": 10,
+        "cost_per_incident_avoided": 316343.0,
+        "coverage_target": 10,
+        "coverage_shortfall": 0,
+        "candidates": 800,
+        "critical_total": 10,
+        "true_benefit": 96.905,
+        "risk_reduction_pct": 3.92,
+        "regret_vs_oracle": 0.646
+       },
+       "oracle": {
+        "n_orders": 192,
+        "budget_used": 154419950,
+        "crew_days_used": 806.3,
+        "true_benefit": 273.732,
+        "risk_reduction_pct": 11.08,
+        "regret_vs_oracle": 0.0
+       }
+      }
+     }
+    }
+   },
+   "explanations": {
+    "deterministic": {
+     "n": 120,
+     "sentence_support_rate": 1.0,
+     "claim_support_rate": 1.0,
+     "explanations_with_error": 0
+    },
+    "corrupted_injected": {
+     "n": 120,
+     "sentence_support_rate": 0.8176,
+     "claim_support_rate": 0.9437,
+     "explanations_with_error": 102
+    },
+    "simulated_llm_error_rate_0.5": {
+     "n": 120,
+     "sentence_support_rate": 0.6426,
+     "claim_support_rate": 0.89,
+     "explanations_with_error": 118
+    },
+    "verifier_detection_rate": 0.85,
+    "verifier_false_alarm_rate": 0.0,
+    "simulated_llm_detection_rate": 0.9833,
+    "sentences_per_explanation": 9.0,
+    "words_per_explanation": 157.7,
+    "numbers_per_explanation": 29.2
+   },
+   "data": {
+    "segments": 1999,
+    "incidents_history": 9574,
+    "orders_history": 829,
+    "future_realized": 2512,
+    "future_expected": 2469.7,
+    "corridors": 174,
+    "total_km": 4199.1
+   }
+  }
+ ],
+ "aggregate": {
+  "manager": {
+   "precision@10": {
+    "mean": 0.2,
+    "sd": 0.1414
+   },
+   "precision@25": {
+    "mean": 0.24,
+    "sd": 0.0864
+   },
+   "precision@50": {
+    "mean": 0.3133,
+    "sd": 0.066
+   },
+   "capture@10": {
+    "mean": 0.0141,
+    "sd": 0.0033
+   },
+   "capture@25": {
+    "mean": 0.0335,
+    "sd": 0.004
+   },
+   "capture@50": {
+    "mean": 0.0617,
+    "sd": 0.006
+   },
+   "ndcg@25": {
+    "mean": 0.6057,
+    "sd": 0.0347
+   },
+   "spearman": {
+    "mean": 0.5298,
+    "sd": 0.019
+   },
+   "serious_capture@25": {
+    "mean": 0.0287,
+    "sd": 0.0035
+   }
+  },
+  "deck": {
+   "precision@10": {
+    "mean": 0.0333,
+    "sd": 0.0471
+   },
+   "precision@25": {
+    "mean": 0.0267,
+    "sd": 0.0189
+   },
+   "precision@50": {
+    "mean": 0.0733,
+    "sd": 0.0525
+   },
+   "capture@10": {
+    "mean": 0.0083,
+    "sd": 0.0007
+   },
+   "capture@25": {
+    "mean": 0.0188,
+    "sd": 0.0016
+   },
+   "capture@50": {
+    "mean": 0.036,
+    "sd": 0.0022
+   },
+   "ndcg@25": {
+    "mean": 0.371,
+    "sd": 0.0304
+   },
+   "spearman": {
+    "mean": 0.3985,
+    "sd": 0.0224
+   },
+   "serious_capture@25": {
+    "mean": 0.0144,
+    "sd": 0.0028
+   }
+  },
+  "ltr": {
+   "precision@10": {
+    "mean": 0.2,
+    "sd": 0.0816
+   },
+   "precision@25": {
+    "mean": 0.2933,
+    "sd": 0.068
+   },
+   "precision@50": {
+    "mean": 0.3333,
+    "sd": 0.0377
+   },
+   "capture@10": {
+    "mean": 0.0144,
+    "sd": 0.0021
+   },
+   "capture@25": {
+    "mean": 0.0345,
+    "sd": 0.0026
+   },
+   "capture@50": {
+    "mean": 0.0648,
+    "sd": 0.0046
+   },
+   "ndcg@25": {
+    "mean": 0.6581,
+    "sd": 0.0743
+   },
+   "spearman": {
+    "mean": 0.6164,
+    "sd": 0.0174
+   },
+   "serious_capture@25": {
+    "mean": 0.0283,
+    "sd": 0.0009
+   }
+  },
+  "outcome": {
+   "precision@10": {
+    "mean": 0.1667,
+    "sd": 0.0471
+   },
+   "precision@25": {
+    "mean": 0.2,
+    "sd": 0.0566
+   },
+   "precision@50": {
+    "mean": 0.3533,
+    "sd": 0.034
+   },
+   "capture@10": {
+    "mean": 0.0134,
+    "sd": 0.0019
+   },
+   "capture@25": {
+    "mean": 0.0325,
+    "sd": 0.0026
+   },
+   "capture@50": {
+    "mean": 0.065,
+    "sd": 0.0043
+   },
+   "ndcg@25": {
+    "mean": 0.6706,
+    "sd": 0.0408
+   },
+   "spearman": {
+    "mean": 0.7341,
+    "sd": 0.0203
+   },
+   "serious_capture@25": {
+    "mean": 0.0284,
+    "sd": 0.0028
+   }
+  },
+  "outcome_count": {
+   "precision@10": {
+    "mean": 0.3,
+    "sd": 0.0816
+   },
+   "precision@25": {
+    "mean": 0.2133,
+    "sd": 0.0189
+   },
+   "precision@50": {
+    "mean": 0.3533,
+    "sd": 0.0189
+   },
+   "capture@10": {
+    "mean": 0.0164,
+    "sd": 0.0008
+   },
+   "capture@25": {
+    "mean": 0.0357,
+    "sd": 0.0008
+   },
+   "capture@50": {
+    "mean": 0.0685,
+    "sd": 0.0038
+   },
+   "ndcg@25": {
+    "mean": 0.7176,
+    "sd": 0.0392
+   },
+   "spearman": {
+    "mean": 0.738,
+    "sd": 0.0143
+   },
+   "serious_capture@25": {
+    "mean": 0.0338,
+    "sd": 0.0036
+   }
+  },
+  "oracle": {
+   "precision@10": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "precision@25": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "precision@50": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "capture@10": {
+    "mean": 0.026,
+    "sd": 0.0017
+   },
+   "capture@25": {
+    "mean": 0.053,
+    "sd": 0.0032
+   },
+   "capture@50": {
+    "mean": 0.091,
+    "sd": 0.0016
+   },
+   "ndcg@25": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "spearman": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "serious_capture@25": {
+    "mean": 0.0537,
+    "sd": 0.0029
+   }
+  }
+ },
+ "plan_aggregate": {
+  "tight": {
+   "ranked": {
+    "true_benefit": {
+     "mean": 17.5743,
+     "sd": 0.7004
+    },
+    "risk_reduction_pct": {
+     "mean": 0.72,
+     "sd": 0.0216
+    },
+    "regret_vs_oracle": {
+     "mean": 0.743,
+     "sd": 0.0092
+    },
+    "n_orders": {
+     "mean": 24.3333,
+     "sd": 0.4714
+    },
+    "budget_used": {
+     "mean": 18465750.0,
+     "sd": 32482.7718
+    },
+    "crew_days_used": {
+     "mean": 93.8667,
+     "sd": 0.33
+    }
+   },
+   "greedy": {
+    "true_benefit": {
+     "mean": 21.742,
+     "sd": 0.83
+    },
+    "risk_reduction_pct": {
+     "mean": 0.8867,
+     "sd": 0.0309
+    },
+    "regret_vs_oracle": {
+     "mean": 0.6821,
+     "sd": 0.012
+    },
+    "n_orders": {
+     "mean": 28.3333,
+     "sd": 0.9428
+    },
+    "budget_used": {
+     "mean": 18465796.6667,
+     "sd": 139041.0995
+    },
+    "crew_days_used": {
+     "mean": 94.5333,
+     "sd": 0.8731
+    }
+   },
+   "milp": {
+    "true_benefit": {
+     "mean": 22.217,
+     "sd": 0.5133
+    },
+    "risk_reduction_pct": {
+     "mean": 0.91,
+     "sd": 0.0283
+    },
+    "regret_vs_oracle": {
+     "mean": 0.6751,
+     "sd": 0.0088
+    },
+    "n_orders": {
+     "mean": 27.3333,
+     "sd": 0.9428
+    },
+    "budget_used": {
+     "mean": 18745473.3333,
+     "sd": 23183.8052
+    },
+    "crew_days_used": {
+     "mean": 95.7667,
+     "sd": 0.0471
+    }
+   },
+   "oracle": {
+    "true_benefit": {
+     "mean": 68.386,
+     "sd": 0.3878
+    },
+    "risk_reduction_pct": {
+     "mean": 2.7967,
+     "sd": 0.0094
+    },
+    "regret_vs_oracle": {
+     "mean": 0.0,
+     "sd": 0.0
+    },
+    "n_orders": {
+     "mean": 37.0,
+     "sd": 0.8165
+    },
+    "budget_used": {
+     "mean": 25927493.3333,
+     "sd": 499639.8139
+    },
+    "crew_days_used": {
+     "mean": 135.7667,
+     "sd": 2.2171
+    }
+   }
+  },
+  "medium": {
+   "ranked": {
+    "true_benefit": {
+     "mean": 44.2873,
+     "sd": 0.2856
+    },
+    "risk_reduction_pct": {
+     "mean": 1.8133,
+     "sd": 0.0236
+    },
+    "regret_vs_oracle": {
+     "mean": 0.699,
+     "sd": 0.0053
+    },
+    "n_orders": {
+     "mean": 63.6667,
+     "sd": 0.4714
+    },
+    "budget_used": {
+     "mean": 50022453.3333,
+     "sd": 127447.5009
+    },
+    "crew_days_used": {
+     "mean": 254.3333,
+     "sd": 0.7318
+    }
+   },
+   "greedy": {
+    "true_benefit": {
+     "mean": 48.0747,
+     "sd": 2.1311
+    },
+    "risk_reduction_pct": {
+     "mean": 1.9667,
+     "sd": 0.1021
+    },
+    "regret_vs_oracle": {
+     "mean": 0.6732,
+     "sd": 0.0174
+    },
+    "n_orders": {
+     "mean": 70.3333,
+     "sd": 1.2472
+    },
+    "budget_used": {
+     "mean": 49870916.6667,
+     "sd": 128946.5319
+    },
+    "crew_days_used": {
+     "mean": 254.5667,
+     "sd": 0.2867
+    }
+   },
+   "milp": {
+    "true_benefit": {
+     "mean": 47.0593,
+     "sd": 1.3006
+    },
+    "risk_reduction_pct": {
+     "mean": 1.9233,
+     "sd": 0.0685
+    },
+    "regret_vs_oracle": {
+     "mean": 0.6801,
+     "sd": 0.0123
+    },
+    "n_orders": {
+     "mean": 70.0,
+     "sd": 0.8165
+    },
+    "budget_used": {
+     "mean": 50156306.6667,
+     "sd": 63871.5468
+    },
+    "crew_days_used": {
+     "mean": 255.5,
+     "sd": 0.0
+    }
+   },
+   "oracle": {
+    "true_benefit": {
+     "mean": 147.1647,
+     "sd": 1.9662
+    },
+    "risk_reduction_pct": {
+     "mean": 6.02,
+     "sd": 0.0356
+    },
+    "regret_vs_oracle": {
+     "mean": 0.0,
+     "sd": 0.0
+    },
+    "n_orders": {
+     "mean": 91.3333,
+     "sd": 1.2472
+    },
+    "budget_used": {
+     "mean": 69784283.3333,
+     "sd": 853290.1248
+    },
+    "crew_days_used": {
+     "mean": 364.1667,
+     "sd": 4.1828
+    }
+   }
+  },
+  "loose": {
+   "ranked": {
+    "true_benefit": {
+     "mean": 87.8153,
+     "sd": 3.0456
+    },
+    "risk_reduction_pct": {
+     "mean": 3.5933,
+     "sd": 0.132
+    },
+    "regret_vs_oracle": {
+     "mean": 0.673,
+     "sd": 0.0116
+    },
+    "n_orders": {
+     "mean": 141.0,
+     "sd": 1.4142
+    },
+    "budget_used": {
+     "mean": 112795223.3333,
+     "sd": 241196.1324
+    },
+    "crew_days_used": {
+     "mean": 572.8,
+     "sd": 1.0424
+    }
+   },
+   "greedy": {
+    "true_benefit": {
+     "mean": 93.0487,
+     "sd": 2.1802
+    },
+    "risk_reduction_pct": {
+     "mean": 3.8067,
+     "sd": 0.0713
+    },
+    "regret_vs_oracle": {
+     "mean": 0.6535,
+     "sd": 0.0049
+    },
+    "n_orders": {
+     "mean": 151.0,
+     "sd": 1.4142
+    },
+    "budget_used": {
+     "mean": 112602726.6667,
+     "sd": 192028.7347
+    },
+    "crew_days_used": {
+     "mean": 573.5333,
+     "sd": 0.7542
+    }
+   },
+   "milp": {
+    "true_benefit": {
+     "mean": 92.7107,
+     "sd": 3.3412
+    },
+    "risk_reduction_pct": {
+     "mean": 3.79,
+     "sd": 0.1203
+    },
+    "regret_vs_oracle": {
+     "mean": 0.6548,
+     "sd": 0.0092
+    },
+    "n_orders": {
+     "mean": 150.6667,
+     "sd": 0.9428
+    },
+    "budget_used": {
+     "mean": 113020823.3333,
+     "sd": 17648.4812
+    },
+    "crew_days_used": {
+     "mean": 575.0,
+     "sd": 0.0
+    }
+   },
+   "oracle": {
+    "true_benefit": {
+     "mean": 268.546,
+     "sd": 3.752
+    },
+    "risk_reduction_pct": {
+     "mean": 10.9867,
+     "sd": 0.068
+    },
+    "regret_vs_oracle": {
+     "mean": 0.0,
+     "sd": 0.0
+    },
+    "n_orders": {
+     "mean": 194.0,
+     "sd": 2.1602
+    },
+    "budget_used": {
+     "mean": 155150626.6667,
+     "sd": 3066996.3677
+    },
+    "crew_days_used": {
+     "mean": 810.0667,
+     "sd": 14.1738
+    }
+   }
+  }
+ }
+}

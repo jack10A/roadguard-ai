@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/roadguard.db
+/tmp/
+data/osm_egypt.json
+data/osm_ways.json
+data/mapillary/
+docs/real_frames/
+data/egy_adm0.geojson
+data/world.json

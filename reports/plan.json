@@ -1,0 +1,475 @@
+{
+ "source": "iRAP Egypt Technical Report 2014 (World Bank/GARBLT, AUS17950), Table 17",
+ "currency": "EGP, 2014 prices",
+ "severity_share": 0.28,
+ "cited_treatments": {
+  "RESURFACE": {
+   "label": "Full resurfacing (pave road surface)",
+   "cost_per_fsi": 79715,
+   "source": "iRAP Egypt 2014, Table 17",
+   "targets": "pci"
+  },
+  "SIGNAGE": {
+   "label": "Delineation, signing and barriers",
+   "cost_per_fsi": 84390,
+   "source": "iRAP Egypt 2014, Table 17",
+   "targets": "curvature"
+  },
+  "LIGHTING": {
+   "label": "Street lighting (mid-block)",
+   "cost_per_fsi": 167008,
+   "source": "iRAP Egypt 2014, Table 17",
+   "targets": "lux"
+  }
+ },
+ "unevaluated": {
+  "PATCH": {
+   "label": "Pavement patching",
+   "cost_per_km": 260000,
+   "reason": "no published cost per FSI avoided for patching in the cited source"
+  },
+  "DRAINAGE": {
+   "label": "Drainage works",
+   "cost_per_km": 410000,
+   "reason": "no published cost per FSI avoided for drainage in the cited source"
+  }
+ },
+ "plans": {
+  "50": {
+   "budget_egp": 50000000,
+   "spent_egp": 49827230,
+   "segments": 31,
+   "km": 59.7,
+   "fsi_avoided_cited": 621.3,
+   "fsi_avoided_range": [
+    537.4,
+    621.3
+   ],
+   "cost_per_fsi_cited_blended": 80199,
+   "by_treatment": {
+    "RESURFACE": 30,
+    "SIGNAGE": 0,
+    "LIGHTING": 1
+   },
+   "top": [
+    {
+     "segment_id": "EG-0428",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 2.09,
+     "cost": 1779899.9999999998,
+     "fsi_avoided_cited": 22.328294549331993,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0533",
+     "name": "طريق القاهرة, الاسماعيليه الصحراوي",
+     "treatment": "RESURFACE",
+     "km": 2.01,
+     "cost": 1705950.0,
+     "fsi_avoided_cited": 21.40061468983253,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1504",
+     "name": "طريق قنا, سفاجا",
+     "treatment": "RESURFACE",
+     "km": 2.09,
+     "cost": 1778200.0,
+     "fsi_avoided_cited": 22.3069685755504,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1525",
+     "name": "محور سمالوط العلوى",
+     "treatment": "RESURFACE",
+     "km": 0.91,
+     "cost": 773500.0,
+     "fsi_avoided_cited": 9.703318070626608,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1964",
+     "name": "طريق وصلة دهشور الجنوبية",
+     "treatment": "RESURFACE",
+     "km": 0.94,
+     "cost": 802400.0,
+     "fsi_avoided_cited": 10.065859624913756,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0437",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 0.93,
+     "cost": 786250.0,
+     "fsi_avoided_cited": 9.863262873988583,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0526",
+     "name": "طريق القاهرة, الاسماعيليه الزراعى",
+     "treatment": "RESURFACE",
+     "km": 1.82,
+     "cost": 1546150.0,
+     "fsi_avoided_cited": 19.395973154362416,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0430",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 2.36,
+     "cost": 2006850.0000000002,
+     "fsi_avoided_cited": 25.17531204917519,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0644",
+     "name": "محور 30 يونيو",
+     "treatment": "RESURFACE",
+     "km": 2.01,
+     "cost": 1710200.0,
+     "fsi_avoided_cited": 21.45392962428652,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0462",
+     "name": "شارع سعد زغلول",
+     "treatment": "RESURFACE",
+     "km": 1.8,
+     "cost": 1534250.0,
+     "fsi_avoided_cited": 19.24669133789124,
+     "cost_per_fsi_cited": 79715
+    }
+   ]
+  },
+  "100": {
+   "budget_egp": 100000000,
+   "spent_egp": 99969840,
+   "segments": 60,
+   "km": 120.0,
+   "fsi_avoided_cited": 1246.1,
+   "fsi_avoided_range": [
+    1077.9,
+    1246.1
+   ],
+   "cost_per_fsi_cited_blended": 80224,
+   "by_treatment": {
+    "RESURFACE": 58,
+    "SIGNAGE": 0,
+    "LIGHTING": 2
+   },
+   "top": [
+    {
+     "segment_id": "EG-0428",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 2.09,
+     "cost": 1779899.9999999998,
+     "fsi_avoided_cited": 22.328294549331993,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0533",
+     "name": "طريق القاهرة, الاسماعيليه الصحراوي",
+     "treatment": "RESURFACE",
+     "km": 2.01,
+     "cost": 1705950.0,
+     "fsi_avoided_cited": 21.40061468983253,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1504",
+     "name": "طريق قنا, سفاجا",
+     "treatment": "RESURFACE",
+     "km": 2.09,
+     "cost": 1778200.0,
+     "fsi_avoided_cited": 22.3069685755504,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1525",
+     "name": "محور سمالوط العلوى",
+     "treatment": "RESURFACE",
+     "km": 0.91,
+     "cost": 773500.0,
+     "fsi_avoided_cited": 9.703318070626608,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1964",
+     "name": "طريق وصلة دهشور الجنوبية",
+     "treatment": "RESURFACE",
+     "km": 0.94,
+     "cost": 802400.0,
+     "fsi_avoided_cited": 10.065859624913756,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0437",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 0.93,
+     "cost": 786250.0,
+     "fsi_avoided_cited": 9.863262873988583,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0526",
+     "name": "طريق القاهرة, الاسماعيليه الزراعى",
+     "treatment": "RESURFACE",
+     "km": 1.82,
+     "cost": 1546150.0,
+     "fsi_avoided_cited": 19.395973154362416,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0430",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 2.36,
+     "cost": 2006850.0000000002,
+     "fsi_avoided_cited": 25.17531204917519,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0644",
+     "name": "محور 30 يونيو",
+     "treatment": "RESURFACE",
+     "km": 2.01,
+     "cost": 1710200.0,
+     "fsi_avoided_cited": 21.45392962428652,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0462",
+     "name": "شارع سعد زغلول",
+     "treatment": "RESURFACE",
+     "km": 1.8,
+     "cost": 1534250.0,
+     "fsi_avoided_cited": 19.24669133789124,
+     "cost_per_fsi_cited": 79715
+    }
+   ]
+  },
+  "250": {
+   "budget_egp": 250000000,
+   "spent_egp": 249980990,
+   "segments": 143,
+   "km": 295.5,
+   "fsi_avoided_cited": 3131.1,
+   "fsi_avoided_range": [
+    2708.4,
+    3131.1
+   ],
+   "cost_per_fsi_cited_blended": 79839,
+   "by_treatment": {
+    "RESURFACE": 141,
+    "SIGNAGE": 0,
+    "LIGHTING": 2
+   },
+   "top": [
+    {
+     "segment_id": "EG-0428",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 2.09,
+     "cost": 1779899.9999999998,
+     "fsi_avoided_cited": 22.328294549331993,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0533",
+     "name": "طريق القاهرة, الاسماعيليه الصحراوي",
+     "treatment": "RESURFACE",
+     "km": 2.01,
+     "cost": 1705950.0,
+     "fsi_avoided_cited": 21.40061468983253,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1504",
+     "name": "طريق قنا, سفاجا",
+     "treatment": "RESURFACE",
+     "km": 2.09,
+     "cost": 1778200.0,
+     "fsi_avoided_cited": 22.3069685755504,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1525",
+     "name": "محور سمالوط العلوى",
+     "treatment": "RESURFACE",
+     "km": 0.91,
+     "cost": 773500.0,
+     "fsi_avoided_cited": 9.703318070626608,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1964",
+     "name": "طريق وصلة دهشور الجنوبية",
+     "treatment": "RESURFACE",
+     "km": 0.94,
+     "cost": 802400.0,
+     "fsi_avoided_cited": 10.065859624913756,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0437",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 0.93,
+     "cost": 786250.0,
+     "fsi_avoided_cited": 9.863262873988583,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0526",
+     "name": "طريق القاهرة, الاسماعيليه الزراعى",
+     "treatment": "RESURFACE",
+     "km": 1.82,
+     "cost": 1546150.0,
+     "fsi_avoided_cited": 19.395973154362416,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0430",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 2.36,
+     "cost": 2006850.0000000002,
+     "fsi_avoided_cited": 25.17531204917519,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0644",
+     "name": "محور 30 يونيو",
+     "treatment": "RESURFACE",
+     "km": 2.01,
+     "cost": 1710200.0,
+     "fsi_avoided_cited": 21.45392962428652,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0462",
+     "name": "شارع سعد زغلول",
+     "treatment": "RESURFACE",
+     "km": 1.8,
+     "cost": 1534250.0,
+     "fsi_avoided_cited": 19.24669133789124,
+     "cost_per_fsi_cited": 79715
+    }
+   ]
+  },
+  "500": {
+   "budget_egp": 500000000,
+   "spent_egp": 499910130,
+   "segments": 285,
+   "km": 591.0,
+   "fsi_avoided_cited": 6261.7,
+   "fsi_avoided_range": [
+    5416.3,
+    6261.7
+   ],
+   "cost_per_fsi_cited_blended": 79837,
+   "by_treatment": {
+    "RESURFACE": 283,
+    "SIGNAGE": 0,
+    "LIGHTING": 2
+   },
+   "top": [
+    {
+     "segment_id": "EG-0428",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 2.09,
+     "cost": 1779899.9999999998,
+     "fsi_avoided_cited": 22.328294549331993,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0533",
+     "name": "طريق القاهرة, الاسماعيليه الصحراوي",
+     "treatment": "RESURFACE",
+     "km": 2.01,
+     "cost": 1705950.0,
+     "fsi_avoided_cited": 21.40061468983253,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1504",
+     "name": "طريق قنا, سفاجا",
+     "treatment": "RESURFACE",
+     "km": 2.09,
+     "cost": 1778200.0,
+     "fsi_avoided_cited": 22.3069685755504,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1525",
+     "name": "محور سمالوط العلوى",
+     "treatment": "RESURFACE",
+     "km": 0.91,
+     "cost": 773500.0,
+     "fsi_avoided_cited": 9.703318070626608,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-1964",
+     "name": "طريق وصلة دهشور الجنوبية",
+     "treatment": "RESURFACE",
+     "km": 0.94,
+     "cost": 802400.0,
+     "fsi_avoided_cited": 10.065859624913756,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0437",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 0.93,
+     "cost": 786250.0,
+     "fsi_avoided_cited": 9.863262873988583,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0526",
+     "name": "طريق القاهرة, الاسماعيليه الزراعى",
+     "treatment": "RESURFACE",
+     "km": 1.82,
+     "cost": 1546150.0,
+     "fsi_avoided_cited": 19.395973154362416,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0430",
+     "name": "الطريق الساحلى الدولى",
+     "treatment": "RESURFACE",
+     "km": 2.36,
+     "cost": 2006850.0000000002,
+     "fsi_avoided_cited": 25.17531204917519,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0644",
+     "name": "محور 30 يونيو",
+     "treatment": "RESURFACE",
+     "km": 2.01,
+     "cost": 1710200.0,
+     "fsi_avoided_cited": 21.45392962428652,
+     "cost_per_fsi_cited": 79715
+    },
+    {
+     "segment_id": "EG-0462",
+     "name": "شارع سعد زغلول",
+     "treatment": "RESURFACE",
+     "km": 1.8,
+     "cost": 1534250.0,
+     "fsi_avoided_cited": 19.24669133789124,
+     "cost_per_fsi_cited": 79715
+    }
+   ]
+  }
+ }
+}

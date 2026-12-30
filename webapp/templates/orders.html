@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}SAP orders - RoadGuard AI{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>{{ t('Maintenance orders') }}</h1>
+    <div class="sub">{% if lang == 'ar' %}يقترح RoadGuard مسودات، ويعتمدها مدير الصيانة. الاعتماد يُنشئ الأمر في واجهة SAP التجريبية.{% else %}RoadGuard proposes drafts. A maintenance manager approves. Approval creates the order in the mock SAP API.{% endif %}</div>
+  </div>
+  <span class="badge sim">{{ t('Mock SAP system') }}</span>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>{{ t('Order drafts') }}</h2><span class="dim" style="font-size:12px">{{ orders|length }} records</span></div>
+  <table>
+    <thead><tr><th>{{ t('Draft') }}</th><th>{{ t('Segment') }}</th><th>{{ t('Intervention') }}</th><th class="num">{{ t('Cost') }}</th><th class="num">{{ t('Days') }}</th>
+      <th>{{ t('Crew') }}</th><th>{{ t('Status') }}</th><th>{{ t('SAP order') }}</th><th>{{ t('Created') }}</th><th></th></tr></thead>
+    <tbody>
+    {% for o in orders %}
+      <tr>
+        <td class="mono">{{ o.draft_id }}</td>
+        <td class="mono"><a href="/segment/{{ o.segment_id }}">{{ o.segment_id }}</a></td>
+        <td>{{ o.intervention }}</td>
+        <td class="num">EGP {{ '{:,.0f}'.format(o.cost_egp) }}</td>
+        <td class="num">{{ o.crew_days }}</td>
+        <td>{{ o.team_name }}</td>
+        <td><span class="pill {{ o.status }}">{{ o.status.replace('_',' ') }}</span></td>
+        <td class="mono">{{ o.sap_order_number or '-' }}</td>
+        <td class="dim mono">{{ o.created_at[:16].replace('T',' ') }}</td>
+        <td style="white-space:nowrap">
+          {% if o.status == 'PENDING_APPROVAL' %}
+          <button class="btn primary" onclick="approve('{{ o.draft_id }}')">{{ t('Approve') }}</button>
+          <button class="btn ghost" onclick="reject('{{ o.draft_id }}')">{{ t('Reject') }}</button>
+          {% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+    {% if not orders %}
+      <tr><td colspan="10" class="empty">{{ t('No drafts yet. Build a plan, or open a segment and create a draft.') }}</td></tr>
+    {% endif %}
+    </tbody>
+  </table>
+</div>
+
+<div class="card" style="margin-top:16px">
+  <div class="card-head"><h2>{{ t('API') }}</h2></div>
+  <div class="card-body mono" style="font-size:12.5px;line-height:1.9">
+    GET &nbsp;/sap/api/v1/Assets<br>
+    GET &nbsp;/sap/api/v1/Teams &nbsp;|&nbsp; /sap/api/v1/Materials<br>
+    POST /sap/api/v1/MaintenanceOrderDrafts &nbsp;(Idempotency-Key supported)<br>
+    POST /sap/api/v1/MaintenanceOrderDrafts('DRAFT-...')/Approve<br>
+    GET &nbsp;/sap/api/v1/MaintenanceOrders
+  </div>
+  <div class="card-body dim" style="font-size:12px">{{ t('Send the header') }}<span class="mono">X-API-Key: {{ sap_key }}</span>. This is a demo key for the simulated interface.</div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+async function approve(id){
+  const res = await fetch('/api/orders/'+id+'/approve', {method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({approved_by:'maintenance.manager', note:'approved in demo'})});
+  const data = await res.json();
+  if(!res.ok){ toast('Approve failed'); return; }
+  toast('Approved - SAP order '+data.order.sap_order_number+' created');
+  setTimeout(()=>location.reload(), 900);
+}
+async function reject(id){
+  const reason = prompt('Reason for rejection (recorded in the audit trail):', 'Not this quarter');
+  if(reason === null) return;
+  await fetch('/api/orders/'+id+'/reject', {method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({reason, actor:'maintenance.manager'})});
+  toast('Draft rejected');
+  setTimeout(()=>location.reload(), 700);
+}
+</script>
+{% endblock %}

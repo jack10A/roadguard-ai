@@ -1,0 +1,56 @@
+{
+ "n_images": 1200,
+ "n_train": 840,
+ "n_test": 360,
+ "image_px": 96,
+ "synthetic": true,
+ "pavement": {
+  "classes": [
+   "GOOD",
+   "FAIR",
+   "POOR"
+  ],
+  "accuracy": 0.6389,
+  "macro_f1": 0.6322,
+  "confusion": [
+   [
+    42,
+    51,
+    0
+   ],
+   [
+    30,
+    115,
+    21
+   ],
+   [
+    0,
+    28,
+    73
+   ]
+  ],
+  "baseline_majority": 0.4611,
+  "mean_confidence": 0.657,
+  "mae_pci": 9.85
+ },
+ "lighting": {
+  "classes": [
+   "UNLIT",
+   "LIT"
+  ],
+  "accuracy": 0.9889,
+  "macro_f1": 0.9888,
+  "confusion": [
+   [
+    164,
+    0
+   ],
+   [
+    4,
+    192
+   ]
+  ],
+  "baseline_majority": 0.5444,
+  "mean_confidence": 0.961
+ }
+}

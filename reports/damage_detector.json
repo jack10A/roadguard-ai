@@ -1,0 +1,1596 @@
+{
+ "dataset": "Hanno100/RoadDamageDetection-Egypt (Crack, Pothole)",
+ "rdd_test_patch_accuracy": 0.237,
+ "current_classifier_on_our_frames": {
+  "accuracy": 0.879,
+  "recall": 0.576,
+  "precision": 0.655,
+  "balanced": 0.758
+ },
+ "frames": [
+  {
+   "id": "145525774803332",
+   "idx": 2,
+   "label": "GOOD",
+   "max_prob": 0.749,
+   "mean_prob": 0.358,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "313686080191800",
+   "idx": 3,
+   "label": "GOOD",
+   "max_prob": 0.92,
+   "mean_prob": 0.592,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "1874214039416871",
+   "idx": 4,
+   "label": "GOOD",
+   "max_prob": 0.729,
+   "mean_prob": 0.427,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "449520833657576",
+   "idx": 5,
+   "label": "GOOD",
+   "max_prob": 0.745,
+   "mean_prob": 0.368,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "311621837239662",
+   "idx": 6,
+   "label": "GOOD",
+   "max_prob": 0.913,
+   "mean_prob": 0.486,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "1706241753042695",
+   "idx": 8,
+   "label": "GOOD",
+   "max_prob": 0.812,
+   "mean_prob": 0.536,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "820229422180156",
+   "idx": 11,
+   "label": "FAIR",
+   "max_prob": 0.749,
+   "mean_prob": 0.305,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "581567666923341",
+   "idx": 12,
+   "label": "GOOD",
+   "max_prob": 0.777,
+   "mean_prob": 0.36,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "515213992987267",
+   "idx": 13,
+   "label": "FAIR",
+   "max_prob": 0.583,
+   "mean_prob": 0.426,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "832047264389134",
+   "idx": 16,
+   "label": "FAIR",
+   "max_prob": 0.99,
+   "mean_prob": 0.254,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "908251219956294",
+   "idx": 17,
+   "label": "GOOD",
+   "max_prob": 0.456,
+   "mean_prob": 0.098,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "1108579046683537",
+   "idx": 19,
+   "label": "GOOD",
+   "max_prob": 0.781,
+   "mean_prob": 0.388,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "467790038509991",
+   "idx": 20,
+   "label": "GOOD",
+   "max_prob": 0.595,
+   "mean_prob": 0.3,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "820178751916854",
+   "idx": 22,
+   "label": "FAIR",
+   "max_prob": 0.763,
+   "mean_prob": 0.563,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "141984351786848",
+   "idx": 23,
+   "label": "GOOD",
+   "max_prob": 0.732,
+   "mean_prob": 0.284,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "243034614277305",
+   "idx": 24,
+   "label": "FAIR",
+   "max_prob": 0.585,
+   "mean_prob": 0.233,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "762456854792405",
+   "idx": 25,
+   "label": "GOOD",
+   "max_prob": 0.617,
+   "mean_prob": 0.265,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "917742638808245",
+   "idx": 27,
+   "label": "FAIR",
+   "max_prob": 0.891,
+   "mean_prob": 0.426,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "4034504183308797",
+   "idx": 28,
+   "label": "GOOD",
+   "max_prob": 0.573,
+   "mean_prob": 0.424,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "485843285890481",
+   "idx": 30,
+   "label": "FAIR",
+   "max_prob": 0.733,
+   "mean_prob": 0.513,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "326667315779626",
+   "idx": 33,
+   "label": "GOOD",
+   "max_prob": 0.985,
+   "mean_prob": 0.637,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "2945141692433118",
+   "idx": 34,
+   "label": "GOOD",
+   "max_prob": 0.887,
+   "mean_prob": 0.416,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "168568911864165",
+   "idx": 36,
+   "label": "GOOD",
+   "max_prob": 0.608,
+   "mean_prob": 0.314,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "797961604191135",
+   "idx": 37,
+   "label": "GOOD",
+   "max_prob": 0.861,
+   "mean_prob": 0.521,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "577197850638122",
+   "idx": 42,
+   "label": "FAIR",
+   "max_prob": 0.922,
+   "mean_prob": 0.581,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "210562607332890",
+   "idx": 44,
+   "label": "GOOD",
+   "max_prob": 0.976,
+   "mean_prob": 0.48,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "339863598344654",
+   "idx": 45,
+   "label": "GOOD",
+   "max_prob": 0.956,
+   "mean_prob": 0.543,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "3534425196657300",
+   "idx": 46,
+   "label": "GOOD",
+   "max_prob": 0.885,
+   "mean_prob": 0.597,
+   "frac_damaged": 0.778
+  },
+  {
+   "id": "518965102796633",
+   "idx": 48,
+   "label": "GOOD",
+   "max_prob": 0.913,
+   "mean_prob": 0.409,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "994341041310719",
+   "idx": 49,
+   "label": "GOOD",
+   "max_prob": 0.723,
+   "mean_prob": 0.287,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "471878410562907",
+   "idx": 50,
+   "label": "GOOD",
+   "max_prob": 0.833,
+   "mean_prob": 0.359,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "2068036916672861",
+   "idx": 51,
+   "label": "FAIR",
+   "max_prob": 0.659,
+   "mean_prob": 0.295,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "465372321247997",
+   "idx": 52,
+   "label": "FAIR",
+   "max_prob": 0.544,
+   "mean_prob": 0.339,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "734949317816286",
+   "idx": 54,
+   "label": "GOOD",
+   "max_prob": 0.814,
+   "mean_prob": 0.422,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "4081193832000774",
+   "idx": 57,
+   "label": "GOOD",
+   "max_prob": 0.471,
+   "mean_prob": 0.337,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "400731730970512",
+   "idx": 58,
+   "label": "GOOD",
+   "max_prob": 0.865,
+   "mean_prob": 0.47,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "354148186062167",
+   "idx": 59,
+   "label": "GOOD",
+   "max_prob": 0.87,
+   "mean_prob": 0.542,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "571665097795439",
+   "idx": 60,
+   "label": "GOOD",
+   "max_prob": 0.887,
+   "mean_prob": 0.587,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "697854837961016",
+   "idx": 61,
+   "label": "GOOD",
+   "max_prob": 0.836,
+   "mean_prob": 0.59,
+   "frac_damaged": 0.778
+  },
+  {
+   "id": "947971945959830",
+   "idx": 62,
+   "label": "GOOD",
+   "max_prob": 0.763,
+   "mean_prob": 0.424,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "892661114643185",
+   "idx": 64,
+   "label": "GOOD",
+   "max_prob": 0.835,
+   "mean_prob": 0.485,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "587801732193079",
+   "idx": 65,
+   "label": "FAIR",
+   "max_prob": 0.939,
+   "mean_prob": 0.306,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "320682719572840",
+   "idx": 66,
+   "label": "GOOD",
+   "max_prob": 0.906,
+   "mean_prob": 0.326,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "105083975556932",
+   "idx": 67,
+   "label": "GOOD",
+   "max_prob": 0.887,
+   "mean_prob": 0.578,
+   "frac_damaged": 0.778
+  },
+  {
+   "id": "522124368806664",
+   "idx": 68,
+   "label": "GOOD",
+   "max_prob": 0.782,
+   "mean_prob": 0.438,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "380009300409714",
+   "idx": 69,
+   "label": "GOOD",
+   "max_prob": 0.727,
+   "mean_prob": 0.348,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "510573206962725",
+   "idx": 70,
+   "label": "GOOD",
+   "max_prob": 0.882,
+   "mean_prob": 0.508,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "163525265580689",
+   "idx": 71,
+   "label": "FAIR",
+   "max_prob": 0.829,
+   "mean_prob": 0.193,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "304100564726316",
+   "idx": 72,
+   "label": "GOOD",
+   "max_prob": 0.47,
+   "mean_prob": 0.148,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "1170315133430707",
+   "idx": 73,
+   "label": "GOOD",
+   "max_prob": 0.929,
+   "mean_prob": 0.51,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "476401683588222",
+   "idx": 74,
+   "label": "FAIR",
+   "max_prob": 0.822,
+   "mean_prob": 0.537,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "1364710897223445",
+   "idx": 75,
+   "label": "GOOD",
+   "max_prob": 0.588,
+   "mean_prob": 0.345,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "544190593621404",
+   "idx": 76,
+   "label": "GOOD",
+   "max_prob": 0.716,
+   "mean_prob": 0.446,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "305302017834430",
+   "idx": 77,
+   "label": "GOOD",
+   "max_prob": 0.609,
+   "mean_prob": 0.452,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "1239089146825627",
+   "idx": 78,
+   "label": "GOOD",
+   "max_prob": 0.74,
+   "mean_prob": 0.263,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "523604542406259",
+   "idx": 79,
+   "label": "GOOD",
+   "max_prob": 0.609,
+   "mean_prob": 0.362,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "193643755941024",
+   "idx": 80,
+   "label": "GOOD",
+   "max_prob": 0.568,
+   "mean_prob": 0.216,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "185774263418518",
+   "idx": 81,
+   "label": "GOOD",
+   "max_prob": 0.89,
+   "mean_prob": 0.327,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "670682580399652",
+   "idx": 82,
+   "label": "GOOD",
+   "max_prob": 0.539,
+   "mean_prob": 0.261,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "300479221626607",
+   "idx": 83,
+   "label": "FAIR",
+   "max_prob": 0.912,
+   "mean_prob": 0.507,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "474744567155125",
+   "idx": 84,
+   "label": "GOOD",
+   "max_prob": 0.915,
+   "mean_prob": 0.635,
+   "frac_damaged": 0.889
+  },
+  {
+   "id": "2911360842481331",
+   "idx": 85,
+   "label": "GOOD",
+   "max_prob": 0.917,
+   "mean_prob": 0.318,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "836171257252079",
+   "idx": 87,
+   "label": "FAIR",
+   "max_prob": 0.943,
+   "mean_prob": 0.461,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "1208964696605278",
+   "idx": 88,
+   "label": "GOOD",
+   "max_prob": 0.631,
+   "mean_prob": 0.259,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "833874963878187",
+   "idx": 89,
+   "label": "GOOD",
+   "max_prob": 0.536,
+   "mean_prob": 0.315,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "472835877127184",
+   "idx": 90,
+   "label": "GOOD",
+   "max_prob": 0.801,
+   "mean_prob": 0.435,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "583515603486965",
+   "idx": 91,
+   "label": "GOOD",
+   "max_prob": 0.833,
+   "mean_prob": 0.342,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "326447485578702",
+   "idx": 92,
+   "label": "GOOD",
+   "max_prob": 0.977,
+   "mean_prob": 0.713,
+   "frac_damaged": 0.889
+  },
+  {
+   "id": "501243810894944",
+   "idx": 93,
+   "label": "GOOD",
+   "max_prob": 0.89,
+   "mean_prob": 0.627,
+   "frac_damaged": 0.778
+  },
+  {
+   "id": "3687665441363174",
+   "idx": 94,
+   "label": "GOOD",
+   "max_prob": 0.818,
+   "mean_prob": 0.433,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "299155061615481",
+   "idx": 95,
+   "label": "GOOD",
+   "max_prob": 0.928,
+   "mean_prob": 0.575,
+   "frac_damaged": 0.778
+  },
+  {
+   "id": "300646825020268",
+   "idx": 96,
+   "label": "GOOD",
+   "max_prob": 0.352,
+   "mean_prob": 0.055,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "952924222201407",
+   "idx": 97,
+   "label": "GOOD",
+   "max_prob": 0.833,
+   "mean_prob": 0.322,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "761624501203271",
+   "idx": 98,
+   "label": "GOOD",
+   "max_prob": 0.909,
+   "mean_prob": 0.371,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "174900801215718",
+   "idx": 99,
+   "label": "GOOD",
+   "max_prob": 0.608,
+   "mean_prob": 0.349,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "518712392844152",
+   "idx": 100,
+   "label": "FAIR",
+   "max_prob": 0.889,
+   "mean_prob": 0.615,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "958305451586385",
+   "idx": 102,
+   "label": "GOOD",
+   "max_prob": 0.79,
+   "mean_prob": 0.488,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "787393715253419",
+   "idx": 103,
+   "label": "GOOD",
+   "max_prob": 0.866,
+   "mean_prob": 0.509,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "797729201391834",
+   "idx": 105,
+   "label": "GOOD",
+   "max_prob": 0.906,
+   "mean_prob": 0.386,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "931927250931001",
+   "idx": 106,
+   "label": "GOOD",
+   "max_prob": 0.669,
+   "mean_prob": 0.308,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "5434432953292509",
+   "idx": 107,
+   "label": "GOOD",
+   "max_prob": 0.768,
+   "mean_prob": 0.433,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "587521358820586",
+   "idx": 108,
+   "label": "GOOD",
+   "max_prob": 0.895,
+   "mean_prob": 0.414,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "316775026487925",
+   "idx": 109,
+   "label": "GOOD",
+   "max_prob": 0.908,
+   "mean_prob": 0.374,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "260671355786939",
+   "idx": 110,
+   "label": "FAIR",
+   "max_prob": 0.916,
+   "mean_prob": 0.253,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "1777098212457383",
+   "idx": 111,
+   "label": "GOOD",
+   "max_prob": 0.908,
+   "mean_prob": 0.337,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "745755886102339",
+   "idx": 112,
+   "label": "GOOD",
+   "max_prob": 0.731,
+   "mean_prob": 0.448,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "1706578442886592",
+   "idx": 113,
+   "label": "GOOD",
+   "max_prob": 0.79,
+   "mean_prob": 0.324,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "3266908726744904",
+   "idx": 114,
+   "label": "FAIR",
+   "max_prob": 0.99,
+   "mean_prob": 0.324,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "494370561716415",
+   "idx": 115,
+   "label": "FAIR",
+   "max_prob": 0.765,
+   "mean_prob": 0.344,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "257266372853302",
+   "idx": 116,
+   "label": "GOOD",
+   "max_prob": 0.945,
+   "mean_prob": 0.398,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "171019058358448",
+   "idx": 117,
+   "label": "GOOD",
+   "max_prob": 0.991,
+   "mean_prob": 0.7,
+   "frac_damaged": 0.889
+  },
+  {
+   "id": "213893346836413",
+   "idx": 118,
+   "label": "GOOD",
+   "max_prob": 0.636,
+   "mean_prob": 0.417,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "847315352794950",
+   "idx": 119,
+   "label": "FAIR",
+   "max_prob": 0.949,
+   "mean_prob": 0.634,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "474127780538644",
+   "idx": 120,
+   "label": "GOOD",
+   "max_prob": 0.955,
+   "mean_prob": 0.428,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "256781936145911",
+   "idx": 121,
+   "label": "GOOD",
+   "max_prob": 0.922,
+   "mean_prob": 0.603,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "947718365768990",
+   "idx": 122,
+   "label": "GOOD",
+   "max_prob": 0.583,
+   "mean_prob": 0.279,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "300909374962522",
+   "idx": 124,
+   "label": "FAIR",
+   "max_prob": 0.66,
+   "mean_prob": 0.416,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "714160003003315",
+   "idx": 125,
+   "label": "GOOD",
+   "max_prob": 0.894,
+   "mean_prob": 0.372,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "819758665619288",
+   "idx": 126,
+   "label": "GOOD",
+   "max_prob": 0.572,
+   "mean_prob": 0.3,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "177167381349741",
+   "idx": 127,
+   "label": "GOOD",
+   "max_prob": 0.772,
+   "mean_prob": 0.229,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "224266012407529",
+   "idx": 128,
+   "label": "GOOD",
+   "max_prob": 0.98,
+   "mean_prob": 0.651,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "4140168159381017",
+   "idx": 130,
+   "label": "GOOD",
+   "max_prob": 0.919,
+   "mean_prob": 0.608,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "220213286234047",
+   "idx": 131,
+   "label": "GOOD",
+   "max_prob": 0.89,
+   "mean_prob": 0.376,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "787945108558300",
+   "idx": 132,
+   "label": "FAIR",
+   "max_prob": 0.704,
+   "mean_prob": 0.417,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "124114916375509",
+   "idx": 133,
+   "label": "GOOD",
+   "max_prob": 0.794,
+   "mean_prob": 0.429,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "852508682000763",
+   "idx": 134,
+   "label": "FAIR",
+   "max_prob": 0.759,
+   "mean_prob": 0.186,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "510758243450506",
+   "idx": 135,
+   "label": "GOOD",
+   "max_prob": 0.766,
+   "mean_prob": 0.47,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "318346849671308",
+   "idx": 136,
+   "label": "GOOD",
+   "max_prob": 0.894,
+   "mean_prob": 0.446,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "3924564820957991",
+   "idx": 137,
+   "label": "GOOD",
+   "max_prob": 0.613,
+   "mean_prob": 0.475,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "1387287524959567",
+   "idx": 138,
+   "label": "FAIR",
+   "max_prob": 0.864,
+   "mean_prob": 0.701,
+   "frac_damaged": 1.0
+  },
+  {
+   "id": "160069702609189",
+   "idx": 139,
+   "label": "GOOD",
+   "max_prob": 0.862,
+   "mean_prob": 0.533,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "215205076783530",
+   "idx": 140,
+   "label": "GOOD",
+   "max_prob": 0.952,
+   "mean_prob": 0.36,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "921589341958163",
+   "idx": 141,
+   "label": "FAIR",
+   "max_prob": 0.782,
+   "mean_prob": 0.346,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "378374160226165",
+   "idx": 142,
+   "label": "GOOD",
+   "max_prob": 0.88,
+   "mean_prob": 0.282,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "526446865389562",
+   "idx": 143,
+   "label": "GOOD",
+   "max_prob": 0.881,
+   "mean_prob": 0.289,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "2250517845079708",
+   "idx": 144,
+   "label": "GOOD",
+   "max_prob": 0.726,
+   "mean_prob": 0.424,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "2958521381094575",
+   "idx": 145,
+   "label": "GOOD",
+   "max_prob": 0.58,
+   "mean_prob": 0.429,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "305766117589214",
+   "idx": 146,
+   "label": "FAIR",
+   "max_prob": 0.844,
+   "mean_prob": 0.462,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "832580827341264",
+   "idx": 147,
+   "label": "FAIR",
+   "max_prob": 0.64,
+   "mean_prob": 0.279,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "276034447524849",
+   "idx": 148,
+   "label": "GOOD",
+   "max_prob": 0.868,
+   "mean_prob": 0.555,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "1286246785110736",
+   "idx": 149,
+   "label": "GOOD",
+   "max_prob": 0.774,
+   "mean_prob": 0.464,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "305162917901495",
+   "idx": 150,
+   "label": "GOOD",
+   "max_prob": 0.45,
+   "mean_prob": 0.252,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "395900864791273",
+   "idx": 151,
+   "label": "GOOD",
+   "max_prob": 0.859,
+   "mean_prob": 0.532,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "492502311871699",
+   "idx": 152,
+   "label": "GOOD",
+   "max_prob": 0.822,
+   "mean_prob": 0.344,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "3144247605798615",
+   "idx": 154,
+   "label": "GOOD",
+   "max_prob": 0.972,
+   "mean_prob": 0.747,
+   "frac_damaged": 0.889
+  },
+  {
+   "id": "300789458356764",
+   "idx": 156,
+   "label": "GOOD",
+   "max_prob": 0.574,
+   "mean_prob": 0.463,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "1392041364488756",
+   "idx": 157,
+   "label": "GOOD",
+   "max_prob": 0.853,
+   "mean_prob": 0.332,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "781554282559645",
+   "idx": 158,
+   "label": "GOOD",
+   "max_prob": 0.72,
+   "mean_prob": 0.566,
+   "frac_damaged": 0.778
+  },
+  {
+   "id": "474668810432804",
+   "idx": 159,
+   "label": "GOOD",
+   "max_prob": 0.774,
+   "mean_prob": 0.434,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "292751962227156",
+   "idx": 160,
+   "label": "GOOD",
+   "max_prob": 0.854,
+   "mean_prob": 0.477,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "826725828222266",
+   "idx": 161,
+   "label": "GOOD",
+   "max_prob": 0.818,
+   "mean_prob": 0.38,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "515829932771357",
+   "idx": 162,
+   "label": "GOOD",
+   "max_prob": 0.73,
+   "mean_prob": 0.406,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "2904906019786372",
+   "idx": 163,
+   "label": "GOOD",
+   "max_prob": 0.765,
+   "mean_prob": 0.485,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "580633549508442",
+   "idx": 164,
+   "label": "GOOD",
+   "max_prob": 0.744,
+   "mean_prob": 0.338,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "777898269762435",
+   "idx": 165,
+   "label": "GOOD",
+   "max_prob": 0.874,
+   "mean_prob": 0.38,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "292787402380544",
+   "idx": 166,
+   "label": "FAIR",
+   "max_prob": 0.485,
+   "mean_prob": 0.174,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "311550667162656",
+   "idx": 167,
+   "label": "GOOD",
+   "max_prob": 0.731,
+   "mean_prob": 0.415,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "294726512359285",
+   "idx": 168,
+   "label": "GOOD",
+   "max_prob": 0.941,
+   "mean_prob": 0.406,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "1436486700021020",
+   "idx": 170,
+   "label": "GOOD",
+   "max_prob": 0.894,
+   "mean_prob": 0.609,
+   "frac_damaged": 0.778
+  },
+  {
+   "id": "922528394983345",
+   "idx": 171,
+   "label": "GOOD",
+   "max_prob": 0.899,
+   "mean_prob": 0.557,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "1113520549143102",
+   "idx": 172,
+   "label": "GOOD",
+   "max_prob": 0.956,
+   "mean_prob": 0.419,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "491511458855645",
+   "idx": 174,
+   "label": "GOOD",
+   "max_prob": 0.858,
+   "mean_prob": 0.515,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "159708832768344",
+   "idx": 175,
+   "label": "GOOD",
+   "max_prob": 0.77,
+   "mean_prob": 0.365,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "307079581088273",
+   "idx": 176,
+   "label": "GOOD",
+   "max_prob": 0.885,
+   "mean_prob": 0.458,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "1898185690348134",
+   "idx": 177,
+   "label": "GOOD",
+   "max_prob": 0.899,
+   "mean_prob": 0.378,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "293633409029809",
+   "idx": 178,
+   "label": "GOOD",
+   "max_prob": 0.948,
+   "mean_prob": 0.381,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "831371047728057",
+   "idx": 179,
+   "label": "GOOD",
+   "max_prob": 0.846,
+   "mean_prob": 0.478,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "187717336531226",
+   "idx": 180,
+   "label": "FAIR",
+   "max_prob": 0.342,
+   "mean_prob": 0.089,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "2960239684214717",
+   "idx": 181,
+   "label": "FAIR",
+   "max_prob": 0.706,
+   "mean_prob": 0.552,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "737271110855081",
+   "idx": 182,
+   "label": "GOOD",
+   "max_prob": 0.975,
+   "mean_prob": 0.517,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "1120481638472661",
+   "idx": 183,
+   "label": "GOOD",
+   "max_prob": 0.886,
+   "mean_prob": 0.534,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "2891283264455771",
+   "idx": 184,
+   "label": "FAIR",
+   "max_prob": 0.949,
+   "mean_prob": 0.727,
+   "frac_damaged": 1.0
+  },
+  {
+   "id": "2915375825399565",
+   "idx": 185,
+   "label": "GOOD",
+   "max_prob": 0.892,
+   "mean_prob": 0.464,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "325652788959551",
+   "idx": 186,
+   "label": "GOOD",
+   "max_prob": 0.725,
+   "mean_prob": 0.346,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "294637165695377",
+   "idx": 187,
+   "label": "GOOD",
+   "max_prob": 0.588,
+   "mean_prob": 0.406,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "779049756076622",
+   "idx": 188,
+   "label": "GOOD",
+   "max_prob": 0.235,
+   "mean_prob": 0.041,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "3955523437861982",
+   "idx": 190,
+   "label": "GOOD",
+   "max_prob": 0.846,
+   "mean_prob": 0.288,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "1113947182429649",
+   "idx": 191,
+   "label": "GOOD",
+   "max_prob": 0.99,
+   "mean_prob": 0.4,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "143681834443095",
+   "idx": 192,
+   "label": "GOOD",
+   "max_prob": 0.589,
+   "mean_prob": 0.41,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "3771465579629613",
+   "idx": 193,
+   "label": "GOOD",
+   "max_prob": 0.984,
+   "mean_prob": 0.439,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "160336719378910",
+   "idx": 194,
+   "label": "GOOD",
+   "max_prob": 0.834,
+   "mean_prob": 0.546,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "397511721270163",
+   "idx": 196,
+   "label": "GOOD",
+   "max_prob": 0.825,
+   "mean_prob": 0.406,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "297747168674838",
+   "idx": 197,
+   "label": "GOOD",
+   "max_prob": 0.865,
+   "mean_prob": 0.576,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "307114994349669",
+   "idx": 198,
+   "label": "GOOD",
+   "max_prob": 0.701,
+   "mean_prob": 0.525,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "472312857409035",
+   "idx": 202,
+   "label": "GOOD",
+   "max_prob": 0.781,
+   "mean_prob": 0.493,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "966602794081058",
+   "idx": 204,
+   "label": "GOOD",
+   "max_prob": 0.937,
+   "mean_prob": 0.332,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "482789036378145",
+   "idx": 205,
+   "label": "GOOD",
+   "max_prob": 0.882,
+   "mean_prob": 0.334,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "188500943113459",
+   "idx": 206,
+   "label": "GOOD",
+   "max_prob": 0.854,
+   "mean_prob": 0.517,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "304688254496087",
+   "idx": 208,
+   "label": "GOOD",
+   "max_prob": 0.944,
+   "mean_prob": 0.512,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "283904876751719",
+   "idx": 210,
+   "label": "GOOD",
+   "max_prob": 0.78,
+   "mean_prob": 0.43,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "821720571789998",
+   "idx": 211,
+   "label": "GOOD",
+   "max_prob": 0.682,
+   "mean_prob": 0.184,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "952543422202346",
+   "idx": 212,
+   "label": "GOOD",
+   "max_prob": 0.888,
+   "mean_prob": 0.343,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "239833021247520",
+   "idx": 213,
+   "label": "GOOD",
+   "max_prob": 0.924,
+   "mean_prob": 0.701,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "933621710802779",
+   "idx": 214,
+   "label": "GOOD",
+   "max_prob": 0.87,
+   "mean_prob": 0.408,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "801313277482370",
+   "idx": 215,
+   "label": "FAIR",
+   "max_prob": 0.431,
+   "mean_prob": 0.194,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "377448236929490",
+   "idx": 216,
+   "label": "GOOD",
+   "max_prob": 0.645,
+   "mean_prob": 0.377,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "2903128953339791",
+   "idx": 217,
+   "label": "GOOD",
+   "max_prob": 0.824,
+   "mean_prob": 0.543,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "1038528466554133",
+   "idx": 218,
+   "label": "GOOD",
+   "max_prob": 0.749,
+   "mean_prob": 0.333,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "191128479528334",
+   "idx": 219,
+   "label": "GOOD",
+   "max_prob": 0.685,
+   "mean_prob": 0.382,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "171585478222459",
+   "idx": 220,
+   "label": "GOOD",
+   "max_prob": 0.854,
+   "mean_prob": 0.442,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "1012396392973407",
+   "idx": 221,
+   "label": "GOOD",
+   "max_prob": 0.748,
+   "mean_prob": 0.401,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "2930372113948052",
+   "idx": 222,
+   "label": "GOOD",
+   "max_prob": 0.963,
+   "mean_prob": 0.378,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "616863189276871",
+   "idx": 223,
+   "label": "GOOD",
+   "max_prob": 0.676,
+   "mean_prob": 0.225,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "487739092276287",
+   "idx": 224,
+   "label": "GOOD",
+   "max_prob": 0.878,
+   "mean_prob": 0.431,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "320796179565065",
+   "idx": 225,
+   "label": "GOOD",
+   "max_prob": 0.97,
+   "mean_prob": 0.397,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "2896522493999576",
+   "idx": 226,
+   "label": "GOOD",
+   "max_prob": 0.23,
+   "mean_prob": 0.036,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "201605838242755",
+   "idx": 227,
+   "label": "GOOD",
+   "max_prob": 0.82,
+   "mean_prob": 0.472,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "793350068045488",
+   "idx": 228,
+   "label": "GOOD",
+   "max_prob": 0.917,
+   "mean_prob": 0.568,
+   "frac_damaged": 0.667
+  },
+  {
+   "id": "481106116646934",
+   "idx": 229,
+   "label": "GOOD",
+   "max_prob": 0.597,
+   "mean_prob": 0.327,
+   "frac_damaged": 0.222
+  },
+  {
+   "id": "565913704812045",
+   "idx": 232,
+   "label": "FAIR",
+   "max_prob": 0.271,
+   "mean_prob": 0.079,
+   "frac_damaged": 0.0
+  },
+  {
+   "id": "875205860007545",
+   "idx": 233,
+   "label": "GOOD",
+   "max_prob": 0.939,
+   "mean_prob": 0.382,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "626260745442511",
+   "idx": 234,
+   "label": "GOOD",
+   "max_prob": 0.624,
+   "mean_prob": 0.284,
+   "frac_damaged": 0.111
+  },
+  {
+   "id": "129143439811315",
+   "idx": 235,
+   "label": "GOOD",
+   "max_prob": 0.722,
+   "mean_prob": 0.382,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "153217840100997",
+   "idx": 236,
+   "label": "GOOD",
+   "max_prob": 0.928,
+   "mean_prob": 0.499,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "285811289845690",
+   "idx": 237,
+   "label": "GOOD",
+   "max_prob": 0.946,
+   "mean_prob": 0.438,
+   "frac_damaged": 0.333
+  },
+  {
+   "id": "307545414248763",
+   "idx": 238,
+   "label": "GOOD",
+   "max_prob": 0.916,
+   "mean_prob": 0.488,
+   "frac_damaged": 0.444
+  },
+  {
+   "id": "182748637034451",
+   "idx": 239,
+   "label": "GOOD",
+   "max_prob": 0.873,
+   "mean_prob": 0.542,
+   "frac_damaged": 0.556
+  },
+  {
+   "id": "4488215317872663",
+   "idx": 240,
+   "label": "GOOD",
+   "max_prob": 0.567,
+   "mean_prob": 0.356,
+   "frac_damaged": 0.222
+  }
+ ]
+}

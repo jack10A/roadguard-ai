@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Audit trail - RoadGuard AI{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>{{ t('Audit trail') }}</h1>
+    <div class="sub">{{ t('Every score, plan, draft, approval and rejection is appended to a hash chain.') }}</div>
+  </div>
+  <span class="badge {{ 'ok' if chain.intact else 'sim' }}">{{ 'chain intact' if chain.intact else 'chain broken' }}</span>
+</div>
+
+<div class="kpi-grid" style="grid-template-columns:repeat(4,1fr)">
+  <div class="kpi"><div class="label">{{ t('Events') }}</div><div class="value">{{ chain.events }}</div><div class="note">{{ t('since first start') }}</div></div>
+  <div class="kpi"><div class="label">{{ t('Chain status') }}</div><div class="value">{{ 'Intact' if chain.intact else 'Broken' }}</div>
+    <div class="note">{{ 'every hash matches' if chain.intact else 'broken at ' ~ chain.broken_at }}</div></div>
+  <div class="kpi"><div class="label">{{ t('Head hash') }}</div><div class="value mono" style="font-size:13px">{{ events[0].hash[:16] if events else '-' }}</div>
+    <div class="note">{{ t('latest event') }}</div></div>
+  <div class="kpi"><div class="label">{{ t('Append-only') }}</div><div class="value">{{ t('Yes') }}</div><div class="note">{{ t('SHA-256 over previous hash') }}</div></div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>{{ t('Events') }}</h2><button class="btn ghost" onclick="verify()">{{ t('Verify chain') }}</button></div>
+  <table>
+    <thead><tr><th>#</th><th>{{ t('Time') }}</th><th>{{ t('Event') }}</th><th>{{ t('Actor') }}</th><th>{{ t('Subject') }}</th><th>{{ t('Detail') }}</th><th>{{ t('Hash') }}</th></tr></thead>
+    <tbody>
+    {% for e in events %}
+      <tr>
+        <td class="dim num">{{ e.seq }}</td>
+        <td class="dim mono">{{ e.ts[:19].replace('T',' ') }}</td>
+        <td><b>{{ e.event }}</b></td>
+        <td>{{ e.actor }}</td>
+        <td class="mono">{{ e.subject }}</td>
+        <td class="dim mono" style="max-width:420px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ e.detail }}</td>
+        <td class="mono dim">{{ e.hash[:12] }}</td>
+      </tr>
+    {% endfor %}
+    {% if not events %}<tr><td colspan="7" class="empty">{{ t('No events yet.') }}</td></tr>{% endif %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+async function verify(){
+  const r = await fetch('/api/audit/verify'); const d = await r.json();
+  toast(d.intact ? `Chain intact across ${d.events} events` : `Chain broken at ${d.broken_at}`);
+}
+</script>
+{% endblock %}

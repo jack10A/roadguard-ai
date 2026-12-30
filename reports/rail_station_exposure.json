@@ -1,0 +1,78 @@
+{
+ "source": "egypttrains.com station pages, 649 stations with daily train counts, last updated 3 Dec 2026; independent timetable site, not ENR",
+ "stations_listed": 649,
+ "stations_matched_to_osm": 90,
+ "segments": {
+  "two": 2000,
+  "one": 1013,
+  "none": 1115
+ },
+ "implied_mean_trains_per_day": 31.8,
+ "regional": {
+  "Central": {
+   "km": 2184.8,
+   "train_km_per_day": 79510.2,
+   "predicted_2025": 84.6,
+   "actual_2025": 36,
+   "error": 48.6
+  },
+  "East Delta": {
+   "km": 888.2,
+   "train_km_per_day": 18041.1,
+   "predicted_2025": 19.2,
+   "actual_2025": 16,
+   "error": 3.2
+  },
+  "West Delta": {
+   "km": 816.3,
+   "train_km_per_day": 22207.4,
+   "predicted_2025": 23.6,
+   "actual_2025": 19,
+   "error": 4.6
+  },
+  "Mid Delta": {
+   "km": 873.2,
+   "train_km_per_day": 28356.8,
+   "predicted_2025": 30.2,
+   "actual_2025": 41,
+   "error": -10.8
+  },
+  "Mid Region": {
+   "km": 398.0,
+   "train_km_per_day": 12792.5,
+   "predicted_2025": 13.6,
+   "actual_2025": 41,
+   "error": -27.4
+  },
+  "South": {
+   "km": 1334.0,
+   "train_km_per_day": 45886.3,
+   "predicted_2025": 48.8,
+   "actual_2025": 17,
+   "error": 31.8
+  }
+ },
+ "spearman": -0.143,
+ "mae": 21.07,
+ "crossing_variant": {
+  "spearman": -0.143,
+  "mae": 20.53,
+  "predicted_2025": {
+   "Central": 85.5,
+   "East Delta": 20.6,
+   "West Delta": 23.1,
+   "Mid Delta": 32.3,
+   "Mid Region": 13.1,
+   "South": 45.4
+  },
+  "crossings_per_km": {
+   "Central": 0.3694,
+   "East Delta": 0.5663,
+   "West Delta": 0.2597,
+   "Mid Delta": 0.5612,
+   "Mid Region": 0.2186,
+   "South": 0.1139
+  }
+ },
+ "national_scale_error_pct": 29.4
+}

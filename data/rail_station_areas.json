@@ -1,0 +1,3896 @@
+[
+{
+"slug": "minuf",
+"name": "Minuf",
+"area": "Central Area|Middle Delta",
+"daily": 84
+},
+{
+"slug": "berket-saba",
+"name": "Berket Saba",
+"area": "Central Area|Middle Delta",
+"daily": 52
+},
+{
+"slug": "quesna",
+"name": "Quesna",
+"area": "Central Area|Middle Delta",
+"daily": 49
+},
+{
+"slug": "kafr-dawoud",
+"name": "Kafr Dawoud",
+"area": "Central Area|Middle Delta",
+"daily": 44
+},
+{
+"slug": "ashmun",
+"name": "Ashmun",
+"area": "Central Area|Middle Delta",
+"daily": 38
+},
+{
+"slug": "khatatbah",
+"name": "Khatatbah",
+"area": "Central Area|Middle Delta",
+"daily": 38
+},
+{
+"slug": "hilwasi",
+"name": "Hilwasi",
+"area": "Central Area|Middle Delta",
+"daily": 36
+},
+{
+"slug": "tala",
+"name": "Tala",
+"area": "Central Area|Middle Delta",
+"daily": 36
+},
+{
+"slug": "derwah",
+"name": "Derwah",
+"area": "Central Area|Middle Delta",
+"daily": 36
+},
+{
+"slug": "samadun",
+"name": "Samadun",
+"area": "Central Area|Middle Delta",
+"daily": 36
+},
+{
+"slug": "shebeen-kom-o",
+"name": "Shebeen Kom O",
+"area": "Central Area|Middle Delta",
+"daily": 36
+},
+{
+"slug": "shatanof",
+"name": "Shatanof",
+"area": "Central Area|Middle Delta",
+"daily": 36
+},
+{
+"slug": "batanun",
+"name": "Batanun",
+"area": "Central Area|Middle Delta",
+"daily": 34
+},
+{
+"slug": "hilwasi-b",
+"name": "Hilwasi B",
+"area": "Central Area|Middle Delta",
+"daily": 34
+},
+{
+"slug": "ramlat-injib",
+"name": "Ramlat Injib",
+"area": "Central Area|Middle Delta",
+"daily": 34
+},
+{
+"slug": "shebeen-kom-n",
+"name": "Shebeen Kom N",
+"area": "Central Area|Middle Delta",
+"daily": 34
+},
+{
+"slug": "shanawan",
+"name": "Shanawan",
+"area": "Central Area|Middle Delta",
+"daily": 34
+},
+{
+"slug": "hamoul",
+"name": "Hamoul",
+"area": "Central Area|Middle Delta",
+"daily": 33
+},
+{
+"slug": "tarranah",
+"name": "Tarranah",
+"area": "Central Area|Middle Delta",
+"daily": 32
+},
+{
+"slug": "badr-mosque",
+"name": "Badr Mosque",
+"area": "Central Area|Middle Delta",
+"daily": 32
+},
+{
+"slug": "kamshush",
+"name": "Kamshush",
+"area": "Central Area|Middle Delta",
+"daily": 32
+},
+{
+"slug": "shama",
+"name": "Shama",
+"area": "Central Area|Middle Delta",
+"daily": 31
+},
+{
+"slug": "kafr-sanabisah",
+"name": "Kafr Sanabisah",
+"area": "Central Area|Middle Delta",
+"daily": 31
+},
+{
+"slug": "kafr-sarawah",
+"name": "Kafr Sarawah",
+"area": "Central Area|Middle Delta",
+"daily": 31
+},
+{
+"slug": "mahallat-subk",
+"name": "Mahallat Subk",
+"area": "Central Area|Middle Delta",
+"daily": 31
+},
+{
+"slug": "akhmas",
+"name": "Akhmas",
+"area": "Central Area|Middle Delta",
+"daily": 29
+},
+{
+"slug": "tanbadi",
+"name": "Tanbadi",
+"area": "Central Area|Middle Delta",
+"daily": 29
+},
+{
+"slug": "kafr-batanun",
+"name": "Kafr Batanun",
+"area": "Central Area|Middle Delta",
+"daily": 29
+},
+{
+"slug": "kafr-tabluha",
+"name": "Kafr Tabluha",
+"area": "Central Area|Middle Delta",
+"daily": 29
+},
+{
+"slug": "istanha",
+"name": "Istanha",
+"area": "Central Area|Middle Delta",
+"daily": 24
+},
+{
+"slug": "bagour",
+"name": "Bagour",
+"area": "Central Area|Middle Delta",
+"daily": 24
+},
+{
+"slug": "jarawan",
+"name": "Jarawan",
+"area": "Central Area|Middle Delta",
+"daily": 24
+},
+{
+"slug": "subk-dahhak",
+"name": "Subk Dahhak",
+"area": "Central Area|Middle Delta",
+"daily": 24
+},
+{
+"slug": "sirs-layyanah",
+"name": "Sirs Layyanah",
+"area": "Central Area|Middle Delta",
+"daily": 24
+},
+{
+"slug": "kafr-bata",
+"name": "Kafr Bata",
+"area": "Central Area|Middle Delta",
+"daily": 24
+},
+{
+"slug": "kafr-shobra-zanji",
+"name": "Kafr Shobra Zanji",
+"area": "Central Area|Middle Delta",
+"daily": 24
+},
+{
+"slug": "mit-wusta",
+"name": "Mit Wusta",
+"area": "Central Area|Middle Delta",
+"daily": 24
+},
+{
+"slug": "baqsa",
+"name": "Baqsa",
+"area": "Central Area|Middle Delta",
+"daily": 20
+},
+{
+"slug": "shobra-bukhum",
+"name": "Shobra Bukhum",
+"area": "Central Area|Middle Delta",
+"daily": 20
+},
+{
+"slug": "mit-barh",
+"name": "Mit Barh",
+"area": "Central Area|Middle Delta",
+"daily": 20
+},
+{
+"slug": "shohada",
+"name": "Shohada",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "iraqiyyah",
+"name": "Iraqiyyah",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "beshtami",
+"name": "Beshtami",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "daynasour",
+"name": "Daynasour",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "dinshaway",
+"name": "Dinshaway",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "zawiyat-baqli",
+"name": "Zawiyat Baqli",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "sengerg",
+"name": "Sengerg",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "tunub",
+"name": "Tunub",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "izbat-hutaym",
+"name": "Izbat Hutaym",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "ashma",
+"name": "Ashma",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "amrus",
+"name": "Amrus",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "kom-mazin",
+"name": "Kom Mazin",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "monshaat-sultan",
+"name": "Monshaat Sultan",
+"area": "Central Area|Middle Delta",
+"daily": 18
+},
+{
+"slug": "al-sadat",
+"name": "Al Sadat",
+"area": "Central Area|Middle Delta",
+"daily": 10
+},
+{
+"slug": "arab-raml",
+"name": "Arab Raml",
+"area": "Central Area|Middle Delta",
+"daily": 2
+},
+{
+"slug": "tanta",
+"name": "Tanta",
+"area": "Middle Delta",
+"daily": 210
+},
+{
+"slug": "mahallat-rouh",
+"name": "Mahallat Rouh",
+"area": "Middle Delta",
+"daily": 92
+},
+{
+"slug": "kafr-zayat",
+"name": "Kafr Zayat",
+"area": "Middle Delta",
+"daily": 62
+},
+{
+"slug": "mahalla-kubra",
+"name": "Mahalla Kubra",
+"area": "Middle Delta",
+"daily": 56
+},
+{
+"slug": "shebshir-hessah",
+"name": "Shebshir Hessah",
+"area": "Middle Delta",
+"daily": 52
+},
+{
+"slug": "ragdiah",
+"name": "Ragdiah",
+"area": "Middle Delta",
+"daily": 51
+},
+{
+"slug": "santa",
+"name": "Santa",
+"area": "Middle Delta",
+"daily": 51
+},
+{
+"slug": "samannoud",
+"name": "Samannoud",
+"area": "Middle Delta",
+"daily": 49
+},
+{
+"slug": "zefta",
+"name": "Zefta",
+"area": "Middle Delta",
+"daily": 45
+},
+{
+"slug": "mit-assas",
+"name": "Mit Assas",
+"area": "Middle Delta",
+"daily": 30
+},
+{
+"slug": "kafr-selim",
+"name": "Kafr Selim",
+"area": "Middle Delta",
+"daily": 29
+},
+{
+"slug": "ebshway",
+"name": "Ebshway",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "shin",
+"name": "Shin",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "segin",
+"name": "Segin",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "saft-turab",
+"name": "Saft Turab",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "ghazl-mahalla",
+"name": "Ghazl Mahalla",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "qotur",
+"name": "Qotur",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "manshyt-bakry",
+"name": "Manshyt Bakry",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "minyat-shentena-ayash",
+"name": "Minyat Shentena Ayash",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "rahbayn",
+"name": "Rahbayn",
+"area": "Middle Delta",
+"daily": 27
+},
+{
+"slug": "kafr-arab",
+"name": "Kafr Arab",
+"area": "Middle Delta",
+"daily": 27
+},
+{
+"slug": "mahallat-abo-ali-qantara",
+"name": "Mahallat Abo Ali Qantara",
+"area": "Middle Delta",
+"daily": 27
+},
+{
+"slug": "mit-khalaf",
+"name": "Mit Khalaf",
+"area": "Middle Delta",
+"daily": 27
+},
+{
+"slug": "ibrahimiah",
+"name": "Ibrahimiah",
+"area": "Middle Delta",
+"daily": 23
+},
+{
+"slug": "hwin",
+"name": "Hwin",
+"area": "Middle Delta",
+"daily": 23
+},
+{
+"slug": "el-gemeizah",
+"name": "El Gemeizah",
+"area": "Middle Delta",
+"daily": 22
+},
+{
+"slug": "el-qersheyah",
+"name": "El Qersheyah",
+"area": "Middle Delta",
+"daily": 22
+},
+{
+"slug": "balkiim",
+"name": "Balkiim",
+"area": "Middle Delta",
+"daily": 22
+},
+{
+"slug": "shobraqas",
+"name": "Shobraqas",
+"area": "Middle Delta",
+"daily": 22
+},
+{
+"slug": "shandalat",
+"name": "Shandalat",
+"area": "Middle Delta",
+"daily": 22
+},
+{
+"slug": "menyah-el-bandarah",
+"name": "Menyah El Bandarah",
+"area": "Middle Delta",
+"daily": 22
+},
+{
+"slug": "mit-hebeish-q",
+"name": "Mit Hebeish Q",
+"area": "Middle Delta",
+"daily": 22
+},
+{
+"slug": "ismail-sedky",
+"name": "Ismail Sedky",
+"area": "Middle Delta",
+"daily": 20
+},
+{
+"slug": "tafahna-azab",
+"name": "Tafahna Azab",
+"area": "Middle Delta",
+"daily": 20
+},
+{
+"slug": "saad-zaghloul",
+"name": "Saad Zaghloul",
+"area": "Middle Delta",
+"daily": 20
+},
+{
+"slug": "mansour-basha",
+"name": "Mansour Basha",
+"area": "Middle Delta",
+"daily": 20
+},
+{
+"slug": "mit-harun",
+"name": "Mit Harun",
+"area": "Middle Delta",
+"daily": 20
+},
+{
+"slug": "samlaweyah",
+"name": "Samlaweyah",
+"area": "Middle Delta",
+"daily": 19
+},
+{
+"slug": "monshaah-kubra",
+"name": "Monshaah Kubra",
+"area": "Middle Delta",
+"daily": 19
+},
+{
+"slug": "major-abd-satar",
+"name": "Major Abd Satar",
+"area": "Middle Delta",
+"daily": 19
+},
+{
+"slug": "nahtay",
+"name": "Nahtay",
+"area": "Middle Delta",
+"daily": 19
+},
+{
+"slug": "daljamun",
+"name": "Daljamun",
+"area": "Middle Delta",
+"daily": 18
+},
+{
+"slug": "qasr-nasr-din",
+"name": "Qasr Nasr Din",
+"area": "Middle Delta",
+"daily": 18
+},
+{
+"slug": "kafr-mishlah",
+"name": "Kafr Mishlah",
+"area": "Middle Delta",
+"daily": 18
+},
+{
+"slug": "mishlah",
+"name": "Mishlah",
+"area": "Middle Delta",
+"daily": 18
+},
+{
+"slug": "zagazig",
+"name": "Zagazig",
+"area": "East Delta",
+"daily": 109
+},
+{
+"slug": "abo-kibir",
+"name": "Abo Kibir",
+"area": "East Delta",
+"daily": 51
+},
+{
+"slug": "abo-hammad",
+"name": "Abo Hammad",
+"area": "East Delta",
+"daily": 38
+},
+{
+"slug": "menyet-qamh",
+"name": "Menyet Qamh",
+"area": "East Delta",
+"daily": 37
+},
+{
+"slug": "hihya",
+"name": "Hihya",
+"area": "East Delta",
+"daily": 35
+},
+{
+"slug": "abo-swer",
+"name": "Abo Swer",
+"area": "East Delta",
+"daily": 34
+},
+{
+"slug": "faqus",
+"name": "Faqus",
+"area": "East Delta",
+"daily": 34
+},
+{
+"slug": "inshas",
+"name": "Inshas",
+"area": "East Delta",
+"daily": 28
+},
+{
+"slug": "belbes",
+"name": "Belbes",
+"area": "East Delta",
+"daily": 28
+},
+{
+"slug": "mashtul",
+"name": "Mashtul",
+"area": "East Delta",
+"daily": 28
+},
+{
+"slug": "bardein",
+"name": "Bardein",
+"area": "East Delta",
+"daily": 27
+},
+{
+"slug": "bayrum",
+"name": "Bayrum",
+"area": "East Delta",
+"daily": 26
+},
+{
+"slug": "ghaba",
+"name": "Ghaba",
+"area": "East Delta",
+"daily": 26
+},
+{
+"slug": "fadadnah",
+"name": "Fadadnah",
+"area": "East Delta",
+"daily": 26
+},
+{
+"slug": "khalafallah",
+"name": "Khalafallah",
+"area": "East Delta",
+"daily": 26
+},
+{
+"slug": "shirshimah",
+"name": "Shirshimah",
+"area": "East Delta",
+"daily": 26
+},
+{
+"slug": "kafr-saqr",
+"name": "Kafr Saqr",
+"area": "East Delta",
+"daily": 25
+},
+{
+"slug": "abaza",
+"name": "Abaza",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "akyad",
+"name": "Akyad",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "drakh",
+"name": "Drakh",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "salheya",
+"name": "Salheya",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "adawyh",
+"name": "Adawyh",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "azzazi",
+"name": "Azzazi",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "kabaysha",
+"name": "Kabaysha",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "geheinah",
+"name": "Geheinah",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "kafr-haj-omar",
+"name": "Kafr Haj Omar",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "kafr-msalamya",
+"name": "Kafr Msalamya",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "abo-yassin",
+"name": "Abo Yassin",
+"area": "East Delta",
+"daily": 23
+},
+{
+"slug": "harayah-raznah",
+"name": "Harayah Raznah",
+"area": "East Delta",
+"daily": 23
+},
+{
+"slug": "awlad-seif",
+"name": "Awlad Seif",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "zagazig-university",
+"name": "Zagazig University",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "asluji",
+"name": "Asluji",
+"area": "East Delta",
+"daily": 20
+},
+{
+"slug": "naghas",
+"name": "Naghas",
+"area": "East Delta",
+"daily": 20
+},
+{
+"slug": "om-zein",
+"name": "Om Zein",
+"area": "East Delta",
+"daily": 20
+},
+{
+"slug": "bir-imarah",
+"name": "Bir Imarah",
+"area": "East Delta",
+"daily": 20
+},
+{
+"slug": "tall-rozan",
+"name": "Tall Rozan",
+"area": "East Delta",
+"daily": 20
+},
+{
+"slug": "salamant",
+"name": "Salamant",
+"area": "East Delta",
+"daily": 20
+},
+{
+"slug": "bouha",
+"name": "Bouha",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "kafr-halaby",
+"name": "Kafr Halaby",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "badawy",
+"name": "Badawy",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "shibat-nakariyah",
+"name": "Shibat Nakariyah",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "kafr-ashraf",
+"name": "Kafr Ashraf",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "mit-abo-orabi",
+"name": "Mit Abo Orabi",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "nazlet-khayal",
+"name": "Nazlet Khayal",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "aziziyyah",
+"name": "Aziziyyah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "jadidah",
+"name": "Jadidah",
+"area": "East Delta",
+"daily": 15
+},
+{
+"slug": "az-zanklun",
+"name": "Az Zanklun",
+"area": "East Delta",
+"daily": 15
+},
+{
+"slug": "kom-halin",
+"name": "Kom Halin",
+"area": "East Delta",
+"daily": 15
+},
+{
+"slug": "qaraqrah",
+"name": "Qaraqrah",
+"area": "East Delta",
+"daily": 13
+},
+{
+"slug": "mahjar-abo-hammad",
+"name": "Mahjar Abo Hammad",
+"area": "East Delta",
+"daily": 13
+},
+{
+"slug": "mit-yazid",
+"name": "Mit Yazid",
+"area": "East Delta",
+"daily": 13
+},
+{
+"slug": "sawah",
+"name": "Sawah",
+"area": "East Delta",
+"daily": 12
+},
+{
+"slug": "ashkor",
+"name": "Ashkor",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "el-saadna",
+"name": "El Saadna",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "el-samaana",
+"name": "El Samaana",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "shabanat",
+"name": "Shabanat",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "el-shaheed-abd-el-moniem-reyad",
+"name": "El Shaheed Abd El Moniem Reyad",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "saft-hinnah",
+"name": "Saft Hinnah",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "gazalet-abdoon",
+"name": "Gazalet Abdoon",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "mansoura",
+"name": "Mansoura",
+"area": "East Delta",
+"daily": 103
+},
+{
+"slug": "shirbin",
+"name": "Shirbin",
+"area": "East Delta",
+"daily": 53
+},
+{
+"slug": "talkha",
+"name": "Talkha",
+"area": "East Delta",
+"daily": 49
+},
+{
+"slug": "mit-ghamer",
+"name": "Mit Ghamer",
+"area": "East Delta",
+"daily": 45
+},
+{
+"slug": "sandub",
+"name": "Sandub",
+"area": "East Delta",
+"daily": 39
+},
+{
+"slug": "basandilah",
+"name": "Basandilah",
+"area": "East Delta",
+"daily": 33
+},
+{
+"slug": "belkas",
+"name": "Belkas",
+"area": "East Delta",
+"daily": 33
+},
+{
+"slug": "al-mahfouza",
+"name": "Al Mahfouza",
+"area": "East Delta",
+"daily": 27
+},
+{
+"slug": "mit-korma",
+"name": "Mit Korma",
+"area": "East Delta",
+"daily": 27
+},
+{
+"slug": "senbellawein",
+"name": "Senbellawein",
+"area": "East Delta",
+"daily": 25
+},
+{
+"slug": "barqin",
+"name": "Barqin",
+"area": "East Delta",
+"daily": 25
+},
+{
+"slug": "abo-shuquq",
+"name": "Abo Shuquq",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "tafhna-ashraf",
+"name": "Tafhna Ashraf",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "ras-khaleej",
+"name": "Ras Khaleej",
+"area": "East Delta",
+"daily": 23
+},
+{
+"slug": "baqliyyah",
+"name": "Baqliyyah",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "tawilah",
+"name": "Tawilah",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "batrah",
+"name": "Batrah",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "daysat",
+"name": "Daysat",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "semad-talkha",
+"name": "Semad Talkha",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "shirinqash",
+"name": "Shirinqash",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "mit-antar",
+"name": "Mit Antar",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "buhut",
+"name": "Buhut",
+"area": "East Delta",
+"daily": 21
+},
+{
+"slug": "kafr-shennawy",
+"name": "Kafr Shennawy",
+"area": "East Delta",
+"daily": 21
+},
+{
+"slug": "manshyt-badrawy",
+"name": "Manshyt Badrawy",
+"area": "East Delta",
+"daily": 21
+},
+{
+"slug": "shawah",
+"name": "Shawah",
+"area": "East Delta",
+"daily": 19
+},
+{
+"slug": "zurayqi",
+"name": "Zurayqi",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "dandit",
+"name": "Dandit",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "shobra-qubala",
+"name": "Shobra Qubala",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "taranis-arab",
+"name": "Taranis Arab",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "kafr-wazir",
+"name": "Kafr Wazir",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "mit-qershi",
+"name": "Mit Qershi",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "hikal-basha",
+"name": "Hikal Basha",
+"area": "East Delta",
+"daily": 18
+},
+{
+"slug": "ashmoun-romman",
+"name": "Ashmoun Romman",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "jamaliyah",
+"name": "Jamaliyah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "hag-khaleel",
+"name": "Hag Khaleel",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "khashashnah",
+"name": "Khashashnah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "danabiq",
+"name": "Danabiq",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "riyad",
+"name": "Riyad",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "saadwa",
+"name": "Saadwa",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "sabreyah",
+"name": "Sabreyah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "kurdi",
+"name": "Kurdi",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "matariyah",
+"name": "Matariyah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "manzalah",
+"name": "Manzalah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "dar-salam",
+"name": "Dar Salam",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "dikirnis",
+"name": "Dikirnis",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "salamoun",
+"name": "Salamoun",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "shuha",
+"name": "Shuha",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "asafrah-manzalah",
+"name": "Asafrah Manzalah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "kafr-hatabah",
+"name": "Kafr Hatabah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "kafr-dabbusi",
+"name": "Kafr Dabbusi",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "kafr-allam",
+"name": "Kafr Allam",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mahallat-damanah",
+"name": "Mahallat Damanah",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mit-khouly",
+"name": "Mit Khouly",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mit-hadid",
+"name": "Mit Hadid",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mit-khodeir",
+"name": "Mit Khodeir",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mit-salsil",
+"name": "Mit Salsil",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mit-sharaf",
+"name": "Mit Sharaf",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mit-dafer",
+"name": "Mit Dafer",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mit-asem",
+"name": "Mit Asem",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mit-marga-selsil",
+"name": "Mit Marga Selsil",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "mothalath-sandoub",
+"name": "Mothalath Sandoub",
+"area": "East Delta",
+"daily": 5
+},
+{
+"slug": "kom-nour",
+"name": "Kom Nour",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "damanhour",
+"name": "Damanhour",
+"area": "West Delta",
+"daily": 98
+},
+{
+"slug": "itay-barud",
+"name": "Itay Barud",
+"area": "West Delta",
+"daily": 86
+},
+{
+"slug": "modiriyat-tahrir",
+"name": "Modiriyat Tahrir",
+"area": "West Delta",
+"daily": 41
+},
+{
+"slug": "tairyyah-b",
+"name": "Tairyyah B",
+"area": "West Delta",
+"daily": 40
+},
+{
+"slug": "kom-hamada",
+"name": "Kom Hamada",
+"area": "West Delta",
+"daily": 40
+},
+{
+"slug": "waqid",
+"name": "Waqid",
+"area": "West Delta",
+"daily": 40
+},
+{
+"slug": "busayli",
+"name": "Busayli",
+"area": "West Delta",
+"daily": 39
+},
+{
+"slug": "abo-homos",
+"name": "Abo Homos",
+"area": "West Delta",
+"daily": 35
+},
+{
+"slug": "birijat",
+"name": "Birijat",
+"area": "West Delta",
+"daily": 35
+},
+{
+"slug": "kafr-dawar",
+"name": "Kafr Dawar",
+"area": "West Delta",
+"daily": 35
+},
+{
+"slug": "saft-inab",
+"name": "Saft Inab",
+"area": "West Delta",
+"daily": 32
+},
+{
+"slug": "abo-khawi",
+"name": "Abo Khawi",
+"area": "West Delta",
+"daily": 31
+},
+{
+"slug": "tairyyah",
+"name": "Tairyyah",
+"area": "West Delta",
+"daily": 31
+},
+{
+"slug": "kafr-bulin",
+"name": "Kafr Bulin",
+"area": "West Delta",
+"daily": 31
+},
+{
+"slug": "monshaat-abo-rayyah",
+"name": "Monshaat Abo Rayyah",
+"area": "West Delta",
+"daily": 31
+},
+{
+"slug": "ethaad",
+"name": "Ethaad",
+"area": "West Delta",
+"daily": 30
+},
+{
+"slug": "qilishan",
+"name": "Qilishan",
+"area": "West Delta",
+"daily": 29
+},
+{
+"slug": "naqidi",
+"name": "Naqidi",
+"area": "West Delta",
+"daily": 28
+},
+{
+"slug": "sanhur",
+"name": "Sanhur",
+"area": "West Delta",
+"daily": 27
+},
+{
+"slug": "khazan",
+"name": "Khazan",
+"area": "West Delta",
+"daily": 25
+},
+{
+"slug": "rahmaniah",
+"name": "Rahmaniah",
+"area": "West Delta",
+"daily": 25
+},
+{
+"slug": "hwariah",
+"name": "Hwariah",
+"area": "West Delta",
+"daily": 25
+},
+{
+"slug": "fath",
+"name": "Fath",
+"area": "West Delta",
+"daily": 21
+},
+{
+"slug": "kafr-beni-helal",
+"name": "Kafr Beni Helal",
+"area": "West Delta",
+"daily": 21
+},
+{
+"slug": "nefrah",
+"name": "Nefrah",
+"area": "West Delta",
+"daily": 21
+},
+{
+"slug": "edfeena-el-gadeeda",
+"name": "Edfeena El Gadeeda",
+"area": "West Delta",
+"daily": 19
+},
+{
+"slug": "el-hamad",
+"name": "El Hamad",
+"area": "West Delta",
+"daily": 19
+},
+{
+"slug": "taqato-edfeena",
+"name": "Taqato Edfeena",
+"area": "West Delta",
+"daily": 19
+},
+{
+"slug": "mahalet-el-amir",
+"name": "Mahalet El Amir",
+"area": "West Delta",
+"daily": 19
+},
+{
+"slug": "tawfiqiah",
+"name": "Tawfiqiah",
+"area": "West Delta",
+"daily": 17
+},
+{
+"slug": "idku",
+"name": "Idku",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "abaadiah",
+"name": "Abaadiah",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "damietty",
+"name": "Damietty",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "el-zeraah",
+"name": "El Zeraah",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "tabya",
+"name": "Tabya",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "tarh",
+"name": "Tarh",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "el-magdeya",
+"name": "El Magdeya",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "maadeyah",
+"name": "Maadeyah",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "lago-idku",
+"name": "Lago Idku",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "borg-rasheed",
+"name": "Borg Rasheed",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "rasheed",
+"name": "Rasheed",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "abo-qir-fertilizer",
+"name": "Abo Qir Fertilizer",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "manshyt-amel",
+"name": "Manshyt Amel",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "miah",
+"name": "Miah",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "el-mashtal",
+"name": "El-Mashtal",
+"area": "West Delta",
+"daily": 10
+},
+{
+"slug": "kafr-el-gazzar",
+"name": "Kafr El Gazzar",
+"area": "West Delta",
+"daily": 10
+},
+{
+"slug": "banha",
+"name": "Banha",
+"area": "Central Area",
+"daily": 149
+},
+{
+"slug": "shobra-khemah",
+"name": "Shobra Khemah",
+"area": "Central Area",
+"daily": 125
+},
+{
+"slug": "qalyoub",
+"name": "Qalyoub",
+"area": "Central Area",
+"daily": 89
+},
+{
+"slug": "shibin-qanatir",
+"name": "Shibin Qanatir",
+"area": "Central Area",
+"daily": 60
+},
+{
+"slug": "qanatir-n",
+"name": "New Qanatir",
+"area": "Central Area",
+"daily": 42
+},
+{
+"slug": "qalyoub-b",
+"name": "Qalyoub El Balad",
+"area": "Central Area",
+"daily": 40
+},
+{
+"slug": "shalaqan",
+"name": "Shalaqan",
+"area": "Central Area",
+"daily": 37
+},
+{
+"slug": "23-july",
+"name": "23 July",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "abu-zaabal",
+"name": "Abu Zaabal",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "el-gabal-el-asfar",
+"name": "El Gabal El Asfar",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "el-khanka",
+"name": "El Khanka",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "el-shobak",
+"name": "El Shobak",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "el-alyqat",
+"name": "El Alyqat",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "el-qalag",
+"name": "El Qalag",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "el-qalag-el-balad",
+"name": "El Qalag El Balad",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "mahager-abu-zaabal",
+"name": "Mahager Abu Zaabal",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "msnshia-el-gabal-el-asfar",
+"name": "Msnshia El Gabal El Asfar",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "mnyh-shebin-al-kanater",
+"name": "Mnyh Shebin Al Kanater",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "nawa",
+"name": "Nawa",
+"area": "Central Area",
+"daily": 27
+},
+{
+"slug": "tahanub",
+"name": "Tahanub",
+"area": "Central Area",
+"daily": 26
+},
+{
+"slug": "toukh",
+"name": "Toukh",
+"area": "Central Area",
+"daily": 26
+},
+{
+"slug": "kafr-ramadah",
+"name": "Kafr Ramadah",
+"area": "Central Area",
+"daily": 25
+},
+{
+"slug": "zahawiyin",
+"name": "Zahawiyin",
+"area": "Central Area",
+"daily": 24
+},
+{
+"slug": "kafr-shebeen",
+"name": "Kafr Shebeen",
+"area": "Central Area",
+"daily": 24
+},
+{
+"slug": "kafr-taha",
+"name": "Kafr Taha",
+"area": "Central Area",
+"daily": 24
+},
+{
+"slug": "damallu",
+"name": "Damallu",
+"area": "Central Area",
+"daily": 20
+},
+{
+"slug": "shiblanjah",
+"name": "Shiblanjah",
+"area": "Central Area",
+"daily": 20
+},
+{
+"slug": "mit-hufiyyin",
+"name": "Mit Hufiyyin",
+"area": "Central Area",
+"daily": 20
+},
+{
+"slug": "warwarah",
+"name": "Warwarah",
+"area": "Central Area",
+"daily": 20
+},
+{
+"slug": "qaha",
+"name": "Qaha",
+"area": "Central Area",
+"daily": 19
+},
+{
+"slug": "monshaat-kiram",
+"name": "Monshaat Kiram",
+"area": "Central Area",
+"daily": 19
+},
+{
+"slug": "el-tayaran",
+"name": "El Tayaran",
+"area": "Central Area",
+"daily": 18
+},
+{
+"slug": "menyet-sebaa",
+"name": "Menyet Sebaa",
+"area": "Central Area",
+"daily": 13
+},
+{
+"slug": "sandanhour",
+"name": "Sandanhour",
+"area": "Central Area",
+"daily": 2
+},
+{
+"slug": "qleen",
+"name": "Qleen",
+"area": "Middle Delta",
+"daily": 58
+},
+{
+"slug": "desouk",
+"name": "Desouk",
+"area": "Middle Delta",
+"daily": 40
+},
+{
+"slug": "kafr-sheikh",
+"name": "Kafr Sheikh",
+"area": "Middle Delta",
+"daily": 36
+},
+{
+"slug": "sakha",
+"name": "Sakha",
+"area": "Middle Delta",
+"daily": 35
+},
+{
+"slug": "mahallat-mousa",
+"name": "Mahallat Mousa",
+"area": "Middle Delta",
+"daily": 35
+},
+{
+"slug": "nashart",
+"name": "Nashart",
+"area": "Middle Delta",
+"daily": 35
+},
+{
+"slug": "ibshan",
+"name": "Ibshan",
+"area": "Middle Delta",
+"daily": 32
+},
+{
+"slug": "kom-taweel",
+"name": "Kom Taweel",
+"area": "Middle Delta",
+"daily": 32
+},
+{
+"slug": "biyala",
+"name": "Biyala",
+"area": "Middle Delta",
+"daily": 32
+},
+{
+"slug": "sidi-ghazy",
+"name": "Sidi Ghazy",
+"area": "Middle Delta",
+"daily": 32
+},
+{
+"slug": "murabian",
+"name": "Murabian",
+"area": "Middle Delta",
+"daily": 31
+},
+{
+"slug": "qleen-b",
+"name": "Qleen B",
+"area": "Middle Delta",
+"daily": 28
+},
+{
+"slug": "shbas",
+"name": "Shbas",
+"area": "Middle Delta",
+"daily": 27
+},
+{
+"slug": "madinah",
+"name": "Madinah",
+"area": "Middle Delta",
+"daily": 25
+},
+{
+"slug": "salam",
+"name": "Salam",
+"area": "Middle Delta",
+"daily": 24
+},
+{
+"slug": "karykat",
+"name": "Karykat",
+"area": "Middle Delta",
+"daily": 24
+},
+{
+"slug": "duqmayrah",
+"name": "Duqmayrah",
+"area": "Middle Delta",
+"daily": 24
+},
+{
+"slug": "kom-hajnah",
+"name": "Kom Hajnah",
+"area": "Middle Delta",
+"daily": 24
+},
+{
+"slug": "bekatush",
+"name": "Bekatush",
+"area": "Middle Delta",
+"daily": 23
+},
+{
+"slug": "hamidiyyah",
+"name": "Hamidiyyah",
+"area": "Middle Delta",
+"daily": 23
+},
+{
+"slug": "henawi",
+"name": "Henawi",
+"area": "Middle Delta",
+"daily": 23
+},
+{
+"slug": "monshaah-soghra",
+"name": "Monshaah Soghra",
+"area": "Middle Delta",
+"daily": 23
+},
+{
+"slug": "rezqet-amay",
+"name": "Rezqet Amay",
+"area": "Middle Delta",
+"daily": 23
+},
+{
+"slug": "ezbet-godah",
+"name": "Ezbet Godah",
+"area": "Middle Delta",
+"daily": 23
+},
+{
+"slug": "gmagmun",
+"name": "Gmagmun",
+"area": "Middle Delta",
+"daily": 21
+},
+{
+"slug": "kafr-garaydah",
+"name": "Kafr Garaydah",
+"area": "Middle Delta",
+"daily": 21
+},
+{
+"slug": "kafr-gazayer",
+"name": "Kafr Gazayer",
+"area": "Middle Delta",
+"daily": 21
+},
+{
+"slug": "matobas",
+"name": "Matobas",
+"area": "Middle Delta",
+"daily": 20
+},
+{
+"slug": "el-selmia-el-baharia",
+"name": "El Selmia El Baharia",
+"area": "Middle Delta",
+"daily": 12
+},
+{
+"slug": "sidi-maarof",
+"name": "Sidi Maarof",
+"area": "Middle Delta",
+"daily": 12
+},
+{
+"slug": "shamshira",
+"name": "Shamshira",
+"area": "Middle Delta",
+"daily": 12
+},
+{
+"slug": "fouh",
+"name": "Fouh",
+"area": "Middle Delta",
+"daily": 12
+},
+{
+"slug": "qabreet",
+"name": "Qabreet",
+"area": "Middle Delta",
+"daily": 12
+},
+{
+"slug": "mahlet-malek",
+"name": "Mahlet Malek",
+"area": "Middle Delta",
+"daily": 12
+},
+{
+"slug": "menyet-el-ashraf",
+"name": "Menyet El Ashraf",
+"area": "Middle Delta",
+"daily": 12
+},
+{
+"slug": "abu-ghenima",
+"name": "Abu Ghenima",
+"area": "Middle Delta",
+"daily": 8
+},
+{
+"slug": "el-khayria",
+"name": "El Khayria",
+"area": "Middle Delta",
+"daily": 8
+},
+{
+"slug": "el-dawayda",
+"name": "El Dawayda",
+"area": "Middle Delta",
+"daily": 8
+},
+{
+"slug": "el-saada",
+"name": "El Saada",
+"area": "Middle Delta",
+"daily": 8
+},
+{
+"slug": "el-qasaby-bahary",
+"name": "El Qasaby Bahary",
+"area": "Middle Delta",
+"daily": 8
+},
+{
+"slug": "upper-egypt",
+"name": "Bashtil (Upper Egypt)",
+"area": "Central Area",
+"daily": 107
+},
+{
+"slug": "giza",
+"name": "Giza",
+"area": "Central Area",
+"daily": 106
+},
+{
+"slug": "werdan",
+"name": "Werdan",
+"area": "Central Area",
+"daily": 40
+},
+{
+"slug": "manashi",
+"name": "Manashi",
+"area": "Central Area",
+"daily": 38
+},
+{
+"slug": "ossim",
+"name": "Ossim",
+"area": "Central Area",
+"daily": 38
+},
+{
+"slug": "bashtil",
+"name": "Bashtil (Manashi Line)",
+"area": "Central Area",
+"daily": 38
+},
+{
+"slug": "bashtil-b",
+"name": "Bashtil El Balad",
+"area": "Central Area",
+"daily": 38
+},
+{
+"slug": "niklah",
+"name": "Niklah",
+"area": "Central Area",
+"daily": 38
+},
+{
+"slug": "abo-ghaleb",
+"name": "Abo Ghaleb",
+"area": "Central Area",
+"daily": 36
+},
+{
+"slug": "birqash",
+"name": "Birqash",
+"area": "Central Area",
+"daily": 34
+},
+{
+"slug": "gelatmah",
+"name": "Gelatmah",
+"area": "Central Area",
+"daily": 32
+},
+{
+"slug": "bartas",
+"name": "Bartas",
+"area": "Central Area",
+"daily": 32
+},
+{
+"slug": "kom-ahmar",
+"name": "Kom Ahmar",
+"area": "Central Area",
+"daily": 31
+},
+{
+"slug": "beni-salamah",
+"name": "Beni Salamah",
+"area": "Central Area",
+"daily": 29
+},
+{
+"slug": "ayat",
+"name": "Ayat",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "qata",
+"name": "Qata",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "zat-kom",
+"name": "Zat Kom",
+"area": "Central Area",
+"daily": 28
+},
+{
+"slug": "gezira-wastanih",
+"name": "Gezira Wastanih",
+"area": "Central Area",
+"daily": 27
+},
+{
+"slug": "qata-b",
+"name": "Qata B",
+"area": "Central Area",
+"daily": 26
+},
+{
+"slug": "badrshein",
+"name": "Badrshein",
+"area": "Central Area",
+"daily": 15
+},
+{
+"slug": "hawamdeyya",
+"name": "Hawamdeyya",
+"area": "Central Area",
+"daily": 15
+},
+{
+"slug": "mazghounah",
+"name": "Mazghounah",
+"area": "Central Area",
+"daily": 11
+},
+{
+"slug": "kafr-ammar",
+"name": "Kafr Ammar",
+"area": "Central Area",
+"daily": 11
+},
+{
+"slug": "maraziq",
+"name": "Maraziq",
+"area": "Central Area",
+"daily": 8
+},
+{
+"slug": "matanyah",
+"name": "Matanyah",
+"area": "Central Area",
+"daily": 7
+},
+{
+"slug": "qotouri",
+"name": "Qotouri",
+"area": "Central Area",
+"daily": 6
+},
+{
+"slug": "mit-qayed",
+"name": "Mit Qayed",
+"area": "Central Area",
+"daily": 4
+},
+{
+"slug": "blida",
+"name": "Blida",
+"area": "Central Area",
+"daily": 2
+},
+{
+"slug": "aswan",
+"name": "Aswan",
+"area": "Southern Area",
+"daily": 70
+},
+{
+"slug": "edfu",
+"name": "Edfu",
+"area": "Southern Area",
+"daily": 68
+},
+{
+"slug": "kom-ombo",
+"name": "Kom Ombo",
+"area": "Southern Area",
+"daily": 62
+},
+{
+"slug": "kalabsha",
+"name": "Kalabsha",
+"area": "Southern Area",
+"daily": 42
+},
+{
+"slug": "daraw",
+"name": "Daraw",
+"area": "Southern Area",
+"daily": 32
+},
+{
+"slug": "silwa-bahari",
+"name": "Silwa Bahari",
+"area": "Southern Area",
+"daily": 24
+},
+{
+"slug": "sibaiyyah",
+"name": "Sibaiyyah",
+"area": "Southern Area",
+"daily": 17
+},
+{
+"slug": "ballana",
+"name": "Ballana",
+"area": "Southern Area",
+"daily": 13
+},
+{
+"slug": "mahamid",
+"name": "Mahamid",
+"area": "Southern Area",
+"daily": 11
+},
+{
+"slug": "ramadi",
+"name": "Ramadi",
+"area": "Southern Area",
+"daily": 10
+},
+{
+"slug": "sharawnah",
+"name": "Sharawnah",
+"area": "Southern Area",
+"daily": 10
+},
+{
+"slug": "radisia",
+"name": "Radisia",
+"area": "Southern Area",
+"daily": 8
+},
+{
+"slug": "the-high-dam",
+"name": "The High Dam",
+"area": "Southern Area",
+"daily": 8
+},
+{
+"slug": "kajuj",
+"name": "Kajuj",
+"area": "Southern Area",
+"daily": 8
+},
+{
+"slug": "sheikh-haroun",
+"name": "Sheikh Haroun",
+"area": "Southern Area",
+"daily": 7
+},
+{
+"slug": "sadaka",
+"name": "Sadaka",
+"area": "Southern Area",
+"daily": 7
+},
+{
+"slug": "kima",
+"name": "Kima",
+"area": "Southern Area",
+"daily": 7
+},
+{
+"slug": "abo-resh-q",
+"name": "Abo Resh Q",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "aaqab",
+"name": "Aaqab",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "aaqab-q",
+"name": "Aaqab Q",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "jaafrah",
+"name": "Jaafrah",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "khttarah",
+"name": "Khttarah",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "retaj",
+"name": "Retaj",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "raghama",
+"name": "Raghama",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "siraj",
+"name": "Siraj",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "salam-aneibah",
+"name": "Salam Aneibah",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "sayid-said",
+"name": "Sayid Said",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "shadedh",
+"name": "Shadedh",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "shatb-b",
+"name": "Shatb B",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "tunab",
+"name": "Tunab",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "fuzah",
+"name": "Fuzah",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "gebel-silsila",
+"name": "Gebel Silsila",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "gaafar-sadik",
+"name": "Gaafar Sadik",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "khoy-n",
+"name": "Khoy N",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "dawamaria",
+"name": "Dawamaria",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "atwani",
+"name": "Atwani",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "phosphate-n",
+"name": "Phosphate N",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "kilh",
+"name": "Kilh",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "sohag",
+"name": "Sohag",
+"area": "Southern Area",
+"daily": 92
+},
+{
+"slug": "tahta",
+"name": "Tahta",
+"area": "Southern Area",
+"daily": 55
+},
+{
+"slug": "girga",
+"name": "Girga",
+"area": "Southern Area",
+"daily": 54
+},
+{
+"slug": "tima",
+"name": "Tima",
+"area": "Southern Area",
+"daily": 54
+},
+{
+"slug": "maragha",
+"name": "Maragha",
+"area": "Southern Area",
+"daily": 38
+},
+{
+"slug": "balyana",
+"name": "Balyana",
+"area": "Southern Area",
+"daily": 34
+},
+{
+"slug": "monshaa",
+"name": "Monshaa",
+"area": "Southern Area",
+"daily": 26
+},
+{
+"slug": "usayrat",
+"name": "Usayrat",
+"area": "Southern Area",
+"daily": 19
+},
+{
+"slug": "bardis",
+"name": "Bardis",
+"area": "Southern Area",
+"daily": 7
+},
+{
+"slug": "shatourah",
+"name": "Shatourah",
+"area": "Southern Area",
+"daily": 5
+},
+{
+"slug": "ahaywah",
+"name": "Ahaywah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "bindar",
+"name": "Bindar",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "el-hamadia",
+"name": "El Hamadia",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "sahel-q",
+"name": "Sahel Q",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "sayh",
+"name": "Sayh",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "sawamaah",
+"name": "Sawamaah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "isawiyyah",
+"name": "Isawiyyah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "balasfurah",
+"name": "Balasfurah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "banja",
+"name": "Banja",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "beni-hamil",
+"name": "Beni Hamil",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "jazirat-shandawil",
+"name": "Jazirat Shandawil",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "shandawil-b",
+"name": "Shandawil B",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "mzata-west",
+"name": "Mzata West",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "mishta",
+"name": "Mishta",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "ismailia",
+"name": "Ismailia",
+"area": "East Delta",
+"daily": 56
+},
+{
+"slug": "tal-kabeer",
+"name": "Tal Kabeer",
+"area": "East Delta",
+"daily": 34
+},
+{
+"slug": "qassasin",
+"name": "Qassasin",
+"area": "East Delta",
+"daily": 33
+},
+{
+"slug": "galaa-camp",
+"name": "Galaa Camp",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "nafesha",
+"name": "Nafesha",
+"area": "East Delta",
+"daily": 24
+},
+{
+"slug": "qantara-gharb",
+"name": "Qantara Gharb",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "abo-sultan",
+"name": "Abo Sultan",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "serapeum",
+"name": "Serapeum",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "fayed",
+"name": "Fayed",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "10th-of-ramadan",
+"name": "10th of Ramadan",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "saidia",
+"name": "Saidia",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "ad-dabiyyah",
+"name": "Ad Dabiyyah",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "ain-ghoseen",
+"name": "Ain Ghoseen",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "fayed-n",
+"name": "Fayed N",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "fanara",
+"name": "Fanara",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "kemt-fayed",
+"name": "Kemt Fayed",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "kasfareet",
+"name": "Kasfareet",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "sheikh-zayed",
+"name": "Sheikh Zayed",
+"area": "East Delta",
+"daily": 13
+},
+{
+"slug": "abo-gresh",
+"name": "Abo Gresh",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "baalwh",
+"name": "Baalwh",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "mohamed-baghdady",
+"name": "Mohamed Baghdady",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "mahsmh",
+"name": "Mahsmh",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "wasfih",
+"name": "Wasfih",
+"area": "East Delta",
+"daily": 10
+},
+{
+"slug": "balah",
+"name": "Balah",
+"area": "East Delta",
+"daily": 5
+},
+{
+"slug": "ferdan",
+"name": "Ferdan",
+"area": "East Delta",
+"daily": 5
+},
+{
+"slug": "qantara-sharq",
+"name": "Qantara Sharq",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "gelbana",
+"name": "Gelbana",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "qena",
+"name": "Qena",
+"area": "Southern Area",
+"daily": 76
+},
+{
+"slug": "nagaa-hammadi",
+"name": "Nagaa Hammadi",
+"area": "Southern Area",
+"daily": 76
+},
+{
+"slug": "qus",
+"name": "Qus",
+"area": "Southern Area",
+"daily": 38
+},
+{
+"slug": "abo-tesht",
+"name": "Abo Tesht",
+"area": "Southern Area",
+"daily": 35
+},
+{
+"slug": "farshut",
+"name": "Farshut",
+"area": "Southern Area",
+"daily": 33
+},
+{
+"slug": "dishna",
+"name": "Dishna",
+"area": "Southern Area",
+"daily": 32
+},
+{
+"slug": "qift",
+"name": "Qift",
+"area": "Southern Area",
+"daily": 24
+},
+{
+"slug": "abo-shousha",
+"name": "Abo Shousha",
+"area": "Southern Area",
+"daily": 6
+},
+{
+"slug": "abnoud",
+"name": "Abnoud",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "ashraf",
+"name": "Ashraf",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "ashraf-qibliyyah",
+"name": "Ashraf Qibliyyah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "barahmah",
+"name": "Barahmah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "jiziriyyah",
+"name": "Jiziriyyah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "rahmaneyah-q",
+"name": "Rahmaneyah Q",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "salmiyyah-q",
+"name": "Salmiyyah Q",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "samta-q",
+"name": "Samta Q",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "shanhoria",
+"name": "Shanhoria",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "sheikh-amer",
+"name": "Sheikh Amer",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "ayshah",
+"name": "Ayshah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "qinawiyyah",
+"name": "Qinawiyyah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "karateyah",
+"name": "Karateyah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "makhadmah",
+"name": "Makhadmah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "marashdah",
+"name": "Marashdah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "baseineyah",
+"name": "Baseineyah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "awlad-amr",
+"name": "Awlad Amr",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "bahjurah",
+"name": "Bahjurah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "khozam",
+"name": "Khozam",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "rufaa",
+"name": "Rufaa",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "samhud",
+"name": "Samhud",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "faw",
+"name": "Faw",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "deir",
+"name": "Deir",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "shaghab",
+"name": "Shaghab",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "idisat",
+"name": "Idisat",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "kelabeyah",
+"name": "Kelabeyah",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "mataenah",
+"name": "Mataenah",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "maelah",
+"name": "Maelah",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "gazirat-rageh",
+"name": "Gazirat Rageh",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "nagaa-abo-said",
+"name": "Nagaa Abo Said",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "alexandria",
+"name": "Misr Station",
+"area": "West Delta",
+"daily": 102
+},
+{
+"slug": "sidi-gaber",
+"name": "Sidi Gaber",
+"area": "West Delta",
+"daily": 102
+},
+{
+"slug": "amreyah",
+"name": "Amreyah",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "naval-college",
+"name": "Naval College",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "mamurah",
+"name": "Mamurah",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "moharam-beek",
+"name": "Moharam Beek",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "burj-arab-airport",
+"name": "Burj Arab Airport",
+"area": "West Delta",
+"daily": 16
+},
+{
+"slug": "burj-arab-o",
+"name": "Burj Arab O",
+"area": "West Delta",
+"daily": 14
+},
+{
+"slug": "abd-qader",
+"name": "Abd Qader",
+"area": "West Delta",
+"daily": 14
+},
+{
+"slug": "ekeingy-maryout",
+"name": "Ekeingy Maryout",
+"area": "West Delta",
+"daily": 14
+},
+{
+"slug": "maryout",
+"name": "Maryout",
+"area": "West Delta",
+"daily": 14
+},
+{
+"slug": "baheeg",
+"name": "Baheeg",
+"area": "West Delta",
+"daily": 12
+},
+{
+"slug": "metras",
+"name": "Metras",
+"area": "West Delta",
+"daily": 11
+},
+{
+"slug": "genenet-qbaary",
+"name": "Genenet Qbaary",
+"area": "West Delta",
+"daily": 11
+},
+{
+"slug": "tafaro",
+"name": "Tafaro",
+"area": "West Delta",
+"daily": 10
+},
+{
+"slug": "gharbaniat",
+"name": "Gharbaniat",
+"area": "West Delta",
+"daily": 10
+},
+{
+"slug": "sidi-mergheb",
+"name": "Sidi Mergheb",
+"area": "West Delta",
+"daily": 10
+},
+{
+"slug": "mowaslet-max",
+"name": "Mowaslet Max",
+"area": "West Delta",
+"daily": 10
+},
+{
+"slug": "25-jan",
+"name": "25 Jan",
+"area": "West Delta",
+"daily": 2
+},
+{
+"slug": "hadrah",
+"name": "Hadrah",
+"area": "West Delta",
+"daily": 2
+},
+{
+"slug": "burj-arab-n",
+"name": "Burj Arab N",
+"area": "West Delta",
+"daily": 2
+},
+{
+"slug": "minya",
+"name": "Minya",
+"area": "Middle Area",
+"daily": 88
+},
+{
+"slug": "mallawi",
+"name": "Mallawi",
+"area": "Middle Area",
+"daily": 53
+},
+{
+"slug": "maghagha",
+"name": "Maghagha",
+"area": "Middle Area",
+"daily": 51
+},
+{
+"slug": "beni-mazar",
+"name": "Beni Mazar",
+"area": "Middle Area",
+"daily": 37
+},
+{
+"slug": "dayr-mawas",
+"name": "Dayr Mawas",
+"area": "Middle Area",
+"daily": 27
+},
+{
+"slug": "samalut",
+"name": "Samalut",
+"area": "Middle Area",
+"daily": 26
+},
+{
+"slug": "abo-qurqas",
+"name": "Abo Qurqas",
+"area": "Middle Area",
+"daily": 24
+},
+{
+"slug": "matay",
+"name": "Matay",
+"area": "Middle Area",
+"daily": 24
+},
+{
+"slug": "rawda",
+"name": "Rawda",
+"area": "Middle Area",
+"daily": 12
+},
+{
+"slug": "damaris",
+"name": "Damaris",
+"area": "Middle Area",
+"daily": 8
+},
+{
+"slug": "aba-wakf",
+"name": "Aba Wakf",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "abyuha",
+"name": "Abyuha",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "itlidim",
+"name": "Itlidim",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "mahras",
+"name": "Mahras",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "beni-ahmed",
+"name": "Beni Ahmed",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "amarna",
+"name": "Amarna",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "textile-factory",
+"name": "Textile Factory",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "massarat-malawi",
+"name": "Massarat Malawi",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "malatya",
+"name": "Malatya",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "mansafis",
+"name": "Mansafis",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "asyut",
+"name": "Asyut",
+"area": "Middle Area",
+"daily": 108
+},
+{
+"slug": "dayrout",
+"name": "Dayrout",
+"area": "Middle Area",
+"daily": 43
+},
+{
+"slug": "abo-tij",
+"name": "Abo Tij",
+"area": "Middle Area",
+"daily": 38
+},
+{
+"slug": "sidfa",
+"name": "Sidfa",
+"area": "Middle Area",
+"daily": 35
+},
+{
+"slug": "manfalut",
+"name": "Manfalut",
+"area": "Middle Area",
+"daily": 33
+},
+{
+"slug": "qusiyyah",
+"name": "Qusiyyah",
+"area": "Middle Area",
+"daily": 32
+},
+{
+"slug": "manqabad",
+"name": "Manqabad",
+"area": "Middle Area",
+"daily": 13
+},
+{
+"slug": "awlad-ilyas",
+"name": "Awlad Ilyas",
+"area": "Middle Area",
+"daily": 6
+},
+{
+"slug": "azhar-university",
+"name": "Azhar University",
+"area": "Middle Area",
+"daily": 6
+},
+{
+"slug": "mutiah",
+"name": "Mutiah",
+"area": "Middle Area",
+"daily": 4
+},
+{
+"slug": "nekhaylah",
+"name": "Nekhaylah",
+"area": "Middle Area",
+"daily": 4
+},
+{
+"slug": "baqur",
+"name": "Baqur",
+"area": "Middle Area",
+"daily": 4
+},
+{
+"slug": "beni-qorah",
+"name": "Beni Qorah",
+"area": "Middle Area",
+"daily": 4
+},
+{
+"slug": "shatb",
+"name": "Shatb",
+"area": "Middle Area",
+"daily": 4
+},
+{
+"slug": "jarf",
+"name": "Jarf",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "hawatkah",
+"name": "Hawatkah",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "beni-hussein",
+"name": "Beni Hussein",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "beni-shakeir",
+"name": "Beni Shakeir",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "sanabo",
+"name": "Sanabo",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "fazarah",
+"name": "Fazarah",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "nagaa-sabee",
+"name": "Nagaa Sabee",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "cairo",
+"name": "Ramses",
+"area": "Central Area",
+"daily": 268
+},
+{
+"slug": "zawya-hamraa",
+"name": "Zawya Hamraa",
+"area": "Central Area",
+"daily": 31
+},
+{
+"slug": "robaikey",
+"name": "Robaikey",
+"area": "Central Area",
+"daily": 4
+},
+{
+"slug": "shorouk",
+"name": "Shorouk",
+"area": "Central Area",
+"daily": 4
+},
+{
+"slug": "obour",
+"name": "Obour",
+"area": "Central Area",
+"daily": 4
+},
+{
+"slug": "badr",
+"name": "Badr",
+"area": "Central Area",
+"daily": 4
+},
+{
+"slug": "darb-haj",
+"name": "Darb Haj",
+"area": "Central Area",
+"daily": 4
+},
+{
+"slug": "adly-mansour",
+"name": "Adly Mansour",
+"area": "Central Area",
+"daily": 4
+},
+{
+"slug": "beni-suef",
+"name": "Beni Suef",
+"area": "Middle Area",
+"daily": 75
+},
+{
+"slug": "wasta",
+"name": "Wasta",
+"area": "Middle Area",
+"daily": 69
+},
+{
+"slug": "fashn",
+"name": "Fashn",
+"area": "Middle Area",
+"daily": 31
+},
+{
+"slug": "biba",
+"name": "Biba",
+"area": "Middle Area",
+"daily": 26
+},
+{
+"slug": "werash",
+"name": "Werash",
+"area": "Middle Area",
+"daily": 20
+},
+{
+"slug": "kom-abo-rady",
+"name": "Kom Abo Rady",
+"area": "Middle Area",
+"daily": 20
+},
+{
+"slug": "nasser",
+"name": "Nasser",
+"area": "Middle Area",
+"daily": 16
+},
+{
+"slug": "raqqah",
+"name": "Raqqah",
+"area": "Middle Area",
+"daily": 10
+},
+{
+"slug": "ashmant",
+"name": "Ashmant",
+"area": "Middle Area",
+"daily": 7
+},
+{
+"slug": "atwab",
+"name": "Atwab",
+"area": "Middle Area",
+"daily": 4
+},
+{
+"slug": "maymun",
+"name": "Maymun",
+"area": "Middle Area",
+"daily": 4
+},
+{
+"slug": "taha-bishah",
+"name": "Taha Bishah",
+"area": "Middle Area",
+"daily": 3
+},
+{
+"slug": "tansa",
+"name": "Tansa",
+"area": "Middle Area",
+"daily": 3
+},
+{
+"slug": "zaytoun-q",
+"name": "Zaytoun Q",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "fant",
+"name": "Fant",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "beni-hidayr",
+"name": "Beni Hidayr",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "suds",
+"name": "Suds",
+"area": "Middle Area",
+"daily": 2
+},
+{
+"slug": "luxor",
+"name": "Luxor",
+"area": "Southern Area",
+"daily": 78
+},
+{
+"slug": "esna",
+"name": "Esna",
+"area": "Southern Area",
+"daily": 47
+},
+{
+"slug": "armant",
+"name": "Armant",
+"area": "Southern Area",
+"daily": 25
+},
+{
+"slug": "zayniyyah",
+"name": "Zayniyyah",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "karnak",
+"name": "Karnak",
+"area": "Southern Area",
+"daily": 4
+},
+{
+"slug": "boghdady",
+"name": "Boghdady",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "radwania",
+"name": "Radwania",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "toud",
+"name": "Toud",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "wehdaa",
+"name": "Wehdaa",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "nagaa-gossor",
+"name": "Nagaa Gossor",
+"area": "Southern Area",
+"daily": 2
+},
+{
+"slug": "hammam",
+"name": "Hammam",
+"area": "West Delta",
+"daily": 15
+},
+{
+"slug": "rowaysat",
+"name": "Rowaysat",
+"area": "West Delta",
+"daily": 12
+},
+{
+"slug": "dabaa",
+"name": "Dabaa",
+"area": "West Delta",
+"daily": 12
+},
+{
+"slug": "alamein",
+"name": "Alamein",
+"area": "West Delta",
+"daily": 12
+},
+{
+"slug": "ameed",
+"name": "Ameed",
+"area": "West Delta",
+"daily": 12
+},
+{
+"slug": "sidi-abd-rahman",
+"name": "Sidi Abd Rahman",
+"area": "West Delta",
+"daily": 12
+},
+{
+"slug": "ghazal",
+"name": "Ghazal",
+"area": "West Delta",
+"daily": 9
+},
+{
+"slug": "gabbasat",
+"name": "Gabbasat",
+"area": "West Delta",
+"daily": 8
+},
+{
+"slug": "tal-issa",
+"name": "Tal Issa",
+"area": "West Delta",
+"daily": 8
+},
+{
+"slug": "galal",
+"name": "Galal",
+"area": "West Delta",
+"daily": 8
+},
+{
+"slug": "ras-hekmah",
+"name": "Ras Hekmah",
+"area": "West Delta",
+"daily": 8
+},
+{
+"slug": "fokah",
+"name": "Fokah",
+"area": "West Delta",
+"daily": 8
+},
+{
+"slug": "marsa-matruh",
+"name": "Marsa Matruh",
+"area": "West Delta",
+"daily": 8
+},
+{
+"slug": "samla",
+"name": "Samla",
+"area": "West Delta",
+"daily": 7
+},
+{
+"slug": "sidi-henash",
+"name": "Sidi Henash",
+"area": "West Delta",
+"daily": 7
+},
+{
+"slug": "grawlah",
+"name": "Grawlah",
+"area": "West Delta",
+"daily": 5
+},
+{
+"slug": "atnoh",
+"name": "Atnoh",
+"area": "West Delta",
+"daily": 4
+},
+{
+"slug": "fardyah",
+"name": "Fardyah",
+"area": "West Delta",
+"daily": 4
+},
+{
+"slug": "sidi-hanosh",
+"name": "Sidi Hanosh",
+"area": "West Delta",
+"daily": 4
+},
+{
+"slug": "sidi-shbeeb",
+"name": "Sidi Shbeeb",
+"area": "West Delta",
+"daily": 4
+},
+{
+"slug": "damietta",
+"name": "Damietta",
+"area": "East Delta",
+"daily": 26
+},
+{
+"slug": "kafr-saad",
+"name": "Kafr Saad",
+"area": "East Delta",
+"daily": 26
+},
+{
+"slug": "tawfiqiah-b",
+"name": "Tawfiqiah B",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "swalem",
+"name": "Swalem",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "basatin-kafr-battikh",
+"name": "Basatin Kafr Battikh",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "kafr-battikh",
+"name": "Kafr Battikh",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "kafr-saad-b",
+"name": "Kafr Saad B",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "gamasa",
+"name": "Gamasa",
+"area": "East Delta",
+"daily": 9
+},
+{
+"slug": "faiyum",
+"name": "Faiyum",
+"area": "Middle Area",
+"daily": 24
+},
+{
+"slug": "rous",
+"name": "Rous",
+"area": "Middle Area",
+"daily": 20
+},
+{
+"slug": "edwah",
+"name": "Edwah",
+"area": "Middle Area",
+"daily": 20
+},
+{
+"slug": "nasiriyah",
+"name": "Nasiriyah",
+"area": "Middle Area",
+"daily": 20
+},
+{
+"slug": "sila",
+"name": "Sila",
+"area": "Middle Area",
+"daily": 20
+},
+{
+"slug": "amereyat-fayoum",
+"name": "Amereyat Fayoum",
+"area": "Middle Area",
+"daily": 20
+},
+{
+"slug": "suez",
+"name": "Suez",
+"area": "East Delta",
+"daily": 20
+},
+{
+"slug": "jenefh",
+"name": "Jenefh",
+"area": "East Delta",
+"daily": 16
+},
+{
+"slug": "abo-halab",
+"name": "Abo Halab",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "ganayen",
+"name": "Ganayen",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "shaloofh",
+"name": "Shaloofh",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "amer",
+"name": "Amer",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "64-km",
+"name": "64 Km",
+"area": "East Delta",
+"daily": 14
+},
+{
+"slug": "agrod-n",
+"name": "Agrod N",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "jabal-jufra",
+"name": "Jabal Jufra",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "jabal-obaid",
+"name": "Jabal Obaid",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "wadi-sail",
+"name": "Wadi Sail",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "port-said",
+"name": "Port Said",
+"area": "East Delta",
+"daily": 22
+},
+{
+"slug": "tenh",
+"name": "Tenh",
+"area": "East Delta",
+"daily": 6
+},
+{
+"slug": "ras-esh",
+"name": "Ras Esh",
+"area": "East Delta",
+"daily": 6
+},
+{
+"slug": "cap",
+"name": "Cap",
+"area": "East Delta",
+"daily": 5
+},
+{
+"slug": "raswaa",
+"name": "Raswaa",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "30th-of-june",
+"name": "30th of June",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "bir-al-abd",
+"name": "Bir Al Abd",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "baloza",
+"name": "Baloza",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "rommana",
+"name": "Rommana",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "el-salam-north-sinai",
+"name": "El Salam North Sinai",
+"area": "East Delta",
+"daily": 4
+},
+{
+"slug": "nagila",
+"name": "Nagila",
+"area": "East Delta",
+"daily": 4
+}
+]

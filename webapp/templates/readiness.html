@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}Data readiness and the priced plan - RoadGuard AI{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>Data readiness, and the plan priced with cited figures</h1>
+    <div class="sub">What the open data must contain for this kind of modelling to work, tested against what it actually contained in three asset types - and the maintenance plan those tests leave standing.</div>
+  </div>
+  <span class="badge sim">evidence, not a forecast</span>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>Five tests, and what we measured</h2></div>
+  <table>
+    <thead><tr><th>#</th><th>Test</th><th>Threshold</th><th>What we measured</th><th>Result</th></tr></thead>
+    <tbody>
+    {% for t in ready.tests %}
+      <tr>
+        <td class="dim num">{{ t.n }}</td>
+        <td><b>{{ t.test }}</b></td>
+        <td class="dim">{{ t.threshold }}</td>
+        <td>{{ t.measured }}</td>
+        <td>{% if t.pass %}<span class="badge ok">pass</span>{% else %}<span class="badge sim">fail</span>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>What that means per asset type</h2></div>
+  <table>
+    <thead><tr><th>Asset type</th><th>Verdict</th><th>Why</th></tr></thead>
+    <tbody>
+    {% for v in ready.verdicts %}
+      <tr>
+        <td><b>{{ v.asset }}</b></td>
+        <td><span class="badge {{ 'ok' if v.verdict == 'Ordering claim only' else 'sim' }}">{{ v.verdict }}</span></td>
+        <td class="dim">{{ v.why }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <div class="card-body">
+    <p class="dim" style="font-size:12.5px">Two of three asset types would have been stopped at test 2 or 3, before any model was fitted. The thresholds come from three cases in one country: a starting discipline, not a validated instrument.</p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h2>The plan, priced only with published figures</h2>
+    <div>
+      {% for b in budgets %}
+        <a class="btn {{ 'primary' if b == chosen else 'ghost' }}" href="/readiness?budget={{ b }}">{{ b }}M EGP</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% if sel %}
+  <div class="card-body">
+    <p class="dim" style="font-size:12.5px">The model decides <b>where</b> the money goes. What it buys is priced only by published cost per fatality-and-serious-injury avoided: iRAP Egypt Technical Report 2014 (World Bank/GARBLT, AUS17950), Table 17, named beside each figure. Patching and drainage carry no defensible published figure, so they are excluded from the benefit and shown as unevaluated.</p>
+    <div class="kpi-grid" style="grid-template-columns:repeat(4,1fr)">
+      <div class="kpi"><div class="label">Spent</div><div class="value">{{ '%.1f'|format(sel.spent_egp/1e6) }}M</div><div class="note">EGP, 2014 prices</div></div>
+      <div class="kpi"><div class="label">Segments</div><div class="value">{{ sel.segments }}</div><div class="note">{{ sel.km }} km</div></div>
+      <div class="kpi"><div class="label">FSI avoided</div><div class="value">{{ sel.fsi_avoided_cited }}</div><div class="note">range {{ sel.fsi_avoided_range[0] }}-{{ sel.fsi_avoided_range[1] }}</div></div>
+      <div class="kpi"><div class="label">Cost per FSI</div><div class="value">{{ '{:,}'.format(sel.cost_per_fsi_cited_blended) }}</div><div class="note">EGP, blended</div></div>
+    </div>
+    <table>
+      <thead><tr><th>Segment</th><th>Road</th><th>Treatment</th><th class="num">km</th><th class="num">Cost (EGP)</th><th class="num">FSI avoided</th><th class="num">Cost per FSI (cited)</th></tr></thead>
+      <tbody>
+      {% for c in sel.top %}
+        <tr>
+          <td class="mono"><a href="/segment/{{ c.segment_id }}">{{ c.segment_id }}</a></td>
+          <td>{{ c.name }}</td>
+          <td>{{ c.treatment }}</td>
+          <td class="num">{{ c.km }}</td>
+          <td class="num">{{ '{:,}'.format(c.cost|int) }}</td>
+          <td class="num">{{ c.fsi_avoided_cited|round(1) }}</td>
+          <td class="num">{{ '{:,}'.format(c.cost_per_fsi_cited) }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="dim" style="font-size:12.5px">The benefit range is the model's own measured limit applied to the plan: the ranking recovers 0.885 of the achievable ordering (95% CI 0.865-0.905), so a plan built on it can reach at most that share of the achievable benefit. The plan is a prioritisation, not a forecast of injuries avoided at named locations: the model is evidenced to order the network better than a fixed rule (Spearman 0.738 vs 0.529) and not evidenced to beat it on the top-25 list (0.213 vs 0.240). The iRAP rates are 2014 prices on a different network, with no inflation adjustment.</p>
+  </div>
+  {% else %}
+  <div class="card-body"><p class="dim">No plan output yet: run <code>python3 scripts/build_plan.py</code>.</p></div>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}{{ r.segment_id }} - {{ 'Railway segment' if lang != 'ar' else 'مقطع سكة' }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>{{ r.name }} <span class="dim" style="font-weight:400;font-size:16px">{{ r.segment_id }}</span></h1>
+    <div class="sub">{{ r.region }} &middot; {{ '%.2f'|format(r.length_km) }} km &middot; rank {{ r.rank }} of {{ r.n_segments_total }}</div>
+  </div>
+  <span class="pill {{ r.tier }}">{{ r.tier }}</span>
+</div>
+
+<div class="grid-2">
+  <div class="card">
+    <div class="card-head"><h2>{{ 'Why this score' if lang != 'ar' else 'لماذا هذه الدرجة' }}</h2>
+      <span class="dim" style="font-size:12px">{{ '%.1f'|format(r.score) }} / 100</span></div>
+    <table>
+      <thead><tr><th>{{ 'Factor' if lang != 'ar' else 'العامل' }}</th><th class="num">{{ 'Value' if lang != 'ar' else 'القيمة' }}</th>
+        <th>{{ 'Source' if lang != 'ar' else 'المصدر' }}</th></tr></thead>
+      <tbody>
+        <tr><td>{{ 'Level crossings on segment' if lang != 'ar' else 'مزلقانات في المقطع' }}</td>
+          <td class="num">{{ r.crossings }}</td><td>OpenStreetMap</td></tr>
+        <tr><td>{{ 'Curvature index' if lang != 'ar' else 'مؤشر الانحناء' }}</td>
+          <td class="num">{{ '%.2f'|format(r.curvature) }}</td><td>{{ 'derived from geometry' if lang != 'ar' else 'مشتق من الهندسة' }}</td></tr>
+        <tr><td>{{ 'Distance to nearest station' if lang != 'ar' else 'المسافة لأقرب محطة' }}</td>
+          <td class="num">{{ '%.1f'|format(r.station_km) if r.station_km is not none else 'n/a' }} km</td><td>OpenStreetMap</td></tr>
+        <tr><td>{{ 'Track count' if lang != 'ar' else 'عدد الخطوط' }}</td>
+          <td class="num">{{ r.osm.tracks or ('simulated' if lang != 'ar' else 'مُحاكى') }}</td><td>OSM ({{ '4% tagged' if lang != 'ar' else '٤٪ موسوم' }})</td></tr>
+        <tr><td>{{ 'Line speed' if lang != 'ar' else 'سرعة الخط' }}</td>
+          <td class="num">{{ r.osm.maxspeed_kph or ('simulated' if lang != 'ar' else 'مُحاكى') }}</td><td>OSM ({{ '2% tagged' if lang != 'ar' else '٢٪ موسوم' }})</td></tr>
+        <tr><td>{{ 'Gauge' if lang != 'ar' else 'اتساع السكة' }}</td>
+          <td class="num">{{ r.osm.gauge_mm or 'n/a' }}</td><td>OpenStreetMap</td></tr>
+        <tr><td>{{ 'Electrification' if lang != 'ar' else 'الكهربة' }}</td>
+          <td class="num">{{ r.osm.electrified or 'n/a' }}</td><td>OpenStreetMap</td></tr>
+        <tr><td>{{ 'Accidents in the last 12 months' if lang != 'ar' else 'حوادث آخر ١٢ شهراً' }}</td>
+          <td class="num">{{ r.inc_12m }}</td><td>{{ 'simulated' if lang != 'ar' else 'مُحاكى' }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>{{ 'What this ranking can and cannot claim' if lang != 'ar' else 'ما يمكن لهذا الترتيب ادعاؤه' }}</h2></div>
+    <div class="card-body">
+      <ul class="about-list">
+        <li>{{ 'The score orders segments within the network by documented rail risk factors: crossing density, curvature, structures and proximity to stations.' if lang != 'ar' else 'الدرجة ترتّب المقاطع داخل الشبكة وفق عوامل خطر موثقة: كثافة المزلقانات والانحناء والمنشآت والقرب من المحطات.' }}</li>
+        <li>{{ 'It has no demonstrated predictive validity. At region level the model does not reproduce CAPMAS 2025 train accidents (rank correlation -0.49), and at segment level no open accident record exists to test it against.' if lang != 'ar' else 'لا صحة تنبؤية مُثبتة. على مستوى المناطق لا يعيد النموذج إنتاج حوادث ٢٠٢٥ (ارتباط الرتب -0.49)، وعلى مستوى المقطع لا يوجد سجل حوادث مفتوح لاختباره.' }}</li>
+        <li>{{ 'Line speed is tagged on 2% of segments and track count on 4%, so those two inputs are simulated here.' if lang != 'ar' else 'سرعة الخط موسومة على ٢٪ من المقاطع وعدد الخطوط على ٤٪، لذا هذان المدخلان مُحاكيان.' }}</li>
+      </ul>
+    </div>
+  </div>
+</div>
+{% endblock %}

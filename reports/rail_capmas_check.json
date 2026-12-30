@@ -1,0 +1,77 @@
+{
+ "source": "CAPMAS Annual Bulletin of Car and Train Accidents 2025 (ref 71-21121-2025), table 30; figures cited, not redistributed",
+ "capmas_2025": {
+  "train_accidents": 170,
+  "deaths": 39,
+  "injured": 139,
+  "by_region": {
+   "Central": 36,
+   "East Delta": 16,
+   "West Delta": 19,
+   "Mid Delta": 41,
+   "Mid Region": 41,
+   "South": 17
+  }
+ },
+ "mapping_note": "ENR operating regions are not geographic districts; each segment is assigned by position and OSM region label. Directional check only.",
+ "regions": {
+  "Central": {
+   "segments": 1676,
+   "km": 2184.8,
+   "mean_score": 0.051,
+   "share_network": 0.406,
+   "share_top25": 0.52,
+   "lift": 1.281,
+   "capmas_share": 0.2118
+  },
+  "East Delta": {
+   "segments": 577,
+   "km": 888.2,
+   "mean_score": 0.052,
+   "share_network": 0.1398,
+   "share_top25": 0.24,
+   "lift": 1.717,
+   "capmas_share": 0.0941
+  },
+  "West Delta": {
+   "segments": 424,
+   "km": 816.3,
+   "mean_score": 0.033,
+   "share_network": 0.1027,
+   "share_top25": 0.04,
+   "lift": 0.389,
+   "capmas_share": 0.1118
+  },
+  "Mid Delta": {
+   "segments": 599,
+   "km": 873.2,
+   "mean_score": 0.05,
+   "share_network": 0.1451,
+   "share_top25": 0.16,
+   "lift": 1.103,
+   "capmas_share": 0.2412
+  },
+  "Mid Region": {
+   "segments": 214,
+   "km": 398.0,
+   "mean_score": 0.034,
+   "share_network": 0.0518,
+   "share_top25": 0.04,
+   "lift": 0.772,
+   "capmas_share": 0.2412
+  },
+  "South": {
+   "segments": 638,
+   "km": 1334.0,
+   "mean_score": 0.032,
+   "share_network": 0.1546,
+   "share_top25": 0.0,
+   "lift": null,
+   "capmas_share": 0.1
+  }
+ },
+ "spearman_score_vs_capmas_region": -0.086,
+ "top25_lift_central_and_mid_regions": 1.194,
+ "model_expected_accidents_6m": 186.7,
+ "capmas_expected_accidents_6m": 85.0
+}

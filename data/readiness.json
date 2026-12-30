@@ -1,0 +1,80 @@
+{
+ "tests": [
+  {
+   "n": 1,
+   "test": "Asset geometry and the attributes the model uses",
+   "threshold": ">= 95% coverage",
+   "measured": "Roads 100% (OSM geometry, name, class); rail network present; flood streets present",
+   "pass": true,
+   "test_ar": "هندسة الأصل والسمات التي يستخدمها النموذج",
+   "threshold_ar": "تغطية ≥ ٩٥٪",
+   "measured_ar": "الطرق ١٠٠٪ (الهندسة والاسم والتصنيف من OSM)؛ شبكة السكك موجودة؛ شوارع الفيضان موجودة"
+  },
+  {
+   "n": 2,
+   "test": "A real condition or state signal at scale",
+   "threshold": ">= 50% of assets with a real measurement",
+   "measured": "Roads: pavement condition 0% real, street lighting 2.3%, AADT 5.3%",
+   "pass": false,
+   "test_ar": "إشارة حقيقية على حالة الأصل وبحجم كافٍ",
+   "threshold_ar": "≥ ٥٠٪ من الأصول بقياس حقيقي",
+   "measured_ar": "الطرق: حالة الرصف ٠٪ حقيقية، الإنارة ٢٫٣٪، حجم المرور ٥٫٣٪"
+  },
+  {
+   "n": 3,
+   "test": "Place-level incident record",
+   "threshold": ">= 100 place-resolved events, >= 50% resolvable to a named asset",
+   "measured": "Rail 43 of 60 placeable (22 exact); flooding 50 events, 31 street-resolved, 243 units",
+   "pass": false,
+   "test_ar": "سجل حوادث على مستوى الموقع",
+   "threshold_ar": "≥ ١٠٠ حادث محدد الموقع، ونصفها على الأقل يمكن إسناده لأصل مسمّى",
+   "measured_ar": "السكك: ٤٣ من ٦٠ قابلة للتحديد (٢٢ بدقة عالية)؛ الفيضان: ٥٠ حدثاً، ٣١ على مستوى شارع، ٢٤٣ وحدة"
+  },
+  {
+   "n": 4,
+   "test": "Environmental covariates finer than the hazard",
+   "threshold": "DEM <= 5 m for street ponding; rainfall <= 10 km for convective storms",
+   "measured": "No open 10 m DEM for Egypt; NASA POWER ~50 km misses convective storms (Cairo 2024-11-04 reads 0.0 mm)",
+   "pass": false,
+   "test_ar": "متغيرات بيئية أدق من مقياس الخطر",
+   "threshold_ar": "ارتفاع رقمي ≤ ٥ م لبرك الشوارع؛ أمطار ≤ ١٠ كم للعواصف الحملية",
+   "measured_ar": "لا يوجد نموذج ارتفاع ١٠ م مفتوح لمصر؛ NASA POWER بدقة نحو ٥٠ كم ولا يلتقط العواصف الحملية (القاهرة ٢٠٢٤-١١-٠٤ تسجل ٠٫٠ مم)"
+  },
+  {
+   "n": 5,
+   "test": "An independent external check that can pass",
+   "threshold": "one place-level source, pre-specified",
+   "measured": "Roads: CAPMAS corridor test k=25 lift 1.98, p=0.094 (fails); k=50/100 pass",
+   "pass": false,
+   "test_ar": "تحقق خارجي مستقل يمكن أن ينجح",
+   "threshold_ar": "مصدر واحد على مستوى الموقع، مُسبق التسجيل",
+   "measured_ar": "الطرق: اختبار الجهاز المركزي عند أعلى ٢٥ معامل ١٫٩٨، p = ٠٫٠٩٤ (فشل)؛ وعند ٥٠ و١٠٠ نجح"
+  }
+ ],
+ "verdicts": [
+  {
+   "asset": "Roads",
+   "verdict": "Ordering claim only",
+   "why": "Geometry strong, condition simulated, no place-level crash record. Rank correlation evidenced (0.738 vs 0.529 for the rule); top-25 not evidenced (0.213 vs 0.240).",
+   "asset_ar": "الطرق",
+   "verdict_ar": "ادعاء ترتيب فقط",
+   "why_ar": "الهندسة قوية والحالة مُحاكاة ولا سجل حوادث على مستوى الموقع. ارتباط الرتبة مُدلَّل عليه (٠٫٧٣٨ مقابل ٠٫٥٢٩ للقاعدة)، وأعلى ٢٥ غير مُدلَّل عليه (٠٫٢١٣ مقابل ٠٫٢٤٠)."
+  },
+  {
+   "asset": "Rail",
+   "verdict": "No claim",
+   "why": "Crossing register about a third complete (8 of 23 locatable named crossings have an OSM crossing within 500 m); four exposure definitions all negative against CAPMAS regional counts.",
+   "asset_ar": "السكك الحديدية",
+   "verdict_ar": "لا ادعاء",
+   "why_ar": "سجل المزلقانات مكتمل بنحو الثلث: ٨ من ٢٣ مزلقاناً مسمّى وقابلاً للتحديد له مزلقان في OSM خلال ٥٠٠ متر. وأربعة تعريفات للتعرّض كلها سلبية مقابل أعداد الجهاز المركزي."
+  },
+  {
+   "asset": "Street flooding",
+   "verdict": "No claim",
+   "why": "Two pre-registered tests flat (AUC 0.501 and 0.485); labels are news; elevation and rainfall both coarser than the hazard.",
+   "asset_ar": "فيضان الشوارع",
+   "verdict_ar": "لا ادعاء",
+   "why_ar": "اختباران مُسبقا التسجيل بلا نتيجة (AUC ٠٫٥٠١ و٠٫٤٨٥)، والتسميات صحفية، والارتفاع والأمطار أخشن من مقياس الخطر نفسه."
+  }
+ ]
+}

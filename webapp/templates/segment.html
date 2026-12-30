@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+{% block title %}{{ r.segment_id }} - RoadGuard AI{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="dim" style="font-size:12.5px;margin-bottom:6px"><a href="/">&larr; Risk overview</a></div>
+    <h1>{{ r.name }} <span class="dim" style="font-weight:400;font-size:16px">{{ r.segment_id }}</span></h1>
+    <div class="sub">{{ r.asset_id }} &middot; {{ r.region.replace('_',' ') }} &middot; km {{ '%.2f'|format(r.km_start) }}&ndash;{{ '%.2f'|format(r.km_end) }}
+      &middot; {{ '%.2f'|format(r.length_km) }} km &middot; {{ r.highway }} &middot; {{ r.lanes }} lanes &middot; {{ r.speed_kph }} km/h
+      &middot; <span title="iRAP-style star rating for vehicle occupants">{{ '★' * r.stars }}{{ '☆' * (5 - r.stars) }}</span> {{ r.stars }}-star (SRS {{ r.irap.srs }})</div>
+  </div>
+  <div style="display:flex;align-items:center;gap:14px">
+    <span class="pill {{ r.tier }}">{{ r.tier }}</span>
+    <div class="score-ring" style="--p:{{ r.score }}"><span>{{ r.score|round(0)|int }}</span></div>
+  </div>
+</div>
+
+<div class="grid-detail">
+  <div>
+    <div class="card">
+      <div class="card-head"><h2>{{ t('Why this score') }}</h2><span class="dim" style="font-size:12px">priority index {{ r.score|round(1) }} of 100 &middot; rank {{ r.rank }} of {{ r.n_segments_total }}</span></div>
+      <div class="card-body">
+        {% for key, c in comps %}
+        <div class="bar-row">
+          <div class="bar-top">
+            <span>{{ c.label }} <span class="dim">&middot; weight {{ (c.weight*100)|round(0)|int }}%</span></span>
+            <span class="num">{{ '%.1f'|format(c.points) }} pts &rarr; {{ '%.1f'|format(c.contribution) }} score</span>
+          </div>
+          <div class="bar {{ 'warn' if c.contribution > 15 else '' }}"><i style="width:{{ c.points }}%"></i></div>
+        </div>
+        {% endfor %}
+        <div class="dim" style="font-size:12px;margin-top:10px">Bars show each driver on its own 0&ndash;100 scale; the score is the weighted sum of the contributions.</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <div class="card-head"><h2>{{ t('Evidence') }}</h2><span class="dim" style="font-size:12px">{{ t('every figure carries its source and timestamp') }}</span></div>
+      <table class="evidence">
+        <thead><tr><th>{{ t('Signal') }}</th><th class="num">{{ t('Value') }}</th><th>{{ t('Source') }}</th><th>{{ t('As of') }}</th></tr></thead>
+        <tbody>
+        {% for e in r.evidence %}
+          <tr><td>{{ e.signal }}</td><td class="num">{{ e.value }} <span class="dim">{{ e.unit }}</span></td>
+              <td class="src">{{ e.source }}</td><td class="dim mono">{{ e.as_of }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <div class="card-head"><h2>{{ t('Incident history') }}</h2><span class="dim" style="font-size:12px">{{ t('reported incidents per month, last 24 months') }}</span></div>
+      <div class="card-body"><svg class="spark" id="spark" preserveAspectRatio="none"></svg></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="card">
+      <div id="minimap" style="height:220px;border-radius:12px 12px 0 0"></div>
+      <div class="card-body" style="display:flex;justify-content:space-between;align-items:center">
+        <div><div class="dim" style="font-size:11.5px;text-transform:uppercase;letter-spacing:.1em">{{ t('Predicted risk') }}</div>
+          <div style="font-size:19px;font-weight:700">{{ '%.2f'|format(r.pred_incidents_6m) }} <span class="muted" style="font-size:13px;font-weight:500">{{ t('incidents / 6 months') }}</span></div></div>
+        <div style="text-align:right"><div class="dim" style="font-size:11.5px;text-transform:uppercase;letter-spacing:.1em">{{ t('Confidence') }}</div>
+          <div style="font-size:19px;font-weight:700">{{ '%.2f'|format(r.confidence) }}</div></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <div class="card-head"><h2>{{ t('Recommended action') }}</h2><span class="dim" style="font-size:12px">{{ r.intervention.driver }} driven</span></div>
+      <div class="card-body">
+        <div style="font-size:17px;font-weight:700;margin-bottom:8px">{{ r.intervention.label }}</div>
+        <table class="evidence">
+          <tr><td class="muted">{{ t('Estimated cost') }}</td><td class="num">EGP {{ '{:,.0f}'.format(r.intervention.cost_egp) }}</td></tr>
+          <tr><td class="muted">{{ t('Crew days') }}</td><td class="num">{{ r.intervention.crew_days }}</td></tr>
+          <tr><td class="muted">{{ t('Assigned crew') }}</td><td>{{ r.intervention.team_name }}</td></tr>
+          <tr><td class="muted">{{ t('Design effect') }}</td><td class="num">{{ (r.intervention.effect*100)|round(0)|int }}% on the affected component</td></tr>
+          <tr><td class="muted">{{ t('Expected incidents avoided') }}</td><td class="num">{{ payload.expected.incidents_avoided }} in {{ payload.expected.horizon_months }} months</td></tr>
+        </table>
+        <div class="btn-row">
+          <button class="btn primary" onclick="createDraft()">{{ t('Create SAP order draft') }}</button>
+          <a class="btn ghost" href="/plan">{{ t('See it in a plan') }}</a>
+        </div>
+        <div class="dim" style="font-size:12px;margin-top:10px">{{ t('Draft only. A maintenance manager approves before any order is created.') }}</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <div class="card-head"><h2>{{ t('Explanation') }}</h2>
+        <span class="badge {{ 'ok' if check.n_unsupported == 0 else 'sim' }}">{{ '%.0f'|format(check.claim_support_rate*100) }}% claims grounded</span></div>
+      <div class="card-body explain">
+        {% for s in check.sentences %}
+        <div class="sent"><span class="tick {{ 'ok' if s.supported else 'bad' }}">{{ '✓' if s.supported else '✕' }}</span><p>{{ s.text }}</p></div>
+        {% endfor %}
+        <div class="dim" style="font-size:12px;margin-top:8px">Backend: {{ meta.backend }}{% if meta.llm_sentences_dropped %}, {{ meta.llm_sentences_dropped }} LLM sentences rejected by the grounding check{% endif %}.
+          Every number above is checked against the score payload before display.</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <div class="card-head"><h2>{{ t('Real or simulated') }}</h2><span class="dim" style="font-size:12px">{{ t('per field') }}</span></div>
+      <div class="card-body">
+        <table class="evidence">
+          {% for k, v in r.provenance.items() %}
+          <tr><td class="muted">{{ k.replace('_',' ') }}</td>
+              <td><span class="flag" style="{{ 'background:rgba(49,208,170,.12);color:#5fe0c0;border-color:rgba(49,208,170,.3)' if v == 'osm' else '' }}">{{ v }}</span></td></tr>
+          {% endfor %}
+        </table>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <div class="card-head"><h2>{{ t('Data quality') }}</h2></div>
+      <div class="card-body">
+        {% if r.missing_data %}
+          {% for m in r.missing_data %}<span class="flag">{{ m }}</span>{% endfor %}
+        {% else %}<span class="muted" style="font-size:13px">{{ t('All required surveys present and current.') }}</span>{% endif %}
+        <div class="dim" style="font-size:12px;margin-top:10px">Missing inputs are imputed from the corridor median and the score is discounted; they are never invented.</div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const R = {{ r|tojson }};
+const SAP_KEY = {{ sap_key|tojson }};
+const SERIES = {{ series|tojson }};
+const map = L.map('minimap', {zoomControl:false, attributionControl:false, dragging:true, scrollWheelZoom:false});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19}).addTo(map);
+const line = L.polyline(R.geometry, {color: TIER_COLOR[R.tier], weight: 6}).addTo(map);
+map.fitBounds(line.getBounds(), {padding:[24,24]});
+
+// incident sparkline
+(function(){
+  const svg = document.getElementById('spark');
+  const w = svg.clientWidth || 520, h = 52, max = Math.max(1, ...SERIES);
+  const step = w / Math.max(1, SERIES.length - 1);
+  const pts = SERIES.map((v,i) => `${(i*step).toFixed(1)},${(h - (v/max)*(h-8) - 4).toFixed(1)}`).join(' ');
+  svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+  svg.innerHTML = `<polyline points="${pts}" fill="none" stroke="#3ea8ff" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="0" y1="${h-2}" x2="${w}" y2="${h-2}" stroke="#1e2c46" stroke-width="1"/>`;
+})();
+
+async function createDraft(){
+  const res = await fetch('/sap/api/v1/MaintenanceOrderDrafts', {
+    method:'POST',
+    headers:{'Content-Type':'application/json','X-API-Key':SAP_KEY},
+    body: JSON.stringify({segment_id:R.segment_id, intervention:R.intervention.type,
+      team_id:R.intervention.team_id, actor:'roadguard-agent',
+      idempotency_key:'ui-'+R.segment_id+'-'+R.intervention.type})
+  });
+  const data = await res.json();
+  if(!res.ok){ toast('Draft failed: '+JSON.stringify(data.error)); return; }
+  toast('Draft '+data.d.draft_id+' created for '+data.d.segment_id+' - EGP '+data.d.cost_egp.toLocaleString());
+  setTimeout(()=>location.href='/orders', 1200);
+}
+</script>
+{% endblock %}

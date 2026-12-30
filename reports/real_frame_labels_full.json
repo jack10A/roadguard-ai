@@ -1,0 +1,5205 @@
+{
+ "rule": "Hand-labelled from 12-up contact sheets (480x360 per frame), one labeller. Pavement: GOOD = intact surface, crisp markings, no visible cracking/potholes/patching; FAIR = patching, edge break-up, sand or debris on the carriageway, worn markings; POOR = rutting, alligator cracking, potholes or missing surface over a visible stretch; SKIP = the road surface is not visible enough to judge (dashboard fills the lower frame, toll booth, glare, or the camera is inside the vehicle). Lighting: LIT = street-lighting columns along the carriageway; UNLIT = none; SKIP = cannot tell.",
+ "note": "576 hand-labelled Mapillary frames keyed by frame id: block A240 = the original 240-frame set (sheets docs/real_frames/sheet_*.jpg), block B336 = 336 additional frames from 8 tiles (sheets docs/real_frames/new_01..21.jpg). One labeller, one written rule. No POOR frame was found in either block.",
+ "counts": {
+  "total": 576,
+  "A240": 240,
+  "B336": 336,
+  "pavement": {
+   "SKIP": 86,
+   "GOOD": 351,
+   "FAIR": 139
+  },
+  "lighting": {
+   "SKIP": 86,
+   "LIT": 362,
+   "UNLIT": 128
+  }
+ },
+ "labels": {
+  "2564894000479941": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 1,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "145525774803332": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 2,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "y5tRe3VOw6dGomBlrpzuS9"
+  },
+  "313686080191800": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 3,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "1874214039416871": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 4,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "449520833657576": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 5,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "TVNMX0Czt5dJsQaU7fwkue"
+  },
+  "311621837239662": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 6,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "169635111663847": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 7,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "1706241753042695": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 8,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "TVNMX0Czt5dJsQaU7fwkue"
+  },
+  "954952948652158": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 9,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "1844488865712987": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 10,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "820229422180156": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 11,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "9e0768ae-208b-44e4-9e2a-4df0cb7663d9"
+  },
+  "581567666923341": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 12,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "515213992987267": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 13,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "e2b0df29-3552-45d3-939b-c11e09fe6545"
+  },
+  "4161387920584799": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 14,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "975168703250992": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 15,
+   "tile": "373_389",
+   "date": "2017-07-25",
+   "sequence": "qouiwg46552eest5awohxf"
+  },
+  "832047264389134": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 16,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "44260d53-252f-46ef-a53c-717e20952aa3"
+  },
+  "908251219956294": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 17,
+   "tile": "373_389",
+   "date": "2017-07-19",
+   "sequence": "m3uffmqfewf4o1e678n48p"
+  },
+  "481258569827181": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 18,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "1108579046683537": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 19,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "467790038509991": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 20,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "TVNMX0Czt5dJsQaU7fwkue"
+  },
+  "406832427155945": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 21,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "820178751916854": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 22,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "e2b0df29-3552-45d3-939b-c11e09fe6545"
+  },
+  "141984351786848": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 23,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "243034614277305": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 24,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "5d1c42da-f66d-41c3-b989-930a03fdf696"
+  },
+  "762456854792405": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 25,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "545037433157278": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 26,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "917742638808245": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 27,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "w13kgljh53eel9fce9cszo"
+  },
+  "4034504183308797": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 28,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "315843360007416": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 29,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "485843285890481": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 30,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "e2b0df29-3552-45d3-939b-c11e09fe6545"
+  },
+  "179758997363137": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 31,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "3051304561859809": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 32,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "326667315779626": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 33,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "2945141692433118": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 34,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "194556365848113": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 35,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "168568911864165": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 36,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "w13kgljh53eel9fce9cszo"
+  },
+  "797961604191135": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 37,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "902582200321874": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 38,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "323831769199706": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 39,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "300709425021121": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 40,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "333077114858737": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 41,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "577197850638122": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 42,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "TVNMX0Czt5dJsQaU7fwkue"
+  },
+  "933489384067677": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 43,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "210562607332890": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 44,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "339863598344654": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 45,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "MT4DygXuNFaR5lCPnEWx32"
+  },
+  "3534425196657300": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 46,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "329387312088849": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 47,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "518965102796633": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 48,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "994341041310719": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 49,
+   "tile": "373_389",
+   "date": "2017-07-25",
+   "sequence": "qouiwg46552eest5awohxf"
+  },
+  "471878410562907": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 50,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "2068036916672861": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 51,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "5d1c42da-f66d-41c3-b989-930a03fdf696"
+  },
+  "465372321247997": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 52,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "5d1c42da-f66d-41c3-b989-930a03fdf696"
+  },
+  "541058507056389": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 53,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "734949317816286": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 54,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "451204099309117": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 55,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "cqWoOZSZS-ijX9cJko1hdA"
+  },
+  "1139057886614836": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 56,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "4081193832000774": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 57,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "400731730970512": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 58,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "354148186062167": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 59,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "571665097795439": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 60,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "TVNMX0Czt5dJsQaU7fwkue"
+  },
+  "697854837961016": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 61,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "TVNMX0Czt5dJsQaU7fwkue"
+  },
+  "947971945959830": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 62,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "4633374336678476": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 63,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "892661114643185": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 64,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "587801732193079": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 65,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "44260d53-252f-46ef-a53c-717e20952aa3"
+  },
+  "320682719572840": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 66,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "105083975556932": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 67,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "TVNMX0Czt5dJsQaU7fwkue"
+  },
+  "522124368806664": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 68,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "380009300409714": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 69,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "510573206962725": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 70,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "163525265580689": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 71,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "WXJmwWhTQwUyyLLCgs7Nf5"
+  },
+  "304100564726316": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 72,
+   "tile": "373_389",
+   "date": "2017-07-25",
+   "sequence": "qouiwg46552eest5awohxf"
+  },
+  "1170315133430707": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 73,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "476401683588222": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 74,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "1364710897223445": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 75,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "544190593621404": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 76,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "305302017834430": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 77,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "1239089146825627": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 78,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "523604542406259": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 79,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "193643755941024": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 80,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "185774263418518": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 81,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "670682580399652": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 82,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "300479221626607": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 83,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "474744567155125": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 84,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "2911360842481331": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 85,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "3956808651074164": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 86,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "836171257252079": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 87,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "5d1c42da-f66d-41c3-b989-930a03fdf696"
+  },
+  "1208964696605278": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 88,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "833874963878187": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 89,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "472835877127184": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 90,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "583515603486965": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 91,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "326447485578702": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 92,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "501243810894944": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 93,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "3687665441363174": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 94,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "299155061615481": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 95,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "300646825020268": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 96,
+   "tile": "373_389",
+   "date": "2017-07-19",
+   "sequence": "m264lai9oourdhcy0e30lk"
+  },
+  "952924222201407": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 97,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "761624501203271": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 98,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "174900801215718": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 99,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "518712392844152": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 100,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "KeVMbXB6E5Zv6TioPEvMtJ"
+  },
+  "310580927286842": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 101,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "958305451586385": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 102,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "787393715253419": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 103,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "486164635949071": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 104,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "797729201391834": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 105,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "931927250931001": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 106,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "5434432953292509": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 107,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "y5tRe3VOw6dGomBlrpzuS9"
+  },
+  "587521358820586": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 108,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "316775026487925": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 109,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "260671355786939": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 110,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "44260d53-252f-46ef-a53c-717e20952aa3"
+  },
+  "1777098212457383": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 111,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "745755886102339": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 112,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "1706578442886592": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 113,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "3266908726744904": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 114,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "44260d53-252f-46ef-a53c-717e20952aa3"
+  },
+  "494370561716415": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 115,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "257266372853302": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 116,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "171019058358448": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 117,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "213893346836413": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 118,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "847315352794950": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 119,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "Z6xmcbgjH6CDk56BG6SFmJ"
+  },
+  "474127780538644": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 120,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "256781936145911": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 121,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "947718365768990": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 122,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "202741128344500": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 123,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "300909374962522": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 124,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "Z6xmcbgjH6CDk56BG6SFmJ"
+  },
+  "714160003003315": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 125,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "MT4DygXuNFaR5lCPnEWx32"
+  },
+  "819758665619288": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 126,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "177167381349741": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 127,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "224266012407529": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 128,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "523257925469895": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 129,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "4140168159381017": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 130,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "220213286234047": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 131,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "787945108558300": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 132,
+   "tile": "373_389",
+   "date": "2017-07-25",
+   "sequence": "qouiwg46552eest5awohxf"
+  },
+  "124114916375509": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 133,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "852508682000763": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 134,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "44260d53-252f-46ef-a53c-717e20952aa3"
+  },
+  "510758243450506": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 135,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "318346849671308": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 136,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "3924564820957991": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 137,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "1387287524959567": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 138,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "Z6xmcbgjH6CDk56BG6SFmJ"
+  },
+  "160069702609189": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 139,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "215205076783530": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 140,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "921589341958163": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 141,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "44260d53-252f-46ef-a53c-717e20952aa3"
+  },
+  "378374160226165": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 142,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "526446865389562": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 143,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "2250517845079708": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 144,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "2958521381094575": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 145,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "305766117589214": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 146,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "5d1c42da-f66d-41c3-b989-930a03fdf696"
+  },
+  "832580827341264": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 147,
+   "tile": "373_389",
+   "date": "2017-07-25",
+   "sequence": "qouiwg46552eest5awohxf"
+  },
+  "276034447524849": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 148,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "1286246785110736": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 149,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "305162917901495": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 150,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "395900864791273": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 151,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "492502311871699": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 152,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "912428269304157": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 153,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "3144247605798615": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 154,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "484184042880786": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 155,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "300789458356764": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 156,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "1392041364488756": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 157,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "781554282559645": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 158,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "474668810432804": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 159,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "292751962227156": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 160,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "826725828222266": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 161,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "w13kgljh53eel9fce9cszo"
+  },
+  "515829932771357": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 162,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "2904906019786372": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 163,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "580633549508442": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 164,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "777898269762435": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 165,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "292787402380544": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 166,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "5d1c42da-f66d-41c3-b989-930a03fdf696"
+  },
+  "311550667162656": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 167,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "294726512359285": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 168,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "1143614749453128": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 169,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "1436486700021020": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 170,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "922528394983345": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 171,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "1113520549143102": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 172,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "490072358915935": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 173,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "491511458855645": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 174,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "159708832768344": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 175,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "307079581088273": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 176,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "1898185690348134": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 177,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "293633409029809": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 178,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "831371047728057": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 179,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "187717336531226": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 180,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "WXJmwWhTQwUyyLLCgs7Nf5"
+  },
+  "2960239684214717": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 181,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "e2b0df29-3552-45d3-939b-c11e09fe6545"
+  },
+  "737271110855081": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 182,
+   "tile": "370_387",
+   "date": "2022-07-12",
+   "sequence": "MT4DygXuNFaR5lCPnEWx32"
+  },
+  "1120481638472661": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 183,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "2891283264455771": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 184,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "6af46eda-9704-4764-86a3-23cb6ff6bd82"
+  },
+  "2915375825399565": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 185,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "325652788959551": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 186,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "294637165695377": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 187,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "779049756076622": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 188,
+   "tile": "373_389",
+   "date": "2017-07-19",
+   "sequence": "m3uffmqfewf4o1e678n48p"
+  },
+  "341563334205918": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 189,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "3955523437861982": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 190,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "1113947182429649": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 191,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "143681834443095": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 192,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "3771465579629613": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 193,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "160336719378910": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 194,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "515129243243764": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 195,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "397511721270163": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 196,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "297747168674838": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 197,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "307114994349669": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 198,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "1122242251616266": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 199,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "538712143954953": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 200,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "1001355830693072": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 201,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "472312857409035": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 202,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "210476807585370": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 203,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "966602794081058": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 204,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "482789036378145": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 205,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "188500943113459": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 206,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "364213755018170": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 207,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "cqWoOZSZS-ijX9cJko1hdA"
+  },
+  "304688254496087": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 208,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "981576289266209": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 209,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "avomsgak15jnt13ww45y5g"
+  },
+  "283904876751719": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 210,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "821720571789998": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 211,
+   "tile": "373_389",
+   "date": "2017-07-25",
+   "sequence": "qouiwg46552eest5awohxf"
+  },
+  "952543422202346": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 212,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "239833021247520": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 213,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "933621710802779": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 214,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "801313277482370": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 215,
+   "tile": "373_389",
+   "date": "2017-07-19",
+   "sequence": "jxpo0tmcr6j0limnp34063"
+  },
+  "377448236929490": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 216,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "2903128953339791": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 217,
+   "tile": "393_373",
+   "date": "2021-04-02",
+   "sequence": "bos0og445ifugfc5n21oqk"
+  },
+  "1038528466554133": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 218,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "bkt8zkyp4kbhtmpuyshejt"
+  },
+  "191128479528334": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 219,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "171585478222459": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 220,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "1012396392973407": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 221,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "2930372113948052": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 222,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "616863189276871": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 223,
+   "tile": "390_377",
+   "date": "2021-04-17",
+   "sequence": "qqelu23vsyc3ch0q7icexb"
+  },
+  "487739092276287": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 224,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "w13kgljh53eel9fce9cszo"
+  },
+  "320796179565065": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 225,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "2896522493999576": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 226,
+   "tile": "373_389",
+   "date": "2017-07-19",
+   "sequence": "m264lai9oourdhcy0e30lk"
+  },
+  "201605838242755": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 227,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "793350068045488": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 228,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "481106116646934": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 229,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "263554585563092": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 230,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "5587608611313122": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "A240",
+   "ordinal": 231,
+   "tile": "393_373",
+   "date": "2021-05-24",
+   "sequence": "tu17xhiggv7gtenxe2vvjx"
+  },
+  "565913704812045": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 232,
+   "tile": "373_389",
+   "date": "2017-07-25",
+   "sequence": "qouiwg46552eest5awohxf"
+  },
+  "875205860007545": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 233,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "626260745442511": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 234,
+   "tile": "390_377",
+   "date": "2020-08-14",
+   "sequence": "ipcy4n5yb7lw9k1q3uosef"
+  },
+  "129143439811315": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 235,
+   "tile": "370_387",
+   "date": "2022-07-11",
+   "sequence": "sUv04XTMbytfFmKlqcGDeV"
+  },
+  "153217840100997": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 236,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "285811289845690": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 237,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "307545414248763": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 238,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "182748637034451": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "A240",
+   "ordinal": 239,
+   "tile": "370_387",
+   "date": "2018-07-23",
+   "sequence": "aj5avocrd25dfrs80g0x22"
+  },
+  "4488215317872663": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "A240",
+   "ordinal": 240,
+   "tile": "393_373",
+   "date": "2020-08-16",
+   "sequence": "qz5w4cawxwrsmf4ibaoe5k"
+  },
+  "284883573287456": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 1,
+   "tile": "383_377",
+   "date": "2018-08-08",
+   "sequence": "C2NNFzIWRMmIi19qZOWhNA"
+  },
+  "2970653186539372": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 2,
+   "tile": "386_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "362581541859972": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 3,
+   "tile": "392_376",
+   "date": "2018-10-19",
+   "sequence": "-hKHxVSCQnCYoOLIXwvBCw"
+  },
+  "797487220891196": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 4,
+   "tile": "392_376",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "282214563609630": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 5,
+   "tile": "392_376",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "502237134302328": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 6,
+   "tile": "392_376",
+   "date": "2020-05-30",
+   "sequence": "4xv0mk6s1y0dgjpszm2k29"
+  },
+  "1871458553020735": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 7,
+   "tile": "392_375",
+   "date": "2017-05-25",
+   "sequence": "zslon28ha5etplvn14ecis"
+  },
+  "975780199895156": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 8,
+   "tile": "386_373",
+   "date": "2021-02-06",
+   "sequence": "8ve6tp22mwfut0i9mndf0q"
+  },
+  "216811296588261": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 9,
+   "tile": "392_375",
+   "date": "2018-03-26",
+   "sequence": "xiN-fDZPm8VQ4joVKHj9SA"
+  },
+  "486180786069050": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 10,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "Z6xmcbgjH6CDk56BG6SFmJ"
+  },
+  "293025075819968": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 11,
+   "tile": "392_376",
+   "date": "2018-08-12",
+   "sequence": "U-ZMvVlrQk2LfJUS_HBqzw"
+  },
+  "927983068054564": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 12,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "bdhfthac48slkzu63001d2"
+  },
+  "454029732362539": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 13,
+   "tile": "392_376",
+   "date": "2020-01-03",
+   "sequence": "rfj1tkkwnclnubjl4adx5c"
+  },
+  "583693069269924": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 14,
+   "tile": "392_375",
+   "date": "2020-08-03",
+   "sequence": "w2q4ya52ha7viuaawq4nsp"
+  },
+  "940465080083228": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 15,
+   "tile": "392_375",
+   "date": "2017-04-02",
+   "sequence": "FfGEqCnbcpiVVZDl01eaTA"
+  },
+  "382816153041133": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 16,
+   "tile": "392_376",
+   "date": "2021-01-29",
+   "sequence": "0807wdpkwpx70586145jkt"
+  },
+  "325309395693376": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 17,
+   "tile": "386_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "313542593504419": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 18,
+   "tile": "386_373",
+   "date": "2021-02-06",
+   "sequence": "8ve6tp22mwfut0i9mndf0q"
+  },
+  "141813284586952": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 19,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "unk5w01aqew211e40fsxog"
+  },
+  "962642494482109": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 20,
+   "tile": "392_376",
+   "date": "2021-01-29",
+   "sequence": "0807wdpkwpx70586145jkt"
+  },
+  "529221291778386": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 21,
+   "tile": "392_376",
+   "date": "2018-03-25",
+   "sequence": "anjusovipnkleo4swmb6ny"
+  },
+  "501735921237315": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 22,
+   "tile": "392_376",
+   "date": "2018-03-25",
+   "sequence": "y3r80m06lo0c97v6a226mp"
+  },
+  "588068519047477": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 23,
+   "tile": "392_375",
+   "date": "2021-09-12",
+   "sequence": "OiUgl91xkhVnWjdcGQBboy"
+  },
+  "508621876939206": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 24,
+   "tile": "388_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "940742336675256": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 25,
+   "tile": "383_377",
+   "date": "2021-02-05",
+   "sequence": "v58knwmqx4ekgws3h9pant"
+  },
+  "2953046528287438": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 26,
+   "tile": "372_388",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "1826776404156780": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 27,
+   "tile": "388_373",
+   "date": "2018-10-14",
+   "sequence": "bi89t4v25knb1m74ed9y6q"
+  },
+  "518388386003142": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 28,
+   "tile": "383_377",
+   "date": "2017-07-21",
+   "sequence": "na5fxal80ys2612dmn6kwq"
+  },
+  "137026095127075": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 29,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "845431782985982": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 30,
+   "tile": "392_376",
+   "date": "2020-10-31",
+   "sequence": "4y41rsfd5ll8sg3atevb0s"
+  },
+  "5762679270410696": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 31,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "WXJmwWhTQwUyyLLCgs7Nf5"
+  },
+  "510589556743326": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 32,
+   "tile": "392_376",
+   "date": "2017-04-06",
+   "sequence": "eanUM3aunECfd8HQN5ZIEA"
+  },
+  "2941909339385405": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 33,
+   "tile": "392_375",
+   "date": "2019-12-28",
+   "sequence": "ttdz5trfnftbn2pq47z6yi"
+  },
+  "164092702324365": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 34,
+   "tile": "386_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "495003918360697": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 35,
+   "tile": "392_376",
+   "date": "2020-10-31",
+   "sequence": "4y41rsfd5ll8sg3atevb0s"
+  },
+  "810790379847146": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 36,
+   "tile": "392_376",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "908054346684016": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 37,
+   "tile": "392_376",
+   "date": "2020-05-30",
+   "sequence": "4xv0mk6s1y0dgjpszm2k29"
+  },
+  "1329930954153865": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 38,
+   "tile": "392_376",
+   "date": "2021-05-05",
+   "sequence": "w7c3ehp5fsag2szzuza5gh_v01"
+  },
+  "1190131218113662": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 39,
+   "tile": "392_375",
+   "date": "2019-12-28",
+   "sequence": "ttdz5trfnftbn2pq47z6yi"
+  },
+  "210338360685665": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 40,
+   "tile": "392_376",
+   "date": "2021-01-29",
+   "sequence": "hmcvlaps6h4yhnhgp3qi5f"
+  },
+  "617842099611775": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 41,
+   "tile": "392_376",
+   "date": "2021-04-02",
+   "sequence": "2w643a9i1e3nri2nlr68dy"
+  },
+  "754695658559168": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 42,
+   "tile": "392_375",
+   "date": "2017-07-18",
+   "sequence": "8NteRkNFrIDBkfYgFLPfYA"
+  },
+  "464632984837363": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 43,
+   "tile": "392_376",
+   "date": "2020-05-30",
+   "sequence": "4xv0mk6s1y0dgjpszm2k29"
+  },
+  "363912265059322": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 44,
+   "tile": "383_377",
+   "date": "2018-08-11",
+   "sequence": "78sni0kqfkbm3wwh7os0q5"
+  },
+  "482575639609564": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 45,
+   "tile": "392_376",
+   "date": "2015-08-15",
+   "sequence": "QDh3uhrrP9ZlfLvYXsd8aA"
+  },
+  "3972640979484896": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 46,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "149288620510891": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 47,
+   "tile": "392_375",
+   "date": "2021-03-13",
+   "sequence": "u23fnndbnaeebrlbkcsuo2"
+  },
+  "3354894301280198": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 48,
+   "tile": "392_375",
+   "date": "2019-12-28",
+   "sequence": "ttdz5trfnftbn2pq47z6yi"
+  },
+  "302825351493392": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 49,
+   "tile": "392_376",
+   "date": "2018-08-12",
+   "sequence": "U-ZMvVlrQk2LfJUS_HBqzw"
+  },
+  "910356259675060": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 50,
+   "tile": "392_375",
+   "date": "2018-04-05",
+   "sequence": "aozt4aylaejhehed0y0w1i"
+  },
+  "482078613618695": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 51,
+   "tile": "392_376",
+   "date": "2020-01-27",
+   "sequence": "axekmaerdo85otaelvwvf6_v00"
+  },
+  "526566805041239": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 52,
+   "tile": "392_376",
+   "date": "2017-01-07",
+   "sequence": "vbtm6ye5kbb9ob2gr47elt"
+  },
+  "144194831017765": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 53,
+   "tile": "373_389",
+   "date": "2017-07-19",
+   "sequence": "jxpo0tmcr6j0limnp34063"
+  },
+  "2905260839712634": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 54,
+   "tile": "386_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "909917906470919": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 55,
+   "tile": "386_373",
+   "date": "2018-08-23",
+   "sequence": "zff8RJ8pQOGdKD31Q4Z6-A"
+  },
+  "335634771330392": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 56,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "WXJmwWhTQwUyyLLCgs7Nf5"
+  },
+  "869978803585233": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 57,
+   "tile": "392_376",
+   "date": "2021-02-18",
+   "sequence": "df33w956ualxmfbtxw0xxl"
+  },
+  "1181685985628614": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 58,
+   "tile": "392_376",
+   "date": "2020-08-03",
+   "sequence": "aip18imdc08dqh45pw37pz"
+  },
+  "371867234244130": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 59,
+   "tile": "392_375",
+   "date": "2020-08-03",
+   "sequence": "kakz5neiix4kusao06p3eh"
+  },
+  "914790355765342": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 60,
+   "tile": "392_375",
+   "date": "2020-01-02",
+   "sequence": "P3BHhvEKwHyTWtGHStsGvf"
+  },
+  "215197476691042": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 61,
+   "tile": "392_375",
+   "date": "2017-05-25",
+   "sequence": "n2k59cs7x7vyp9d80qatv4"
+  },
+  "321187209366922": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 62,
+   "tile": "388_373",
+   "date": "2018-10-14",
+   "sequence": "4ho8qh9cgw06v0mt9lfnmk"
+  },
+  "3697532157019607": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 63,
+   "tile": "392_376",
+   "date": "2021-04-09",
+   "sequence": "yj62jbsfzogkth8zkcpot6"
+  },
+  "322792345946133": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 64,
+   "tile": "392_376",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "3953806874675085": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 65,
+   "tile": "388_373",
+   "date": "2021-02-19",
+   "sequence": "2uenxmnd7kr066twq321j2"
+  },
+  "329149031891977": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 66,
+   "tile": "392_375",
+   "date": "2018-06-30",
+   "sequence": "02HXgZq3TCCeyKnxuAmtqQ"
+  },
+  "5332180346849030": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 67,
+   "tile": "346_389",
+   "date": "2022-07-11",
+   "sequence": "eShYrRsgi4UIyZ8nQwjV6X"
+  },
+  "1150528745420873": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 68,
+   "tile": "392_376",
+   "date": "2020-01-03",
+   "sequence": "rfj1tkkwnclnubjl4adx5c"
+  },
+  "5302876073120627": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 69,
+   "tile": "392_375",
+   "date": "2018-04-05",
+   "sequence": "aozt4aylaejhehed0y0w1i"
+  },
+  "302212168161385": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 70,
+   "tile": "392_375",
+   "date": "2020-01-02",
+   "sequence": "Fevo9kswtw3M9xbdx8nKiQ"
+  },
+  "1163769994397555": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 71,
+   "tile": "392_376",
+   "date": "2021-05-05",
+   "sequence": "w7c3ehp5fsag2szzuza5gh_v00"
+  },
+  "844408008685576": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 72,
+   "tile": "392_375",
+   "date": "2024-12-19",
+   "sequence": "5YarboZQ2LSXz9qERfwuxn"
+  },
+  "196423785636157": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 73,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "2011162022672136": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 74,
+   "tile": "392_376",
+   "date": "2023-08-02",
+   "sequence": "l7yi0n9VRorfQHAMX4CFc2"
+  },
+  "3982411531849416": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 75,
+   "tile": "392_376",
+   "date": "2020-10-31",
+   "sequence": "4y41rsfd5ll8sg3atevb0s"
+  },
+  "2208859445932984": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 76,
+   "tile": "386_373",
+   "date": "2018-08-23",
+   "sequence": "eehwntwwahpa3p5j392gxj_v00"
+  },
+  "1756257464547826": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 77,
+   "tile": "392_375",
+   "date": "2017-07-18",
+   "sequence": "8NteRkNFrIDBkfYgFLPfYA"
+  },
+  "255329329671091": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 78,
+   "tile": "392_376",
+   "date": "2015-08-15",
+   "sequence": "QDh3uhrrP9ZlfLvYXsd8aA"
+  },
+  "251654486744096": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 79,
+   "tile": "392_375",
+   "date": "2018-04-04",
+   "sequence": "Liszvac4ed5fQn9KcqIv8Q"
+  },
+  "1710430919136844": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 80,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "5d1c42da-f66d-41c3-b989-930a03fdf696"
+  },
+  "189298723040893": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 81,
+   "tile": "383_377",
+   "date": "2017-09-13",
+   "sequence": "dxbdqdfab5qf1hi6chpx21"
+  },
+  "515549366112349": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 82,
+   "tile": "392_375",
+   "date": "2017-05-25",
+   "sequence": "zslon28ha5etplvn14ecis"
+  },
+  "449441370045937": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 83,
+   "tile": "346_389",
+   "date": "2022-07-11",
+   "sequence": "6hZ8WGCPvT45l7p2KoEJdm"
+  },
+  "5227465570648725": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 84,
+   "tile": "392_376",
+   "date": "2020-01-27",
+   "sequence": "axekmaerdo85otaelvwvf6_v00"
+  },
+  "325172662274827": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 85,
+   "tile": "388_373",
+   "date": "2018-10-14",
+   "sequence": "b7vytk1s5sqapu01q1ter9"
+  },
+  "360140346047843": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 86,
+   "tile": "392_376",
+   "date": "2021-05-05",
+   "sequence": "w7c3ehp5fsag2szzuza5gh_v01"
+  },
+  "1189179901517136": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 87,
+   "tile": "392_376",
+   "date": "2020-01-03",
+   "sequence": "rfj1tkkwnclnubjl4adx5c"
+  },
+  "279494807246943": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 88,
+   "tile": "392_376",
+   "date": "2018-09-07",
+   "sequence": "4q8cij0mj46iqzf4uvfbzq"
+  },
+  "488332699261475": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 89,
+   "tile": "392_376",
+   "date": "2018-03-25",
+   "sequence": "nveckoe11e5x9mrk1e8e7b"
+  },
+  "156775139671318": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 90,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "1651498985040281": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 91,
+   "tile": "392_376",
+   "date": "2018-10-19",
+   "sequence": "-hKHxVSCQnCYoOLIXwvBCw"
+  },
+  "457873735286594": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 92,
+   "tile": "392_376",
+   "date": "2021-02-18",
+   "sequence": "df33w956ualxmfbtxw0xxl"
+  },
+  "465564804706228": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 93,
+   "tile": "383_377",
+   "date": "2018-08-08",
+   "sequence": "C2NNFzIWRMmIi19qZOWhNA"
+  },
+  "1406639659697740": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 94,
+   "tile": "392_376",
+   "date": "2017-07-21",
+   "sequence": "5m-diOYeaSVdW1kSZCNc_g"
+  },
+  "319217732947657": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 95,
+   "tile": "392_376",
+   "date": "2018-09-22",
+   "sequence": "kR0_6Pl3Ra-ITSQnb_1Yqg"
+  },
+  "1756170327918537": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 96,
+   "tile": "383_377",
+   "date": "2018-07-23",
+   "sequence": "s1tmziwhlrfwba3e4h6hbi"
+  },
+  "371390547515855": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 97,
+   "tile": "392_375",
+   "date": "2018-04-05",
+   "sequence": "aozt4aylaejhehed0y0w1i"
+  },
+  "312839540239590": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 98,
+   "tile": "383_377",
+   "date": "2017-09-13",
+   "sequence": "dxbdqdfab5qf1hi6chpx21"
+  },
+  "137937771695354": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 99,
+   "tile": "392_376",
+   "date": "2020-05-30",
+   "sequence": "4xv0mk6s1y0dgjpszm2k29"
+  },
+  "950241165792019": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 100,
+   "tile": "373_389",
+   "date": "2018-05-23",
+   "sequence": "44260d53-252f-46ef-a53c-717e20952aa3"
+  },
+  "1384346935433767": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 101,
+   "tile": "392_376",
+   "date": "2018-04-06",
+   "sequence": "2yoAqJI5Y9MEZdyYuX12CQ"
+  },
+  "474884097149476": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 102,
+   "tile": "386_373",
+   "date": "2021-04-10",
+   "sequence": "eanqpur03485yu6bqiw85b"
+  },
+  "577655389873767": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 103,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "bdhfthac48slkzu63001d2"
+  },
+  "2998123913803148": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 104,
+   "tile": "392_375",
+   "date": "2020-01-02",
+   "sequence": "Fevo9kswtw3M9xbdx8nKiQ"
+  },
+  "1571426379694336": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 105,
+   "tile": "392_376",
+   "date": "2018-09-22",
+   "sequence": "kR0_6Pl3Ra-ITSQnb_1Yqg"
+  },
+  "496522571503603": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 106,
+   "tile": "372_388",
+   "date": "2017-07-19",
+   "sequence": "5lgn2tabhp9ec67i0yhdox"
+  },
+  "2648772908753214": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 107,
+   "tile": "392_375",
+   "date": "2021-03-13",
+   "sequence": "a7m1v4gymb0p3y2orqvtal"
+  },
+  "941580273282547": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 108,
+   "tile": "392_376",
+   "date": "2018-09-22",
+   "sequence": "kR0_6Pl3Ra-ITSQnb_1Yqg"
+  },
+  "977993822942544": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 109,
+   "tile": "392_375",
+   "date": "2020-11-13",
+   "sequence": "8qhfoh4o7jek2e6ix3h2ha"
+  },
+  "5277755912295346": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 110,
+   "tile": "383_377",
+   "date": "2021-02-05",
+   "sequence": "v58knwmqx4ekgws3h9pant"
+  },
+  "912440403314840": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 111,
+   "tile": "392_375",
+   "date": "2022-12-02",
+   "sequence": "adJ0pieNT7hQLcsFgbknA8"
+  },
+  "475269653795204": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 112,
+   "tile": "386_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "1003864760229796": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 113,
+   "tile": "386_373",
+   "date": "2018-08-23",
+   "sequence": "vvekywv3zyhucxkuax6884_v00"
+  },
+  "212592300323754": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 114,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "6af46eda-9704-4764-86a3-23cb6ff6bd82"
+  },
+  "519658019216312": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 115,
+   "tile": "392_376",
+   "date": "2020-10-31",
+   "sequence": "4y41rsfd5ll8sg3atevb0s"
+  },
+  "2939042589705139": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 116,
+   "tile": "383_377",
+   "date": "2018-07-23",
+   "sequence": "s1tmziwhlrfwba3e4h6hbi"
+  },
+  "214326410128069": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 117,
+   "tile": "392_376",
+   "date": "2015-08-15",
+   "sequence": "QDh3uhrrP9ZlfLvYXsd8aA"
+  },
+  "1861973987643951": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 118,
+   "tile": "392_376",
+   "date": "2023-08-02",
+   "sequence": "l7yi0n9VRorfQHAMX4CFc2"
+  },
+  "1390083841373931": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 119,
+   "tile": "386_373",
+   "date": "2021-02-06",
+   "sequence": "8ve6tp22mwfut0i9mndf0q"
+  },
+  "1231422737287761": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 120,
+   "tile": "392_376",
+   "date": "2018-08-07",
+   "sequence": "YNd6R1uoTbW4xmZG36pr9Q"
+  },
+  "1476047059410214": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 121,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "586463660080777": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 122,
+   "tile": "392_375",
+   "date": "2022-12-02",
+   "sequence": "adJ0pieNT7hQLcsFgbknA8"
+  },
+  "810602596228710": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 123,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "1735378949995838": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 124,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "qn829b99gt2njg7nqjnrkp"
+  },
+  "304262474581531": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 125,
+   "tile": "386_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "949805425848611": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 126,
+   "tile": "392_376",
+   "date": "2017-07-21",
+   "sequence": "5m-diOYeaSVdW1kSZCNc_g"
+  },
+  "896114030950275": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 127,
+   "tile": "392_375",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "1385659831871414": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 128,
+   "tile": "386_373",
+   "date": "2018-08-23",
+   "sequence": "i83hvcqobmt3u0xou6s13s_v00"
+  },
+  "208569114415843": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 129,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "471000207520853": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 130,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "3082332375362125": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 131,
+   "tile": "386_373",
+   "date": "2018-08-23",
+   "sequence": "s28dy69mdrr2f3jwed80wr_v00"
+  },
+  "474061103867636": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 132,
+   "tile": "383_377",
+   "date": "2018-07-23",
+   "sequence": "s1tmziwhlrfwba3e4h6hbi"
+  },
+  "1932973193758424": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 133,
+   "tile": "346_389",
+   "date": "2022-07-11",
+   "sequence": "6hZ8WGCPvT45l7p2KoEJdm"
+  },
+  "3733536973424400": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 134,
+   "tile": "383_377",
+   "date": "2018-07-23",
+   "sequence": "s1tmziwhlrfwba3e4h6hbi"
+  },
+  "226830499202705": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 135,
+   "tile": "392_376",
+   "date": "2021-02-18",
+   "sequence": "df33w956ualxmfbtxw0xxl"
+  },
+  "812350992716438": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 136,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "304939257781134": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 137,
+   "tile": "392_375",
+   "date": "2020-01-02",
+   "sequence": "JEnPpBpaTxqMSYebK7e5Ei"
+  },
+  "484514326197868": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 138,
+   "tile": "383_377",
+   "date": "2018-07-23",
+   "sequence": "s1tmziwhlrfwba3e4h6hbi"
+  },
+  "434439564556705": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 139,
+   "tile": "392_376",
+   "date": "2018-06-11",
+   "sequence": "PaB7P54QRfWvcd_C9COP6Q"
+  },
+  "2921239488116398": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 140,
+   "tile": "392_376",
+   "date": "2018-03-25",
+   "sequence": "924uiiv2lcskzkt64k0jak"
+  },
+  "369654684396177": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 141,
+   "tile": "392_375",
+   "date": "2018-06-30",
+   "sequence": "02HXgZq3TCCeyKnxuAmtqQ"
+  },
+  "730472737621288": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 142,
+   "tile": "392_376",
+   "date": "2018-06-11",
+   "sequence": "PaB7P54QRfWvcd_C9COP6Q"
+  },
+  "1447408295651744": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 143,
+   "tile": "392_376",
+   "date": "2020-07-31",
+   "sequence": "g6d0pvfq7aki5e02wmiymb"
+  },
+  "1083061605519542": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 144,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "unk5w01aqew211e40fsxog"
+  },
+  "159902566140558": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 145,
+   "tile": "392_376",
+   "date": "2020-01-27",
+   "sequence": "ihg7cj6u1xkrbzg5zxp8qt"
+  },
+  "1150876628747789": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 146,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "6v4wbshfzlzhvx4bg8f9kv"
+  },
+  "1086432998511587": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 147,
+   "tile": "392_376",
+   "date": "2017-07-21",
+   "sequence": "5m-diOYeaSVdW1kSZCNc_g"
+  },
+  "153675583433704": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 148,
+   "tile": "392_376",
+   "date": "2020-07-31",
+   "sequence": "fu2ewgbdsxji6cqzo6bo2o"
+  },
+  "3988040481291836": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 149,
+   "tile": "392_375",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "307245204120508": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 150,
+   "tile": "392_376",
+   "date": "2017-07-21",
+   "sequence": "5m-diOYeaSVdW1kSZCNc_g"
+  },
+  "3784076658370764": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 151,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "unk5w01aqew211e40fsxog"
+  },
+  "1040800689787263": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 152,
+   "tile": "392_375",
+   "date": "2020-01-02",
+   "sequence": "Fevo9kswtw3M9xbdx8nKiQ"
+  },
+  "293648525625933": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 153,
+   "tile": "392_376",
+   "date": "2018-04-01",
+   "sequence": "XVMIRcDNA4OLKORSVB8_Ng"
+  },
+  "3637056493064800": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 154,
+   "tile": "383_377",
+   "date": "2017-07-19",
+   "sequence": "pafhspsqzc9s3dysqsdba5"
+  },
+  "501622081194390": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 155,
+   "tile": "372_388",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "1792613441086442": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 156,
+   "tile": "346_389",
+   "date": "2022-07-11",
+   "sequence": "eShYrRsgi4UIyZ8nQwjV6X"
+  },
+  "240538755107607": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 157,
+   "tile": "392_375",
+   "date": "2022-12-02",
+   "sequence": "5Q8zIZjExO0CSg6m4P9otu"
+  },
+  "899117060932938": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 158,
+   "tile": "392_376",
+   "date": "2021-04-24",
+   "sequence": "3v4gb5bwbfupi1p85rh1ty"
+  },
+  "918812752211995": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 159,
+   "tile": "372_388",
+   "date": "2017-07-19",
+   "sequence": "pxugwhu4fkl9plb0gkvcno"
+  },
+  "1200677030368091": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 160,
+   "tile": "392_375",
+   "date": "2019-12-27",
+   "sequence": "pfrv37ihscg7pzf6i04ruj"
+  },
+  "1606492479540760": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 161,
+   "tile": "392_376",
+   "date": "2021-01-29",
+   "sequence": "0807wdpkwpx70586145jkt"
+  },
+  "322794959248765": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 162,
+   "tile": "392_376",
+   "date": "2017-04-06",
+   "sequence": "eanUM3aunECfd8HQN5ZIEA"
+  },
+  "472603840477305": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 163,
+   "tile": "386_373",
+   "date": "2021-04-10",
+   "sequence": "eanqpur03485yu6bqiw85b"
+  },
+  "135896861910072": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 164,
+   "tile": "392_376",
+   "date": "2018-08-12",
+   "sequence": "lxo6Z_vSScqTyT1qAeRtyg"
+  },
+  "257972509372893": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 165,
+   "tile": "392_376",
+   "date": "2018-06-11",
+   "sequence": "gpfuaryed1h4c0hxsvvesf"
+  },
+  "162053215795518": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 166,
+   "tile": "392_375",
+   "date": "2017-04-02",
+   "sequence": "FfGEqCnbcpiVVZDl01eaTA"
+  },
+  "308607037304048": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 167,
+   "tile": "392_376",
+   "date": "2020-01-27",
+   "sequence": "ihg7cj6u1xkrbzg5zxp8qt"
+  },
+  "288663152728383": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 168,
+   "tile": "392_376",
+   "date": "2015-08-15",
+   "sequence": "QDh3uhrrP9ZlfLvYXsd8aA"
+  },
+  "398173271181297": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 169,
+   "tile": "392_376",
+   "date": "2021-01-29",
+   "sequence": "ejlybl6ksahp0morzglgse"
+  },
+  "1927801707375358": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 170,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "310528884007063": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 171,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "2830503597241551": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 172,
+   "tile": "373_389",
+   "date": "2018-05-24",
+   "sequence": "Z6xmcbgjH6CDk56BG6SFmJ"
+  },
+  "457079028919004": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 173,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "498007221619098": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 174,
+   "tile": "383_377",
+   "date": "2017-07-19",
+   "sequence": "pafhspsqzc9s3dysqsdba5"
+  },
+  "970264871897914": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 175,
+   "tile": "392_376",
+   "date": "2025-03-04",
+   "sequence": "w3xqftyIlJbaPK1WEXFBoc"
+  },
+  "2693495937572385": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 176,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "xulqoh4st5icz6s1cnfq9q"
+  },
+  "821826105093943": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 177,
+   "tile": "392_375",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "459539691789195": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 178,
+   "tile": "372_388",
+   "date": "2017-07-19",
+   "sequence": "pxugwhu4fkl9plb0gkvcno"
+  },
+  "1186068208509234": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 179,
+   "tile": "386_373",
+   "date": "2021-02-06",
+   "sequence": "8ve6tp22mwfut0i9mndf0q"
+  },
+  "310675000444480": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 180,
+   "tile": "383_377",
+   "date": "2017-07-19",
+   "sequence": "pafhspsqzc9s3dysqsdba5"
+  },
+  "800697874205407": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 181,
+   "tile": "388_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "493767048338579": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 182,
+   "tile": "392_376",
+   "date": "2018-04-07",
+   "sequence": "v02nucn2obkvl8c3wu7e7s"
+  },
+  "2903295623281341": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 183,
+   "tile": "386_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "462731864827453": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 184,
+   "tile": "392_376",
+   "date": "2020-07-31",
+   "sequence": "fu2ewgbdsxji6cqzo6bo2o"
+  },
+  "789759010058854": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 185,
+   "tile": "383_377",
+   "date": "2023-09-09",
+   "sequence": "Ns6t0qOSWF97acjG8YEDQZ"
+  },
+  "509343980310079": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 186,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "unk5w01aqew211e40fsxog"
+  },
+  "3044113819206933": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 187,
+   "tile": "392_376",
+   "date": "2021-02-18",
+   "sequence": "5tp3777tlovrwdmzgquc7d"
+  },
+  "4860946520682904": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 188,
+   "tile": "392_376",
+   "date": "2021-05-05",
+   "sequence": "w7c3ehp5fsag2szzuza5gh_v01"
+  },
+  "149876307086580": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 189,
+   "tile": "392_376",
+   "date": "2018-03-25",
+   "sequence": "glzsehm4jnp3z5x0b8vwnb"
+  },
+  "459647775140545": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 190,
+   "tile": "392_376",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "474691343642144": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 191,
+   "tile": "392_376",
+   "date": "2021-02-18",
+   "sequence": "95oud41vxn3pi17sl1c383"
+  },
+  "749960445891983": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 192,
+   "tile": "392_376",
+   "date": "2018-10-19",
+   "sequence": "-hKHxVSCQnCYoOLIXwvBCw"
+  },
+  "1058667851208573": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 193,
+   "tile": "392_376",
+   "date": "2021-03-13",
+   "sequence": "oxfjb9qy88vw5ktwnse0nx"
+  },
+  "786586142712279": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 194,
+   "tile": "346_389",
+   "date": "2022-07-12",
+   "sequence": "QbtDjZRYc0IezXW7TxHFi9"
+  },
+  "262248908968428": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 195,
+   "tile": "392_375",
+   "date": "2018-06-30",
+   "sequence": "02HXgZq3TCCeyKnxuAmtqQ"
+  },
+  "912205246595406": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 196,
+   "tile": "392_375",
+   "date": "2022-12-02",
+   "sequence": "adJ0pieNT7hQLcsFgbknA8"
+  },
+  "1480807642251297": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 197,
+   "tile": "373_389",
+   "date": "2017-07-19",
+   "sequence": "jxpo0tmcr6j0limnp34063"
+  },
+  "528064801703097": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 198,
+   "tile": "383_377",
+   "date": "2018-08-08",
+   "sequence": "C2NNFzIWRMmIi19qZOWhNA"
+  },
+  "797068444554890": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 199,
+   "tile": "372_388",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "758816474627031": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 200,
+   "tile": "392_376",
+   "date": "2018-11-02",
+   "sequence": "YAGlJRmwTLyyyWwyhIpRLQ"
+  },
+  "754263005247684": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 201,
+   "tile": "392_376",
+   "date": "2018-11-02",
+   "sequence": "YAGlJRmwTLyyyWwyhIpRLQ"
+  },
+  "1147845139064089": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 202,
+   "tile": "388_373",
+   "date": "2021-02-12",
+   "sequence": "z3ohwyj3wj1jm9bsj5a7rn"
+  },
+  "290896995971126": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 203,
+   "tile": "392_375",
+   "date": "2020-11-13",
+   "sequence": "8qhfoh4o7jek2e6ix3h2ha"
+  },
+  "554526655534334": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 204,
+   "tile": "392_375",
+   "date": "2021-03-13",
+   "sequence": "u23fnndbnaeebrlbkcsuo2"
+  },
+  "334738558070198": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 205,
+   "tile": "392_376",
+   "date": "2018-06-11",
+   "sequence": "gpfuaryed1h4c0hxsvvesf"
+  },
+  "1106255786537202": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 206,
+   "tile": "388_373",
+   "date": "2018-10-14",
+   "sequence": "en97hdw19w7v5a6b91c5r2"
+  },
+  "886285852282386": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 207,
+   "tile": "392_376",
+   "date": "2020-10-31",
+   "sequence": "4y41rsfd5ll8sg3atevb0s"
+  },
+  "5936870269664154": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 208,
+   "tile": "392_376",
+   "date": "2020-07-31",
+   "sequence": "g6d0pvfq7aki5e02wmiymb"
+  },
+  "3807923925973075": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 209,
+   "tile": "392_375",
+   "date": "2017-07-18",
+   "sequence": "8NteRkNFrIDBkfYgFLPfYA"
+  },
+  "203303201455873": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 210,
+   "tile": "383_377",
+   "date": "2021-02-05",
+   "sequence": "v58knwmqx4ekgws3h9pant"
+  },
+  "3792727030795847": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 211,
+   "tile": "392_376",
+   "date": "2017-07-21",
+   "sequence": "5m-diOYeaSVdW1kSZCNc_g"
+  },
+  "176263421047634": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 212,
+   "tile": "392_376",
+   "date": "2021-01-29",
+   "sequence": "ejlybl6ksahp0morzglgse"
+  },
+  "165685518735493": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 213,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "242343404354731": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 214,
+   "tile": "392_375",
+   "date": "2019-12-28",
+   "sequence": "ttdz5trfnftbn2pq47z6yi"
+  },
+  "184181183582012": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 215,
+   "tile": "392_376",
+   "date": "2021-02-18",
+   "sequence": "5tp3777tlovrwdmzgquc7d"
+  },
+  "527309298646864": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 216,
+   "tile": "392_376",
+   "date": "2020-01-03",
+   "sequence": "ndnt8avdejjsvuc6zsus0c"
+  },
+  "297360688757185": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 217,
+   "tile": "383_377",
+   "date": "2017-09-13",
+   "sequence": "dxbdqdfab5qf1hi6chpx21"
+  },
+  "215295716769708": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 218,
+   "tile": "392_376",
+   "date": "2018-11-02",
+   "sequence": "YAGlJRmwTLyyyWwyhIpRLQ"
+  },
+  "474238027203470": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 219,
+   "tile": "386_373",
+   "date": "2021-04-10",
+   "sequence": "eanqpur03485yu6bqiw85b"
+  },
+  "502228471225639": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 220,
+   "tile": "392_376",
+   "date": "2021-04-09",
+   "sequence": "yj62jbsfzogkth8zkcpot6"
+  },
+  "134250348748948": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 221,
+   "tile": "392_375",
+   "date": "2020-08-03",
+   "sequence": "kakz5neiix4kusao06p3eh"
+  },
+  "546483279671828": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 222,
+   "tile": "373_389",
+   "date": "2020-10-11",
+   "sequence": "rcgj5b8ud3dwctidoig6z3"
+  },
+  "1388386488196322": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 223,
+   "tile": "392_376",
+   "date": "2020-07-31",
+   "sequence": "g6d0pvfq7aki5e02wmiymb"
+  },
+  "1433078957041813": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 224,
+   "tile": "388_373",
+   "date": "2021-04-10",
+   "sequence": "yw6divw02zei9zoy6ntfsu"
+  },
+  "1695215764009905": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 225,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "474372143616435": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 226,
+   "tile": "392_376",
+   "date": "2018-03-25",
+   "sequence": "924uiiv2lcskzkt64k0jak"
+  },
+  "304863011311917": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 227,
+   "tile": "383_377",
+   "date": "2018-08-08",
+   "sequence": "C2NNFzIWRMmIi19qZOWhNA"
+  },
+  "482040663068428": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 228,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "xulqoh4st5icz6s1cnfq9q"
+  },
+  "241231244426847": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 229,
+   "tile": "383_377",
+   "date": "2017-07-21",
+   "sequence": "na5fxal80ys2612dmn6kwq"
+  },
+  "303375021431256": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 230,
+   "tile": "383_377",
+   "date": "2018-07-23",
+   "sequence": "s1tmziwhlrfwba3e4h6hbi"
+  },
+  "133854458776209": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 231,
+   "tile": "386_373",
+   "date": "2021-02-06",
+   "sequence": "8ve6tp22mwfut0i9mndf0q"
+  },
+  "474381620544722": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 232,
+   "tile": "392_376",
+   "date": "2017-01-07",
+   "sequence": "p14196z3b3zfh1vpjm2mba"
+  },
+  "1212669459184024": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 233,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "6v4wbshfzlzhvx4bg8f9kv"
+  },
+  "632480997709514": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 234,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "unk5w01aqew211e40fsxog"
+  },
+  "528262524999015": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 235,
+   "tile": "372_388",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "303435211390796": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 236,
+   "tile": "383_377",
+   "date": "2018-07-23",
+   "sequence": "s1tmziwhlrfwba3e4h6hbi"
+  },
+  "2936268803304639": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 237,
+   "tile": "392_376",
+   "date": "2018-04-07",
+   "sequence": "v02nucn2obkvl8c3wu7e7s"
+  },
+  "184016480245629": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 238,
+   "tile": "392_375",
+   "date": "2018-11-02",
+   "sequence": "A_yAWJWVSwyT1Rl-J0-CeQ"
+  },
+  "224740892419464": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 239,
+   "tile": "392_376",
+   "date": "2021-04-09",
+   "sequence": "yj62jbsfzogkth8zkcpot6"
+  },
+  "168346561872263": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 240,
+   "tile": "388_373",
+   "date": "2021-02-12",
+   "sequence": "z3ohwyj3wj1jm9bsj5a7rn"
+  },
+  "297801741919478": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 241,
+   "tile": "392_375",
+   "date": "2018-11-02",
+   "sequence": "A_yAWJWVSwyT1Rl-J0-CeQ"
+  },
+  "1900742750104091": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 242,
+   "tile": "383_377",
+   "date": "2021-02-05",
+   "sequence": "mjvdsirb5c0mqn3ywh7x8z"
+  },
+  "159492422699492": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 243,
+   "tile": "383_377",
+   "date": "2017-07-19",
+   "sequence": "pafhspsqzc9s3dysqsdba5"
+  },
+  "1427620420914043": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 244,
+   "tile": "388_373",
+   "date": "2021-02-19",
+   "sequence": "2uenxmnd7kr066twq321j2"
+  },
+  "372880487531338": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 245,
+   "tile": "392_376",
+   "date": "2020-08-03",
+   "sequence": "qrn4q2jczvrxrwaw4clnf5"
+  },
+  "895741801269485": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 246,
+   "tile": "392_376",
+   "date": "2019-12-21",
+   "sequence": "utk842927tdcbycs8dow7a"
+  },
+  "2831204147130321": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 247,
+   "tile": "388_373",
+   "date": "2021-02-12",
+   "sequence": "wsnawith4wga9lmrl0cumh"
+  },
+  "374088010698113": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 248,
+   "tile": "386_373",
+   "date": "2021-04-10",
+   "sequence": "eanqpur03485yu6bqiw85b"
+  },
+  "372428330776992": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 249,
+   "tile": "392_376",
+   "date": "2017-04-06",
+   "sequence": "yeYG02s0oYELkm3rLW4zSg"
+  },
+  "935189000638571": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 250,
+   "tile": "392_376",
+   "date": "2018-11-02",
+   "sequence": "YAGlJRmwTLyyyWwyhIpRLQ"
+  },
+  "1134880540363569": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 251,
+   "tile": "392_375",
+   "date": "2019-12-27",
+   "sequence": "pfrv37ihscg7pzf6i04ruj"
+  },
+  "1075017292987927": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 252,
+   "tile": "392_375",
+   "date": "2020-08-03",
+   "sequence": "w2q4ya52ha7viuaawq4nsp"
+  },
+  "302133431624210": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 253,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "6v4wbshfzlzhvx4bg8f9kv"
+  },
+  "287371163090872": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 254,
+   "tile": "388_373",
+   "date": "2021-04-02",
+   "sequence": "gpiuwx5i9wur0f7b51six7"
+  },
+  "239510141270945": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 255,
+   "tile": "388_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "1382086718840552": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 256,
+   "tile": "392_375",
+   "date": "2018-04-05",
+   "sequence": "aozt4aylaejhehed0y0w1i"
+  },
+  "2924283391146750": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 257,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "unk5w01aqew211e40fsxog"
+  },
+  "2969379516652705": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 258,
+   "tile": "392_375",
+   "date": "2021-09-12",
+   "sequence": "OiUgl91xkhVnWjdcGQBboy"
+  },
+  "5088529537890181": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 259,
+   "tile": "386_373",
+   "date": "2018-08-23",
+   "sequence": "2i8y3fxjanu7jschsjlgjg_v00"
+  },
+  "213586756883245": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 260,
+   "tile": "392_375",
+   "date": "2017-05-25",
+   "sequence": "n2k59cs7x7vyp9d80qatv4"
+  },
+  "762176801895939": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 261,
+   "tile": "346_389",
+   "date": "2022-07-12",
+   "sequence": "jt0EwsHMiNluy5qBL6Wv7T"
+  },
+  "3909306969154504": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 262,
+   "tile": "392_376",
+   "date": "2018-10-31",
+   "sequence": "42xi_v2NS_OsMxDIdylAvw"
+  },
+  "1039312233141273": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 263,
+   "tile": "383_377",
+   "date": "2017-09-13",
+   "sequence": "dxbdqdfab5qf1hi6chpx21"
+  },
+  "222601383000880": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 264,
+   "tile": "392_376",
+   "date": "2017-04-06",
+   "sequence": "KaBLpnoe9m_CIcO9tjgLHA"
+  },
+  "1430095387335737": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 265,
+   "tile": "392_376",
+   "date": "2020-08-03",
+   "sequence": "qrn4q2jczvrxrwaw4clnf5"
+  },
+  "158394032898711": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 266,
+   "tile": "388_373",
+   "date": "2021-02-12",
+   "sequence": "z3ohwyj3wj1jm9bsj5a7rn"
+  },
+  "318278336401524": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 267,
+   "tile": "386_373",
+   "date": "2021-02-06",
+   "sequence": "8ve6tp22mwfut0i9mndf0q"
+  },
+  "2969523786670448": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 268,
+   "tile": "392_375",
+   "date": "2020-11-13",
+   "sequence": "8qhfoh4o7jek2e6ix3h2ha"
+  },
+  "179882044006303": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 269,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  },
+  "898749470689984": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 270,
+   "tile": "392_375",
+   "date": "2020-08-03",
+   "sequence": "w2q4ya52ha7viuaawq4nsp"
+  },
+  "292597202489410": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 271,
+   "tile": "392_376",
+   "date": "2017-07-19",
+   "sequence": "T3f6mJ6BQ6qbhx7GhKB0wA"
+  },
+  "209229364148799": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 272,
+   "tile": "392_376",
+   "date": "2020-05-30",
+   "sequence": "4xv0mk6s1y0dgjpszm2k29"
+  },
+  "5481677928528186": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 273,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "qn829b99gt2njg7nqjnrkp"
+  },
+  "463660304928318": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 274,
+   "tile": "383_377",
+   "date": "2017-07-21",
+   "sequence": "na5fxal80ys2612dmn6kwq"
+  },
+  "912448082821475": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 275,
+   "tile": "392_376",
+   "date": "2020-08-15",
+   "sequence": "aa6htefafy1krdfhrjcz7n"
+  },
+  "216445080019805": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 276,
+   "tile": "392_375",
+   "date": "2020-01-02",
+   "sequence": "Fevo9kswtw3M9xbdx8nKiQ"
+  },
+  "199232445416909": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 277,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "6v4wbshfzlzhvx4bg8f9kv"
+  },
+  "294856235626192": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 278,
+   "tile": "373_389",
+   "date": "2017-07-25",
+   "sequence": "qouiwg46552eest5awohxf"
+  },
+  "215315180109448": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 279,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "xulqoh4st5icz6s1cnfq9q"
+  },
+  "209454170989514": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 280,
+   "tile": "392_376",
+   "date": "2017-07-21",
+   "sequence": "5m-diOYeaSVdW1kSZCNc_g"
+  },
+  "2878694899026570": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 281,
+   "tile": "392_376",
+   "date": "2018-09-07",
+   "sequence": "KHG2s5lyR0WY2ursJS_xUA"
+  },
+  "750537448943816": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 282,
+   "tile": "392_375",
+   "date": "2018-06-30",
+   "sequence": "02HXgZq3TCCeyKnxuAmtqQ"
+  },
+  "2573160949650824": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 283,
+   "tile": "392_376",
+   "date": "2018-08-12",
+   "sequence": "lxo6Z_vSScqTyT1qAeRtyg"
+  },
+  "837218883551783": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 284,
+   "tile": "392_375",
+   "date": "2017-05-25",
+   "sequence": "zslon28ha5etplvn14ecis"
+  },
+  "3986020788159237": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 285,
+   "tile": "392_376",
+   "date": "2018-08-12",
+   "sequence": "o242bi7ybi6vh05o4vr0n5"
+  },
+  "1628613897331871": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 286,
+   "tile": "392_375",
+   "date": "2017-05-25",
+   "sequence": "kML3s30P8CQdP8uy8cXzyQ"
+  },
+  "814295356168999": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 287,
+   "tile": "392_375",
+   "date": "2017-07-18",
+   "sequence": "8NteRkNFrIDBkfYgFLPfYA"
+  },
+  "1793431884161769": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 288,
+   "tile": "386_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "386957529170341": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 289,
+   "tile": "392_376",
+   "date": "2020-10-31",
+   "sequence": "4y41rsfd5ll8sg3atevb0s"
+  },
+  "1405191456507015": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 290,
+   "tile": "388_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "294106738875384": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 291,
+   "tile": "388_373",
+   "date": "2018-10-14",
+   "sequence": "kkwiybztbj207tqjscl504"
+  },
+  "369317474521739": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 292,
+   "tile": "392_375",
+   "date": "2018-11-02",
+   "sequence": "A_yAWJWVSwyT1Rl-J0-CeQ"
+  },
+  "508906566810729": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 293,
+   "tile": "392_375",
+   "date": "2018-03-24",
+   "sequence": "924uiiv2lcskzkt64k0jak"
+  },
+  "3985537114909347": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 294,
+   "tile": "386_373",
+   "date": "2021-04-10",
+   "sequence": "eanqpur03485yu6bqiw85b"
+  },
+  "3951266135162230": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 295,
+   "tile": "392_376",
+   "date": "2025-03-04",
+   "sequence": "w3xqftyIlJbaPK1WEXFBoc"
+  },
+  "490505765519133": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 296,
+   "tile": "388_373",
+   "date": "2021-04-02",
+   "sequence": "gpiuwx5i9wur0f7b51six7"
+  },
+  "297502978521011": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 297,
+   "tile": "392_376",
+   "date": "2020-10-31",
+   "sequence": "4y41rsfd5ll8sg3atevb0s"
+  },
+  "547447973141509": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 298,
+   "tile": "392_375",
+   "date": "2021-09-12",
+   "sequence": "OiUgl91xkhVnWjdcGQBboy"
+  },
+  "516211459416774": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 299,
+   "tile": "383_377",
+   "date": "2018-08-08",
+   "sequence": "C2NNFzIWRMmIi19qZOWhNA"
+  },
+  "773072996591232": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 300,
+   "tile": "383_377",
+   "date": "2017-09-13",
+   "sequence": "dxbdqdfab5qf1hi6chpx21"
+  },
+  "1421147678227854": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 301,
+   "tile": "392_375",
+   "date": "2018-03-24",
+   "sequence": "924uiiv2lcskzkt64k0jak"
+  },
+  "2904824109787275": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 302,
+   "tile": "392_376",
+   "date": "2018-11-02",
+   "sequence": "YAGlJRmwTLyyyWwyhIpRLQ"
+  },
+  "201325358269134": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 303,
+   "tile": "392_376",
+   "date": "2018-06-11",
+   "sequence": "PaB7P54QRfWvcd_C9COP6Q"
+  },
+  "497703546560000": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 304,
+   "tile": "392_376",
+   "date": "2023-08-02",
+   "sequence": "l7yi0n9VRorfQHAMX4CFc2"
+  },
+  "482232699765235": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 305,
+   "tile": "388_373",
+   "date": "2021-02-12",
+   "sequence": "z3ohwyj3wj1jm9bsj5a7rn"
+  },
+  "1142238070508332": {
+   "pavement": "SKIP",
+   "lighting": "SKIP",
+   "block": "B336",
+   "ordinal": 306,
+   "tile": "392_375",
+   "date": "2022-12-02",
+   "sequence": "5Q8zIZjExO0CSg6m4P9otu"
+  },
+  "547974719543019": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 307,
+   "tile": "392_376",
+   "date": "2021-02-18",
+   "sequence": "95oud41vxn3pi17sl1c383"
+  },
+  "443978733637034": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 308,
+   "tile": "386_373",
+   "date": "2021-03-13",
+   "sequence": "nhwfv3kutl1l0m0ds96ix8"
+  },
+  "676805943098792": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 309,
+   "tile": "392_376",
+   "date": "2020-07-31",
+   "sequence": "h1jjust5bgqh25qpv1z79u"
+  },
+  "305383421112565": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 310,
+   "tile": "388_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "301121431656685": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 311,
+   "tile": "392_375",
+   "date": "2020-08-03",
+   "sequence": "kakz5neiix4kusao06p3eh"
+  },
+  "529753161365123": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 312,
+   "tile": "383_377",
+   "date": "2021-02-05",
+   "sequence": "v58knwmqx4ekgws3h9pant"
+  },
+  "1445032022853624": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 313,
+   "tile": "392_376",
+   "date": "2023-08-02",
+   "sequence": "l7yi0n9VRorfQHAMX4CFc2"
+  },
+  "1130622510757007": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 314,
+   "tile": "392_375",
+   "date": "2021-05-10",
+   "sequence": "unk5w01aqew211e40fsxog"
+  },
+  "478323156618056": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 315,
+   "tile": "392_375",
+   "date": "2019-12-28",
+   "sequence": "3d8z4vmar65umxzfrucuju"
+  },
+  "2759975004314141": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 316,
+   "tile": "392_375",
+   "date": "2019-12-28",
+   "sequence": "35kinr8mvu8fx3ca3i9ltu"
+  },
+  "228071305783130": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 317,
+   "tile": "392_376",
+   "date": "2018-06-11",
+   "sequence": "PaB7P54QRfWvcd_C9COP6Q"
+  },
+  "133619095479430": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 318,
+   "tile": "383_377",
+   "date": "2017-09-13",
+   "sequence": "dxbdqdfab5qf1hi6chpx21"
+  },
+  "847078072602357": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 319,
+   "tile": "388_373",
+   "date": "2021-01-15",
+   "sequence": "atgfpuoaqu8dxumgdnrz3l"
+  },
+  "937909146880196": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 320,
+   "tile": "392_376",
+   "date": "2021-05-05",
+   "sequence": "w7c3ehp5fsag2szzuza5gh_v00"
+  },
+  "202236358383038": {
+   "pavement": "FAIR",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 321,
+   "tile": "392_376",
+   "date": "2018-04-06",
+   "sequence": "t5wp3bx3ydatzl5nhnfjwh"
+  },
+  "135168935332755": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 322,
+   "tile": "392_376",
+   "date": "2021-04-24",
+   "sequence": "3v4gb5bwbfupi1p85rh1ty"
+  },
+  "945064786272640": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 323,
+   "tile": "386_373",
+   "date": "2021-02-06",
+   "sequence": "8ve6tp22mwfut0i9mndf0q"
+  },
+  "1884314045058551": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 324,
+   "tile": "392_375",
+   "date": "2017-07-18",
+   "sequence": "8NteRkNFrIDBkfYgFLPfYA"
+  },
+  "371996830849694": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 325,
+   "tile": "392_376",
+   "date": "2017-04-06",
+   "sequence": "eanUM3aunECfd8HQN5ZIEA"
+  },
+  "909807773136833": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 326,
+   "tile": "386_373",
+   "date": "2021-02-06",
+   "sequence": "8ve6tp22mwfut0i9mndf0q"
+  },
+  "915932775636154": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 327,
+   "tile": "392_376",
+   "date": "2020-07-31",
+   "sequence": "h1jjust5bgqh25qpv1z79u"
+  },
+  "833083737588376": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 328,
+   "tile": "392_376",
+   "date": "2020-01-03",
+   "sequence": "ndnt8avdejjsvuc6zsus0c"
+  },
+  "887449102036159": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 329,
+   "tile": "392_375",
+   "date": "2017-05-25",
+   "sequence": "zslon28ha5etplvn14ecis"
+  },
+  "3900479503333717": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 330,
+   "tile": "388_373",
+   "date": "2021-02-12",
+   "sequence": "z3ohwyj3wj1jm9bsj5a7rn"
+  },
+  "593008395010737": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 331,
+   "tile": "383_377",
+   "date": "2017-09-13",
+   "sequence": "dxbdqdfab5qf1hi6chpx21"
+  },
+  "885927795471865": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 332,
+   "tile": "392_375",
+   "date": "2017-04-02",
+   "sequence": "FfGEqCnbcpiVVZDl01eaTA"
+  },
+  "2472188352912986": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 333,
+   "tile": "392_376",
+   "date": "2018-11-02",
+   "sequence": "YAGlJRmwTLyyyWwyhIpRLQ"
+  },
+  "769631167076503": {
+   "pavement": "GOOD",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 334,
+   "tile": "388_373",
+   "date": "2021-04-02",
+   "sequence": "gpiuwx5i9wur0f7b51six7"
+  },
+  "907034373180267": {
+   "pavement": "FAIR",
+   "lighting": "LIT",
+   "block": "B336",
+   "ordinal": 335,
+   "tile": "392_376",
+   "date": "2017-04-06",
+   "sequence": "KaBLpnoe9m_CIcO9tjgLHA"
+  },
+  "292229735578185": {
+   "pavement": "GOOD",
+   "lighting": "UNLIT",
+   "block": "B336",
+   "ordinal": 336,
+   "tile": "373_389",
+   "date": "2017-07-21",
+   "sequence": "Z66xUeNCDhGrMR3GnxBTnw"
+  }
+ }
+}

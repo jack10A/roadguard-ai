@@ -1,0 +1,157 @@
+{
+ "sources": {
+  "capmas_2024_national": 220,
+  "capmas_2025_national": 170,
+  "capmas_2025_by_region": {
+   "Central": 36,
+   "East Delta": 16,
+   "West Delta": 19,
+   "Mid Delta": 41,
+   "Mid Region": 41,
+   "South": 17
+  },
+  "note": "CAPMAS Annual Bulletin of Car and Train Accidents 2025 (ref 71-21121-2025), table 28 (national series) and table 30 (2025 by ENR operating region). The bulletin carries no 2024 regional split, so the regional test is out-of-sample in the parameter sense only: scale is fitted on the 2024 national total, the regional structure is fixed a priori."
+ },
+ "model": {
+  "crossing_weight": 0.35,
+  "scale_per_index": 0.03021,
+  "formula": "accidents_region = scale * track_km * (1 + 0.35 * crossings_per_km)"
+ },
+ "exposure": {
+  "Central": {
+   "km": 2184.8,
+   "crossings": 807,
+   "crossings_per_km": 0.3694,
+   "exposure_index": 2467.3,
+   "bridges_tunnels": 76,
+   "train_km_per_day": 476.2,
+   "mean_curvature": 0.0329,
+   "mean_station_km": 1.66
+  },
+  "East Delta": {
+   "km": 888.2,
+   "crossings": 503,
+   "crossings_per_km": 0.5663,
+   "exposure_index": 1064.2,
+   "bridges_tunnels": 12,
+   "train_km_per_day": 210.1,
+   "mean_curvature": 0.0246,
+   "mean_station_km": 1.6
+  },
+  "West Delta": {
+   "km": 816.3,
+   "crossings": 212,
+   "crossings_per_km": 0.2597,
+   "exposure_index": 890.52,
+   "bridges_tunnels": 0,
+   "train_km_per_day": 208.3,
+   "mean_curvature": 0.0132,
+   "mean_station_km": 4.14
+  },
+  "Mid Delta": {
+   "km": 873.2,
+   "crossings": 490,
+   "crossings_per_km": 0.5612,
+   "exposure_index": 1044.7,
+   "bridges_tunnels": 0,
+   "train_km_per_day": 193.9,
+   "mean_curvature": 0.0241,
+   "mean_station_km": 1.08
+  },
+  "Mid Region": {
+   "km": 398.0,
+   "crossings": 87,
+   "crossings_per_km": 0.2186,
+   "exposure_index": 428.43,
+   "bridges_tunnels": 0,
+   "train_km_per_day": 96.8,
+   "mean_curvature": 0.0188,
+   "mean_station_km": 9.04
+  },
+  "South": {
+   "km": 1334.0,
+   "crossings": 152,
+   "crossings_per_km": 0.1139,
+   "exposure_index": 1387.17,
+   "bridges_tunnels": 0,
+   "train_km_per_day": 288.4,
+   "mean_curvature": 0.0307,
+   "mean_station_km": 30.05
+  }
+ },
+ "predicted_2025": {
+  "Central": 74.5,
+  "East Delta": 32.1,
+  "West Delta": 26.9,
+  "Mid Delta": 31.6,
+  "Mid Region": 12.9,
+  "South": 41.9
+ },
+ "actual_2025": {
+  "Central": 36,
+  "East Delta": 16,
+  "West Delta": 19,
+  "Mid Delta": 41,
+  "Mid Region": 41,
+  "South": 17
+ },
+ "error": {
+  "Central": 38.5,
+  "East Delta": 16.1,
+  "West Delta": 7.9,
+  "Mid Delta": -9.4,
+  "Mid Region": -28.1,
+  "South": 24.9
+ },
+ "region_mae": 20.82,
+ "region_spearman": -0.486,
+ "track_km_only_spearman": -0.486,
+ "track_km_only_mae": 21.31,
+ "crossings_density_only_spearman": -0.2,
+ "train_km_allocation_spearman": -0.6,
+ "train_km_allocation_mae": 21.2,
+ "train_km_allocation": {
+  "Central": 71.1,
+  "East Delta": 31.4,
+  "West Delta": 31.1,
+  "Mid Delta": 28.9,
+  "Mid Region": 14.5,
+  "South": 43.1
+ },
+ "national_trains_per_day": 894,
+ "exposure_sources": "894 daily trips: ENR chairman, Dostor 3 Mar 2024; ~900 trains/day: transport ministry via Daily News Egypt 2026; network 9,570 km: EBRD 2024",
+ "national_scale_error_pct": 29.4,
+ "within_region_ranking": {
+  "Central": {
+   "segments": 1676,
+   "spearman_vs_crossings": 0.469,
+   "top10_overlap_with_crossings": 0.0
+  },
+  "East Delta": {
+   "segments": 577,
+   "spearman_vs_crossings": 0.52,
+   "top10_overlap_with_crossings": 0.1
+  },
+  "West Delta": {
+   "segments": 424,
+   "spearman_vs_crossings": 0.318,
+   "top10_overlap_with_crossings": 0.6
+  },
+  "Mid Delta": {
+   "segments": 599,
+   "spearman_vs_crossings": 0.704,
+   "top10_overlap_with_crossings": 0.2
+  },
+  "Mid Region": {
+   "segments": 214,
+   "spearman_vs_crossings": 0.72,
+   "top10_overlap_with_crossings": 1.0
+  },
+  "South": {
+   "segments": 638,
+   "spearman_vs_crossings": 0.162,
+   "top10_overlap_with_crossings": 0.7
+  }
+ },
+ "in_sample_upper_bound_note": "allocating by the 2025 shares themselves would give a perfect fit and proves nothing; it is not reported as a result"
+}

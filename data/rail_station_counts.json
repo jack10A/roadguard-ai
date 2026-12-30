@@ -1,0 +1,3247 @@
+[
+{
+"slug": "minuf",
+"name": "Minuf",
+"daily": 84
+},
+{
+"slug": "berket-saba",
+"name": "Berket Saba",
+"daily": 52
+},
+{
+"slug": "quesna",
+"name": "Quesna",
+"daily": 49
+},
+{
+"slug": "kafr-dawoud",
+"name": "Kafr Dawoud",
+"daily": 44
+},
+{
+"slug": "ashmun",
+"name": "Ashmun",
+"daily": 38
+},
+{
+"slug": "khatatbah",
+"name": "Khatatbah",
+"daily": 38
+},
+{
+"slug": "hilwasi",
+"name": "Hilwasi",
+"daily": 36
+},
+{
+"slug": "tala",
+"name": "Tala",
+"daily": 36
+},
+{
+"slug": "derwah",
+"name": "Derwah",
+"daily": 36
+},
+{
+"slug": "samadun",
+"name": "Samadun",
+"daily": 36
+},
+{
+"slug": "shebeen-kom-o",
+"name": "Shebeen Kom O",
+"daily": 36
+},
+{
+"slug": "shatanof",
+"name": "Shatanof",
+"daily": 36
+},
+{
+"slug": "batanun",
+"name": "Batanun",
+"daily": 34
+},
+{
+"slug": "hilwasi-b",
+"name": "Hilwasi B",
+"daily": 34
+},
+{
+"slug": "ramlat-injib",
+"name": "Ramlat Injib",
+"daily": 34
+},
+{
+"slug": "shebeen-kom-n",
+"name": "Shebeen Kom N",
+"daily": 34
+},
+{
+"slug": "shanawan",
+"name": "Shanawan",
+"daily": 34
+},
+{
+"slug": "hamoul",
+"name": "Hamoul",
+"daily": 33
+},
+{
+"slug": "tarranah",
+"name": "Tarranah",
+"daily": 32
+},
+{
+"slug": "badr-mosque",
+"name": "Badr Mosque",
+"daily": 32
+},
+{
+"slug": "kamshush",
+"name": "Kamshush",
+"daily": 32
+},
+{
+"slug": "shama",
+"name": "Shama",
+"daily": 31
+},
+{
+"slug": "kafr-sanabisah",
+"name": "Kafr Sanabisah",
+"daily": 31
+},
+{
+"slug": "kafr-sarawah",
+"name": "Kafr Sarawah",
+"daily": 31
+},
+{
+"slug": "mahallat-subk",
+"name": "Mahallat Subk",
+"daily": 31
+},
+{
+"slug": "akhmas",
+"name": "Akhmas",
+"daily": 29
+},
+{
+"slug": "tanbadi",
+"name": "Tanbadi",
+"daily": 29
+},
+{
+"slug": "kafr-batanun",
+"name": "Kafr Batanun",
+"daily": 29
+},
+{
+"slug": "kafr-tabluha",
+"name": "Kafr Tabluha",
+"daily": 29
+},
+{
+"slug": "istanha",
+"name": "Istanha",
+"daily": 24
+},
+{
+"slug": "bagour",
+"name": "Bagour",
+"daily": 24
+},
+{
+"slug": "jarawan",
+"name": "Jarawan",
+"daily": 24
+},
+{
+"slug": "subk-dahhak",
+"name": "Subk Dahhak",
+"daily": 24
+},
+{
+"slug": "sirs-layyanah",
+"name": "Sirs Layyanah",
+"daily": 24
+},
+{
+"slug": "kafr-bata",
+"name": "Kafr Bata",
+"daily": 24
+},
+{
+"slug": "kafr-shobra-zanji",
+"name": "Kafr Shobra Zanji",
+"daily": 24
+},
+{
+"slug": "mit-wusta",
+"name": "Mit Wusta",
+"daily": 24
+},
+{
+"slug": "baqsa",
+"name": "Baqsa",
+"daily": 20
+},
+{
+"slug": "shobra-bukhum",
+"name": "Shobra Bukhum",
+"daily": 20
+},
+{
+"slug": "mit-barh",
+"name": "Mit Barh",
+"daily": 20
+},
+{
+"slug": "shohada",
+"name": "Shohada",
+"daily": 18
+},
+{
+"slug": "iraqiyyah",
+"name": "Iraqiyyah",
+"daily": 18
+},
+{
+"slug": "beshtami",
+"name": "Beshtami",
+"daily": 18
+},
+{
+"slug": "daynasour",
+"name": "Daynasour",
+"daily": 18
+},
+{
+"slug": "dinshaway",
+"name": "Dinshaway",
+"daily": 18
+},
+{
+"slug": "zawiyat-baqli",
+"name": "Zawiyat Baqli",
+"daily": 18
+},
+{
+"slug": "sengerg",
+"name": "Sengerg",
+"daily": 18
+},
+{
+"slug": "tunub",
+"name": "Tunub",
+"daily": 18
+},
+{
+"slug": "izbat-hutaym",
+"name": "Izbat Hutaym",
+"daily": 18
+},
+{
+"slug": "ashma",
+"name": "Ashma",
+"daily": 18
+},
+{
+"slug": "amrus",
+"name": "Amrus",
+"daily": 18
+},
+{
+"slug": "kom-mazin",
+"name": "Kom Mazin",
+"daily": 18
+},
+{
+"slug": "monshaat-sultan",
+"name": "Monshaat Sultan",
+"daily": 18
+},
+{
+"slug": "al-sadat",
+"name": "Al Sadat",
+"daily": 10
+},
+{
+"slug": "arab-raml",
+"name": "Arab Raml",
+"daily": 2
+},
+{
+"slug": "tanta",
+"name": "Tanta",
+"daily": 210
+},
+{
+"slug": "mahallat-rouh",
+"name": "Mahallat Rouh",
+"daily": 92
+},
+{
+"slug": "kafr-zayat",
+"name": "Kafr Zayat",
+"daily": 62
+},
+{
+"slug": "mahalla-kubra",
+"name": "Mahalla Kubra",
+"daily": 56
+},
+{
+"slug": "shebshir-hessah",
+"name": "Shebshir Hessah",
+"daily": 52
+},
+{
+"slug": "ragdiah",
+"name": "Ragdiah",
+"daily": 51
+},
+{
+"slug": "santa",
+"name": "Santa",
+"daily": 51
+},
+{
+"slug": "samannoud",
+"name": "Samannoud",
+"daily": 49
+},
+{
+"slug": "zefta",
+"name": "Zefta",
+"daily": 45
+},
+{
+"slug": "mit-assas",
+"name": "Mit Assas",
+"daily": 30
+},
+{
+"slug": "kafr-selim",
+"name": "Kafr Selim",
+"daily": 29
+},
+{
+"slug": "ebshway",
+"name": "Ebshway",
+"daily": 28
+},
+{
+"slug": "shin",
+"name": "Shin",
+"daily": 28
+},
+{
+"slug": "segin",
+"name": "Segin",
+"daily": 28
+},
+{
+"slug": "saft-turab",
+"name": "Saft Turab",
+"daily": 28
+},
+{
+"slug": "ghazl-mahalla",
+"name": "Ghazl Mahalla",
+"daily": 28
+},
+{
+"slug": "qotur",
+"name": "Qotur",
+"daily": 28
+},
+{
+"slug": "manshyt-bakry",
+"name": "Manshyt Bakry",
+"daily": 28
+},
+{
+"slug": "minyat-shentena-ayash",
+"name": "Minyat Shentena Ayash",
+"daily": 28
+},
+{
+"slug": "rahbayn",
+"name": "Rahbayn",
+"daily": 27
+},
+{
+"slug": "kafr-arab",
+"name": "Kafr Arab",
+"daily": 27
+},
+{
+"slug": "mahallat-abo-ali-qantara",
+"name": "Mahallat Abo Ali Qantara",
+"daily": 27
+},
+{
+"slug": "mit-khalaf",
+"name": "Mit Khalaf",
+"daily": 27
+},
+{
+"slug": "ibrahimiah",
+"name": "Ibrahimiah",
+"daily": 23
+},
+{
+"slug": "hwin",
+"name": "Hwin",
+"daily": 23
+},
+{
+"slug": "el-gemeizah",
+"name": "El Gemeizah",
+"daily": 22
+},
+{
+"slug": "el-qersheyah",
+"name": "El Qersheyah",
+"daily": 22
+},
+{
+"slug": "balkiim",
+"name": "Balkiim",
+"daily": 22
+},
+{
+"slug": "shobraqas",
+"name": "Shobraqas",
+"daily": 22
+},
+{
+"slug": "shandalat",
+"name": "Shandalat",
+"daily": 22
+},
+{
+"slug": "menyah-el-bandarah",
+"name": "Menyah El Bandarah",
+"daily": 22
+},
+{
+"slug": "mit-hebeish-q",
+"name": "Mit Hebeish Q",
+"daily": 22
+},
+{
+"slug": "ismail-sedky",
+"name": "Ismail Sedky",
+"daily": 20
+},
+{
+"slug": "tafahna-azab",
+"name": "Tafahna Azab",
+"daily": 20
+},
+{
+"slug": "saad-zaghloul",
+"name": "Saad Zaghloul",
+"daily": 20
+},
+{
+"slug": "mansour-basha",
+"name": "Mansour Basha",
+"daily": 20
+},
+{
+"slug": "mit-harun",
+"name": "Mit Harun",
+"daily": 20
+},
+{
+"slug": "samlaweyah",
+"name": "Samlaweyah",
+"daily": 19
+},
+{
+"slug": "monshaah-kubra",
+"name": "Monshaah Kubra",
+"daily": 19
+},
+{
+"slug": "major-abd-satar",
+"name": "Major Abd Satar",
+"daily": 19
+},
+{
+"slug": "nahtay",
+"name": "Nahtay",
+"daily": 19
+},
+{
+"slug": "daljamun",
+"name": "Daljamun",
+"daily": 18
+},
+{
+"slug": "qasr-nasr-din",
+"name": "Qasr Nasr Din",
+"daily": 18
+},
+{
+"slug": "kafr-mishlah",
+"name": "Kafr Mishlah",
+"daily": 18
+},
+{
+"slug": "mishlah",
+"name": "Mishlah",
+"daily": 18
+},
+{
+"slug": "zagazig",
+"name": "Zagazig",
+"daily": 109
+},
+{
+"slug": "abo-kibir",
+"name": "Abo Kibir",
+"daily": 51
+},
+{
+"slug": "abo-hammad",
+"name": "Abo Hammad",
+"daily": 38
+},
+{
+"slug": "menyet-qamh",
+"name": "Menyet Qamh",
+"daily": 37
+},
+{
+"slug": "hihya",
+"name": "Hihya",
+"daily": 35
+},
+{
+"slug": "abo-swer",
+"name": "Abo Swer",
+"daily": 34
+},
+{
+"slug": "faqus",
+"name": "Faqus",
+"daily": 34
+},
+{
+"slug": "inshas",
+"name": "Inshas",
+"daily": 28
+},
+{
+"slug": "belbes",
+"name": "Belbes",
+"daily": 28
+},
+{
+"slug": "mashtul",
+"name": "Mashtul",
+"daily": 28
+},
+{
+"slug": "bardein",
+"name": "Bardein",
+"daily": 27
+},
+{
+"slug": "bayrum",
+"name": "Bayrum",
+"daily": 26
+},
+{
+"slug": "ghaba",
+"name": "Ghaba",
+"daily": 26
+},
+{
+"slug": "fadadnah",
+"name": "Fadadnah",
+"daily": 26
+},
+{
+"slug": "khalafallah",
+"name": "Khalafallah",
+"daily": 26
+},
+{
+"slug": "shirshimah",
+"name": "Shirshimah",
+"daily": 26
+},
+{
+"slug": "kafr-saqr",
+"name": "Kafr Saqr",
+"daily": 25
+},
+{
+"slug": "abaza",
+"name": "Abaza",
+"daily": 24
+},
+{
+"slug": "akyad",
+"name": "Akyad",
+"daily": 24
+},
+{
+"slug": "drakh",
+"name": "Drakh",
+"daily": 24
+},
+{
+"slug": "salheya",
+"name": "Salheya",
+"daily": 24
+},
+{
+"slug": "adawyh",
+"name": "Adawyh",
+"daily": 24
+},
+{
+"slug": "azzazi",
+"name": "Azzazi",
+"daily": 24
+},
+{
+"slug": "kabaysha",
+"name": "Kabaysha",
+"daily": 24
+},
+{
+"slug": "geheinah",
+"name": "Geheinah",
+"daily": 24
+},
+{
+"slug": "kafr-haj-omar",
+"name": "Kafr Haj Omar",
+"daily": 24
+},
+{
+"slug": "kafr-msalamya",
+"name": "Kafr Msalamya",
+"daily": 24
+},
+{
+"slug": "abo-yassin",
+"name": "Abo Yassin",
+"daily": 23
+},
+{
+"slug": "harayah-raznah",
+"name": "Harayah Raznah",
+"daily": 23
+},
+{
+"slug": "awlad-seif",
+"name": "Awlad Seif",
+"daily": 22
+},
+{
+"slug": "zagazig-university",
+"name": "Zagazig University",
+"daily": 22
+},
+{
+"slug": "asluji",
+"name": "Asluji",
+"daily": 20
+},
+{
+"slug": "naghas",
+"name": "Naghas",
+"daily": 20
+},
+{
+"slug": "om-zein",
+"name": "Om Zein",
+"daily": 20
+},
+{
+"slug": "bir-imarah",
+"name": "Bir Imarah",
+"daily": 20
+},
+{
+"slug": "tall-rozan",
+"name": "Tall Rozan",
+"daily": 20
+},
+{
+"slug": "salamant",
+"name": "Salamant",
+"daily": 20
+},
+{
+"slug": "bouha",
+"name": "Bouha",
+"daily": 18
+},
+{
+"slug": "kafr-halaby",
+"name": "Kafr Halaby",
+"daily": 18
+},
+{
+"slug": "badawy",
+"name": "Badawy",
+"daily": 18
+},
+{
+"slug": "shibat-nakariyah",
+"name": "Shibat Nakariyah",
+"daily": 18
+},
+{
+"slug": "kafr-ashraf",
+"name": "Kafr Ashraf",
+"daily": 18
+},
+{
+"slug": "mit-abo-orabi",
+"name": "Mit Abo Orabi",
+"daily": 18
+},
+{
+"slug": "nazlet-khayal",
+"name": "Nazlet Khayal",
+"daily": 18
+},
+{
+"slug": "aziziyyah",
+"name": "Aziziyyah",
+"daily": 16
+},
+{
+"slug": "jadidah",
+"name": "Jadidah",
+"daily": 15
+},
+{
+"slug": "az-zanklun",
+"name": "Az Zanklun",
+"daily": 15
+},
+{
+"slug": "kom-halin",
+"name": "Kom Halin",
+"daily": 15
+},
+{
+"slug": "qaraqrah",
+"name": "Qaraqrah",
+"daily": 13
+},
+{
+"slug": "mahjar-abo-hammad",
+"name": "Mahjar Abo Hammad",
+"daily": 13
+},
+{
+"slug": "mit-yazid",
+"name": "Mit Yazid",
+"daily": 13
+},
+{
+"slug": "sawah",
+"name": "Sawah",
+"daily": 12
+},
+{
+"slug": "ashkor",
+"name": "Ashkor",
+"daily": 10
+},
+{
+"slug": "el-saadna",
+"name": "El Saadna",
+"daily": 10
+},
+{
+"slug": "el-samaana",
+"name": "El Samaana",
+"daily": 10
+},
+{
+"slug": "shabanat",
+"name": "Shabanat",
+"daily": 10
+},
+{
+"slug": "el-shaheed-abd-el-moniem-reyad",
+"name": "El Shaheed Abd El Moniem Reyad",
+"daily": 10
+},
+{
+"slug": "saft-hinnah",
+"name": "Saft Hinnah",
+"daily": 10
+},
+{
+"slug": "gazalet-abdoon",
+"name": "Gazalet Abdoon",
+"daily": 10
+},
+{
+"slug": "mansoura",
+"name": "Mansoura",
+"daily": 103
+},
+{
+"slug": "shirbin",
+"name": "Shirbin",
+"daily": 53
+},
+{
+"slug": "talkha",
+"name": "Talkha",
+"daily": 49
+},
+{
+"slug": "mit-ghamer",
+"name": "Mit Ghamer",
+"daily": 45
+},
+{
+"slug": "sandub",
+"name": "Sandub",
+"daily": 39
+},
+{
+"slug": "basandilah",
+"name": "Basandilah",
+"daily": 33
+},
+{
+"slug": "belkas",
+"name": "Belkas",
+"daily": 33
+},
+{
+"slug": "al-mahfouza",
+"name": "Al Mahfouza",
+"daily": 27
+},
+{
+"slug": "mit-korma",
+"name": "Mit Korma",
+"daily": 27
+},
+{
+"slug": "senbellawein",
+"name": "Senbellawein",
+"daily": 25
+},
+{
+"slug": "barqin",
+"name": "Barqin",
+"daily": 25
+},
+{
+"slug": "abo-shuquq",
+"name": "Abo Shuquq",
+"daily": 24
+},
+{
+"slug": "tafhna-ashraf",
+"name": "Tafhna Ashraf",
+"daily": 24
+},
+{
+"slug": "ras-khaleej",
+"name": "Ras Khaleej",
+"daily": 23
+},
+{
+"slug": "baqliyyah",
+"name": "Baqliyyah",
+"daily": 22
+},
+{
+"slug": "tawilah",
+"name": "Tawilah",
+"daily": 22
+},
+{
+"slug": "batrah",
+"name": "Batrah",
+"daily": 22
+},
+{
+"slug": "daysat",
+"name": "Daysat",
+"daily": 22
+},
+{
+"slug": "semad-talkha",
+"name": "Semad Talkha",
+"daily": 22
+},
+{
+"slug": "shirinqash",
+"name": "Shirinqash",
+"daily": 22
+},
+{
+"slug": "mit-antar",
+"name": "Mit Antar",
+"daily": 22
+},
+{
+"slug": "buhut",
+"name": "Buhut",
+"daily": 21
+},
+{
+"slug": "kafr-shennawy",
+"name": "Kafr Shennawy",
+"daily": 21
+},
+{
+"slug": "manshyt-badrawy",
+"name": "Manshyt Badrawy",
+"daily": 21
+},
+{
+"slug": "shawah",
+"name": "Shawah",
+"daily": 19
+},
+{
+"slug": "zurayqi",
+"name": "Zurayqi",
+"daily": 18
+},
+{
+"slug": "dandit",
+"name": "Dandit",
+"daily": 18
+},
+{
+"slug": "shobra-qubala",
+"name": "Shobra Qubala",
+"daily": 18
+},
+{
+"slug": "taranis-arab",
+"name": "Taranis Arab",
+"daily": 18
+},
+{
+"slug": "kafr-wazir",
+"name": "Kafr Wazir",
+"daily": 18
+},
+{
+"slug": "mit-qershi",
+"name": "Mit Qershi",
+"daily": 18
+},
+{
+"slug": "hikal-basha",
+"name": "Hikal Basha",
+"daily": 18
+},
+{
+"slug": "ashmoun-romman",
+"name": "Ashmoun Romman",
+"daily": 16
+},
+{
+"slug": "jamaliyah",
+"name": "Jamaliyah",
+"daily": 16
+},
+{
+"slug": "hag-khaleel",
+"name": "Hag Khaleel",
+"daily": 16
+},
+{
+"slug": "khashashnah",
+"name": "Khashashnah",
+"daily": 16
+},
+{
+"slug": "danabiq",
+"name": "Danabiq",
+"daily": 16
+},
+{
+"slug": "riyad",
+"name": "Riyad",
+"daily": 16
+},
+{
+"slug": "saadwa",
+"name": "Saadwa",
+"daily": 16
+},
+{
+"slug": "sabreyah",
+"name": "Sabreyah",
+"daily": 16
+},
+{
+"slug": "kurdi",
+"name": "Kurdi",
+"daily": 16
+},
+{
+"slug": "matariyah",
+"name": "Matariyah",
+"daily": 16
+},
+{
+"slug": "manzalah",
+"name": "Manzalah",
+"daily": 16
+},
+{
+"slug": "dar-salam",
+"name": "Dar Salam",
+"daily": 16
+},
+{
+"slug": "dikirnis",
+"name": "Dikirnis",
+"daily": 16
+},
+{
+"slug": "salamoun",
+"name": "Salamoun",
+"daily": 16
+},
+{
+"slug": "shuha",
+"name": "Shuha",
+"daily": 16
+},
+{
+"slug": "asafrah-manzalah",
+"name": "Asafrah Manzalah",
+"daily": 16
+},
+{
+"slug": "kafr-hatabah",
+"name": "Kafr Hatabah",
+"daily": 16
+},
+{
+"slug": "kafr-dabbusi",
+"name": "Kafr Dabbusi",
+"daily": 16
+},
+{
+"slug": "kafr-allam",
+"name": "Kafr Allam",
+"daily": 16
+},
+{
+"slug": "mahallat-damanah",
+"name": "Mahallat Damanah",
+"daily": 16
+},
+{
+"slug": "mit-khouly",
+"name": "Mit Khouly",
+"daily": 16
+},
+{
+"slug": "mit-hadid",
+"name": "Mit Hadid",
+"daily": 16
+},
+{
+"slug": "mit-khodeir",
+"name": "Mit Khodeir",
+"daily": 16
+},
+{
+"slug": "mit-salsil",
+"name": "Mit Salsil",
+"daily": 16
+},
+{
+"slug": "mit-sharaf",
+"name": "Mit Sharaf",
+"daily": 16
+},
+{
+"slug": "mit-dafer",
+"name": "Mit Dafer",
+"daily": 16
+},
+{
+"slug": "mit-asem",
+"name": "Mit Asem",
+"daily": 16
+},
+{
+"slug": "mit-marga-selsil",
+"name": "Mit Marga Selsil",
+"daily": 16
+},
+{
+"slug": "mothalath-sandoub",
+"name": "Mothalath Sandoub",
+"daily": 5
+},
+{
+"slug": "kom-nour",
+"name": "Kom Nour",
+"daily": 4
+},
+{
+"slug": "damanhour",
+"name": "Damanhour",
+"daily": 98
+},
+{
+"slug": "itay-barud",
+"name": "Itay Barud",
+"daily": 86
+},
+{
+"slug": "modiriyat-tahrir",
+"name": "Modiriyat Tahrir",
+"daily": 41
+},
+{
+"slug": "tairyyah-b",
+"name": "Tairyyah B",
+"daily": 40
+},
+{
+"slug": "kom-hamada",
+"name": "Kom Hamada",
+"daily": 40
+},
+{
+"slug": "waqid",
+"name": "Waqid",
+"daily": 40
+},
+{
+"slug": "busayli",
+"name": "Busayli",
+"daily": 39
+},
+{
+"slug": "abo-homos",
+"name": "Abo Homos",
+"daily": 35
+},
+{
+"slug": "birijat",
+"name": "Birijat",
+"daily": 35
+},
+{
+"slug": "kafr-dawar",
+"name": "Kafr Dawar",
+"daily": 35
+},
+{
+"slug": "saft-inab",
+"name": "Saft Inab",
+"daily": 32
+},
+{
+"slug": "abo-khawi",
+"name": "Abo Khawi",
+"daily": 31
+},
+{
+"slug": "tairyyah",
+"name": "Tairyyah",
+"daily": 31
+},
+{
+"slug": "kafr-bulin",
+"name": "Kafr Bulin",
+"daily": 31
+},
+{
+"slug": "monshaat-abo-rayyah",
+"name": "Monshaat Abo Rayyah",
+"daily": 31
+},
+{
+"slug": "ethaad",
+"name": "Ethaad",
+"daily": 30
+},
+{
+"slug": "qilishan",
+"name": "Qilishan",
+"daily": 29
+},
+{
+"slug": "naqidi",
+"name": "Naqidi",
+"daily": 28
+},
+{
+"slug": "sanhur",
+"name": "Sanhur",
+"daily": 27
+},
+{
+"slug": "khazan",
+"name": "Khazan",
+"daily": 25
+},
+{
+"slug": "rahmaniah",
+"name": "Rahmaniah",
+"daily": 25
+},
+{
+"slug": "hwariah",
+"name": "Hwariah",
+"daily": 25
+},
+{
+"slug": "fath",
+"name": "Fath",
+"daily": 21
+},
+{
+"slug": "kafr-beni-helal",
+"name": "Kafr Beni Helal",
+"daily": 21
+},
+{
+"slug": "nefrah",
+"name": "Nefrah",
+"daily": 21
+},
+{
+"slug": "edfeena-el-gadeeda",
+"name": "Edfeena El Gadeeda",
+"daily": 19
+},
+{
+"slug": "el-hamad",
+"name": "El Hamad",
+"daily": 19
+},
+{
+"slug": "taqato-edfeena",
+"name": "Taqato Edfeena",
+"daily": 19
+},
+{
+"slug": "mahalet-el-amir",
+"name": "Mahalet El Amir",
+"daily": 19
+},
+{
+"slug": "tawfiqiah",
+"name": "Tawfiqiah",
+"daily": 17
+},
+{
+"slug": "idku",
+"name": "Idku",
+"daily": 16
+},
+{
+"slug": "abaadiah",
+"name": "Abaadiah",
+"daily": 16
+},
+{
+"slug": "damietty",
+"name": "Damietty",
+"daily": 16
+},
+{
+"slug": "el-zeraah",
+"name": "El Zeraah",
+"daily": 16
+},
+{
+"slug": "tabya",
+"name": "Tabya",
+"daily": 16
+},
+{
+"slug": "tarh",
+"name": "Tarh",
+"daily": 16
+},
+{
+"slug": "el-magdeya",
+"name": "El Magdeya",
+"daily": 16
+},
+{
+"slug": "maadeyah",
+"name": "Maadeyah",
+"daily": 16
+},
+{
+"slug": "lago-idku",
+"name": "Lago Idku",
+"daily": 16
+},
+{
+"slug": "borg-rasheed",
+"name": "Borg Rasheed",
+"daily": 16
+},
+{
+"slug": "rasheed",
+"name": "Rasheed",
+"daily": 16
+},
+{
+"slug": "abo-qir-fertilizer",
+"name": "Abo Qir Fertilizer",
+"daily": 16
+},
+{
+"slug": "manshyt-amel",
+"name": "Manshyt Amel",
+"daily": 16
+},
+{
+"slug": "miah",
+"name": "Miah",
+"daily": 16
+},
+{
+"slug": "el-mashtal",
+"name": "El-Mashtal",
+"daily": 10
+},
+{
+"slug": "kafr-el-gazzar",
+"name": "Kafr El Gazzar",
+"daily": 10
+},
+{
+"slug": "banha",
+"name": "Banha",
+"daily": 149
+},
+{
+"slug": "shobra-khemah",
+"name": "Shobra Khemah",
+"daily": 125
+},
+{
+"slug": "qalyoub",
+"name": "Qalyoub",
+"daily": 89
+},
+{
+"slug": "shibin-qanatir",
+"name": "Shibin Qanatir",
+"daily": 60
+},
+{
+"slug": "qanatir-n",
+"name": "New Qanatir",
+"daily": 42
+},
+{
+"slug": "qalyoub-b",
+"name": "Qalyoub El Balad",
+"daily": 40
+},
+{
+"slug": "shalaqan",
+"name": "Shalaqan",
+"daily": 37
+},
+{
+"slug": "23-july",
+"name": "23 July",
+"daily": 28
+},
+{
+"slug": "abu-zaabal",
+"name": "Abu Zaabal",
+"daily": 28
+},
+{
+"slug": "el-gabal-el-asfar",
+"name": "El Gabal El Asfar",
+"daily": 28
+},
+{
+"slug": "el-khanka",
+"name": "El Khanka",
+"daily": 28
+},
+{
+"slug": "el-shobak",
+"name": "El Shobak",
+"daily": 28
+},
+{
+"slug": "el-alyqat",
+"name": "El Alyqat",
+"daily": 28
+},
+{
+"slug": "el-qalag",
+"name": "El Qalag",
+"daily": 28
+},
+{
+"slug": "el-qalag-el-balad",
+"name": "El Qalag El Balad",
+"daily": 28
+},
+{
+"slug": "mahager-abu-zaabal",
+"name": "Mahager Abu Zaabal",
+"daily": 28
+},
+{
+"slug": "msnshia-el-gabal-el-asfar",
+"name": "Msnshia El Gabal El Asfar",
+"daily": 28
+},
+{
+"slug": "mnyh-shebin-al-kanater",
+"name": "Mnyh Shebin Al Kanater",
+"daily": 28
+},
+{
+"slug": "nawa",
+"name": "Nawa",
+"daily": 27
+},
+{
+"slug": "tahanub",
+"name": "Tahanub",
+"daily": 26
+},
+{
+"slug": "toukh",
+"name": "Toukh",
+"daily": 26
+},
+{
+"slug": "kafr-ramadah",
+"name": "Kafr Ramadah",
+"daily": 25
+},
+{
+"slug": "zahawiyin",
+"name": "Zahawiyin",
+"daily": 24
+},
+{
+"slug": "kafr-shebeen",
+"name": "Kafr Shebeen",
+"daily": 24
+},
+{
+"slug": "kafr-taha",
+"name": "Kafr Taha",
+"daily": 24
+},
+{
+"slug": "damallu",
+"name": "Damallu",
+"daily": 20
+},
+{
+"slug": "shiblanjah",
+"name": "Shiblanjah",
+"daily": 20
+},
+{
+"slug": "mit-hufiyyin",
+"name": "Mit Hufiyyin",
+"daily": 20
+},
+{
+"slug": "warwarah",
+"name": "Warwarah",
+"daily": 20
+},
+{
+"slug": "qaha",
+"name": "Qaha",
+"daily": 19
+},
+{
+"slug": "monshaat-kiram",
+"name": "Monshaat Kiram",
+"daily": 19
+},
+{
+"slug": "el-tayaran",
+"name": "El Tayaran",
+"daily": 18
+},
+{
+"slug": "menyet-sebaa",
+"name": "Menyet Sebaa",
+"daily": 13
+},
+{
+"slug": "sandanhour",
+"name": "Sandanhour",
+"daily": 2
+},
+{
+"slug": "qleen",
+"name": "Qleen",
+"daily": 58
+},
+{
+"slug": "desouk",
+"name": "Desouk",
+"daily": 40
+},
+{
+"slug": "kafr-sheikh",
+"name": "Kafr Sheikh",
+"daily": 36
+},
+{
+"slug": "sakha",
+"name": "Sakha",
+"daily": 35
+},
+{
+"slug": "mahallat-mousa",
+"name": "Mahallat Mousa",
+"daily": 35
+},
+{
+"slug": "nashart",
+"name": "Nashart",
+"daily": 35
+},
+{
+"slug": "ibshan",
+"name": "Ibshan",
+"daily": 32
+},
+{
+"slug": "kom-taweel",
+"name": "Kom Taweel",
+"daily": 32
+},
+{
+"slug": "biyala",
+"name": "Biyala",
+"daily": 32
+},
+{
+"slug": "sidi-ghazy",
+"name": "Sidi Ghazy",
+"daily": 32
+},
+{
+"slug": "murabian",
+"name": "Murabian",
+"daily": 31
+},
+{
+"slug": "qleen-b",
+"name": "Qleen B",
+"daily": 28
+},
+{
+"slug": "shbas",
+"name": "Shbas",
+"daily": 27
+},
+{
+"slug": "madinah",
+"name": "Madinah",
+"daily": 25
+},
+{
+"slug": "salam",
+"name": "Salam",
+"daily": 24
+},
+{
+"slug": "karykat",
+"name": "Karykat",
+"daily": 24
+},
+{
+"slug": "duqmayrah",
+"name": "Duqmayrah",
+"daily": 24
+},
+{
+"slug": "kom-hajnah",
+"name": "Kom Hajnah",
+"daily": 24
+},
+{
+"slug": "bekatush",
+"name": "Bekatush",
+"daily": 23
+},
+{
+"slug": "hamidiyyah",
+"name": "Hamidiyyah",
+"daily": 23
+},
+{
+"slug": "henawi",
+"name": "Henawi",
+"daily": 23
+},
+{
+"slug": "monshaah-soghra",
+"name": "Monshaah Soghra",
+"daily": 23
+},
+{
+"slug": "rezqet-amay",
+"name": "Rezqet Amay",
+"daily": 23
+},
+{
+"slug": "ezbet-godah",
+"name": "Ezbet Godah",
+"daily": 23
+},
+{
+"slug": "gmagmun",
+"name": "Gmagmun",
+"daily": 21
+},
+{
+"slug": "kafr-garaydah",
+"name": "Kafr Garaydah",
+"daily": 21
+},
+{
+"slug": "kafr-gazayer",
+"name": "Kafr Gazayer",
+"daily": 21
+},
+{
+"slug": "matobas",
+"name": "Matobas",
+"daily": 20
+},
+{
+"slug": "el-selmia-el-baharia",
+"name": "El Selmia El Baharia",
+"daily": 12
+},
+{
+"slug": "sidi-maarof",
+"name": "Sidi Maarof",
+"daily": 12
+},
+{
+"slug": "shamshira",
+"name": "Shamshira",
+"daily": 12
+},
+{
+"slug": "fouh",
+"name": "Fouh",
+"daily": 12
+},
+{
+"slug": "qabreet",
+"name": "Qabreet",
+"daily": 12
+},
+{
+"slug": "mahlet-malek",
+"name": "Mahlet Malek",
+"daily": 12
+},
+{
+"slug": "menyet-el-ashraf",
+"name": "Menyet El Ashraf",
+"daily": 12
+},
+{
+"slug": "abu-ghenima",
+"name": "Abu Ghenima",
+"daily": 8
+},
+{
+"slug": "el-khayria",
+"name": "El Khayria",
+"daily": 8
+},
+{
+"slug": "el-dawayda",
+"name": "El Dawayda",
+"daily": 8
+},
+{
+"slug": "el-saada",
+"name": "El Saada",
+"daily": 8
+},
+{
+"slug": "el-qasaby-bahary",
+"name": "El Qasaby Bahary",
+"daily": 8
+},
+{
+"slug": "upper-egypt",
+"name": "Bashtil (Upper Egypt)",
+"daily": 107
+},
+{
+"slug": "giza",
+"name": "Giza",
+"daily": 106
+},
+{
+"slug": "werdan",
+"name": "Werdan",
+"daily": 40
+},
+{
+"slug": "manashi",
+"name": "Manashi",
+"daily": 38
+},
+{
+"slug": "ossim",
+"name": "Ossim",
+"daily": 38
+},
+{
+"slug": "bashtil",
+"name": "Bashtil (Manashi Line)",
+"daily": 38
+},
+{
+"slug": "bashtil-b",
+"name": "Bashtil El Balad",
+"daily": 38
+},
+{
+"slug": "niklah",
+"name": "Niklah",
+"daily": 38
+},
+{
+"slug": "abo-ghaleb",
+"name": "Abo Ghaleb",
+"daily": 36
+},
+{
+"slug": "birqash",
+"name": "Birqash",
+"daily": 34
+},
+{
+"slug": "gelatmah",
+"name": "Gelatmah",
+"daily": 32
+},
+{
+"slug": "bartas",
+"name": "Bartas",
+"daily": 32
+},
+{
+"slug": "kom-ahmar",
+"name": "Kom Ahmar",
+"daily": 31
+},
+{
+"slug": "beni-salamah",
+"name": "Beni Salamah",
+"daily": 29
+},
+{
+"slug": "ayat",
+"name": "Ayat",
+"daily": 28
+},
+{
+"slug": "qata",
+"name": "Qata",
+"daily": 28
+},
+{
+"slug": "zat-kom",
+"name": "Zat Kom",
+"daily": 28
+},
+{
+"slug": "gezira-wastanih",
+"name": "Gezira Wastanih",
+"daily": 27
+},
+{
+"slug": "qata-b",
+"name": "Qata B",
+"daily": 26
+},
+{
+"slug": "badrshein",
+"name": "Badrshein",
+"daily": 15
+},
+{
+"slug": "hawamdeyya",
+"name": "Hawamdeyya",
+"daily": 15
+},
+{
+"slug": "mazghounah",
+"name": "Mazghounah",
+"daily": 11
+},
+{
+"slug": "kafr-ammar",
+"name": "Kafr Ammar",
+"daily": 11
+},
+{
+"slug": "maraziq",
+"name": "Maraziq",
+"daily": 8
+},
+{
+"slug": "matanyah",
+"name": "Matanyah",
+"daily": 7
+},
+{
+"slug": "qotouri",
+"name": "Qotouri",
+"daily": 6
+},
+{
+"slug": "mit-qayed",
+"name": "Mit Qayed",
+"daily": 4
+},
+{
+"slug": "blida",
+"name": "Blida",
+"daily": 2
+},
+{
+"slug": "aswan",
+"name": "Aswan",
+"daily": 70
+},
+{
+"slug": "edfu",
+"name": "Edfu",
+"daily": 68
+},
+{
+"slug": "kom-ombo",
+"name": "Kom Ombo",
+"daily": 62
+},
+{
+"slug": "kalabsha",
+"name": "Kalabsha",
+"daily": 42
+},
+{
+"slug": "daraw",
+"name": "Daraw",
+"daily": 32
+},
+{
+"slug": "silwa-bahari",
+"name": "Silwa Bahari",
+"daily": 24
+},
+{
+"slug": "sibaiyyah",
+"name": "Sibaiyyah",
+"daily": 17
+},
+{
+"slug": "ballana",
+"name": "Ballana",
+"daily": 13
+},
+{
+"slug": "mahamid",
+"name": "Mahamid",
+"daily": 11
+},
+{
+"slug": "ramadi",
+"name": "Ramadi",
+"daily": 10
+},
+{
+"slug": "sharawnah",
+"name": "Sharawnah",
+"daily": 10
+},
+{
+"slug": "radisia",
+"name": "Radisia",
+"daily": 8
+},
+{
+"slug": "the-high-dam",
+"name": "The High Dam",
+"daily": 8
+},
+{
+"slug": "kajuj",
+"name": "Kajuj",
+"daily": 8
+},
+{
+"slug": "sheikh-haroun",
+"name": "Sheikh Haroun",
+"daily": 7
+},
+{
+"slug": "sadaka",
+"name": "Sadaka",
+"daily": 7
+},
+{
+"slug": "kima",
+"name": "Kima",
+"daily": 7
+},
+{
+"slug": "abo-resh-q",
+"name": "Abo Resh Q",
+"daily": 6
+},
+{
+"slug": "aaqab",
+"name": "Aaqab",
+"daily": 6
+},
+{
+"slug": "aaqab-q",
+"name": "Aaqab Q",
+"daily": 6
+},
+{
+"slug": "jaafrah",
+"name": "Jaafrah",
+"daily": 6
+},
+{
+"slug": "khttarah",
+"name": "Khttarah",
+"daily": 6
+},
+{
+"slug": "retaj",
+"name": "Retaj",
+"daily": 6
+},
+{
+"slug": "raghama",
+"name": "Raghama",
+"daily": 6
+},
+{
+"slug": "siraj",
+"name": "Siraj",
+"daily": 6
+},
+{
+"slug": "salam-aneibah",
+"name": "Salam Aneibah",
+"daily": 6
+},
+{
+"slug": "sayid-said",
+"name": "Sayid Said",
+"daily": 6
+},
+{
+"slug": "shadedh",
+"name": "Shadedh",
+"daily": 6
+},
+{
+"slug": "shatb-b",
+"name": "Shatb B",
+"daily": 6
+},
+{
+"slug": "tunab",
+"name": "Tunab",
+"daily": 6
+},
+{
+"slug": "fuzah",
+"name": "Fuzah",
+"daily": 6
+},
+{
+"slug": "gebel-silsila",
+"name": "Gebel Silsila",
+"daily": 6
+},
+{
+"slug": "gaafar-sadik",
+"name": "Gaafar Sadik",
+"daily": 6
+},
+{
+"slug": "khoy-n",
+"name": "Khoy N",
+"daily": 2
+},
+{
+"slug": "dawamaria",
+"name": "Dawamaria",
+"daily": 2
+},
+{
+"slug": "atwani",
+"name": "Atwani",
+"daily": 2
+},
+{
+"slug": "phosphate-n",
+"name": "Phosphate N",
+"daily": 2
+},
+{
+"slug": "kilh",
+"name": "Kilh",
+"daily": 2
+},
+{
+"slug": "sohag",
+"name": "Sohag",
+"daily": 92
+},
+{
+"slug": "tahta",
+"name": "Tahta",
+"daily": 55
+},
+{
+"slug": "girga",
+"name": "Girga",
+"daily": 54
+},
+{
+"slug": "tima",
+"name": "Tima",
+"daily": 54
+},
+{
+"slug": "maragha",
+"name": "Maragha",
+"daily": 38
+},
+{
+"slug": "balyana",
+"name": "Balyana",
+"daily": 34
+},
+{
+"slug": "monshaa",
+"name": "Monshaa",
+"daily": 26
+},
+{
+"slug": "usayrat",
+"name": "Usayrat",
+"daily": 19
+},
+{
+"slug": "bardis",
+"name": "Bardis",
+"daily": 7
+},
+{
+"slug": "shatourah",
+"name": "Shatourah",
+"daily": 5
+},
+{
+"slug": "ahaywah",
+"name": "Ahaywah",
+"daily": 4
+},
+{
+"slug": "bindar",
+"name": "Bindar",
+"daily": 4
+},
+{
+"slug": "el-hamadia",
+"name": "El Hamadia",
+"daily": 4
+},
+{
+"slug": "sahel-q",
+"name": "Sahel Q",
+"daily": 4
+},
+{
+"slug": "sayh",
+"name": "Sayh",
+"daily": 4
+},
+{
+"slug": "sawamaah",
+"name": "Sawamaah",
+"daily": 4
+},
+{
+"slug": "isawiyyah",
+"name": "Isawiyyah",
+"daily": 4
+},
+{
+"slug": "balasfurah",
+"name": "Balasfurah",
+"daily": 4
+},
+{
+"slug": "banja",
+"name": "Banja",
+"daily": 4
+},
+{
+"slug": "beni-hamil",
+"name": "Beni Hamil",
+"daily": 4
+},
+{
+"slug": "jazirat-shandawil",
+"name": "Jazirat Shandawil",
+"daily": 4
+},
+{
+"slug": "shandawil-b",
+"name": "Shandawil B",
+"daily": 4
+},
+{
+"slug": "mzata-west",
+"name": "Mzata West",
+"daily": 4
+},
+{
+"slug": "mishta",
+"name": "Mishta",
+"daily": 4
+},
+{
+"slug": "ismailia",
+"name": "Ismailia",
+"daily": 56
+},
+{
+"slug": "tal-kabeer",
+"name": "Tal Kabeer",
+"daily": 34
+},
+{
+"slug": "qassasin",
+"name": "Qassasin",
+"daily": 33
+},
+{
+"slug": "galaa-camp",
+"name": "Galaa Camp",
+"daily": 24
+},
+{
+"slug": "nafesha",
+"name": "Nafesha",
+"daily": 24
+},
+{
+"slug": "qantara-gharb",
+"name": "Qantara Gharb",
+"daily": 22
+},
+{
+"slug": "abo-sultan",
+"name": "Abo Sultan",
+"daily": 16
+},
+{
+"slug": "serapeum",
+"name": "Serapeum",
+"daily": 16
+},
+{
+"slug": "fayed",
+"name": "Fayed",
+"daily": 16
+},
+{
+"slug": "10th-of-ramadan",
+"name": "10th of Ramadan",
+"daily": 14
+},
+{
+"slug": "saidia",
+"name": "Saidia",
+"daily": 14
+},
+{
+"slug": "ad-dabiyyah",
+"name": "Ad Dabiyyah",
+"daily": 14
+},
+{
+"slug": "ain-ghoseen",
+"name": "Ain Ghoseen",
+"daily": 14
+},
+{
+"slug": "fayed-n",
+"name": "Fayed N",
+"daily": 14
+},
+{
+"slug": "fanara",
+"name": "Fanara",
+"daily": 14
+},
+{
+"slug": "kemt-fayed",
+"name": "Kemt Fayed",
+"daily": 14
+},
+{
+"slug": "kasfareet",
+"name": "Kasfareet",
+"daily": 14
+},
+{
+"slug": "sheikh-zayed",
+"name": "Sheikh Zayed",
+"daily": 13
+},
+{
+"slug": "abo-gresh",
+"name": "Abo Gresh",
+"daily": 10
+},
+{
+"slug": "baalwh",
+"name": "Baalwh",
+"daily": 10
+},
+{
+"slug": "mohamed-baghdady",
+"name": "Mohamed Baghdady",
+"daily": 10
+},
+{
+"slug": "mahsmh",
+"name": "Mahsmh",
+"daily": 10
+},
+{
+"slug": "wasfih",
+"name": "Wasfih",
+"daily": 10
+},
+{
+"slug": "balah",
+"name": "Balah",
+"daily": 5
+},
+{
+"slug": "ferdan",
+"name": "Ferdan",
+"daily": 5
+},
+{
+"slug": "qantara-sharq",
+"name": "Qantara Sharq",
+"daily": 4
+},
+{
+"slug": "gelbana",
+"name": "Gelbana",
+"daily": 4
+},
+{
+"slug": "qena",
+"name": "Qena",
+"daily": 76
+},
+{
+"slug": "nagaa-hammadi",
+"name": "Nagaa Hammadi",
+"daily": 76
+},
+{
+"slug": "qus",
+"name": "Qus",
+"daily": 38
+},
+{
+"slug": "abo-tesht",
+"name": "Abo Tesht",
+"daily": 35
+},
+{
+"slug": "farshut",
+"name": "Farshut",
+"daily": 33
+},
+{
+"slug": "dishna",
+"name": "Dishna",
+"daily": 32
+},
+{
+"slug": "qift",
+"name": "Qift",
+"daily": 24
+},
+{
+"slug": "abo-shousha",
+"name": "Abo Shousha",
+"daily": 6
+},
+{
+"slug": "abnoud",
+"name": "Abnoud",
+"daily": 4
+},
+{
+"slug": "ashraf",
+"name": "Ashraf",
+"daily": 4
+},
+{
+"slug": "ashraf-qibliyyah",
+"name": "Ashraf Qibliyyah",
+"daily": 4
+},
+{
+"slug": "barahmah",
+"name": "Barahmah",
+"daily": 4
+},
+{
+"slug": "jiziriyyah",
+"name": "Jiziriyyah",
+"daily": 4
+},
+{
+"slug": "rahmaneyah-q",
+"name": "Rahmaneyah Q",
+"daily": 4
+},
+{
+"slug": "salmiyyah-q",
+"name": "Salmiyyah Q",
+"daily": 4
+},
+{
+"slug": "samta-q",
+"name": "Samta Q",
+"daily": 4
+},
+{
+"slug": "shanhoria",
+"name": "Shanhoria",
+"daily": 4
+},
+{
+"slug": "sheikh-amer",
+"name": "Sheikh Amer",
+"daily": 4
+},
+{
+"slug": "ayshah",
+"name": "Ayshah",
+"daily": 4
+},
+{
+"slug": "qinawiyyah",
+"name": "Qinawiyyah",
+"daily": 4
+},
+{
+"slug": "karateyah",
+"name": "Karateyah",
+"daily": 4
+},
+{
+"slug": "makhadmah",
+"name": "Makhadmah",
+"daily": 4
+},
+{
+"slug": "marashdah",
+"name": "Marashdah",
+"daily": 4
+},
+{
+"slug": "baseineyah",
+"name": "Baseineyah",
+"daily": 4
+},
+{
+"slug": "awlad-amr",
+"name": "Awlad Amr",
+"daily": 4
+},
+{
+"slug": "bahjurah",
+"name": "Bahjurah",
+"daily": 4
+},
+{
+"slug": "khozam",
+"name": "Khozam",
+"daily": 4
+},
+{
+"slug": "rufaa",
+"name": "Rufaa",
+"daily": 4
+},
+{
+"slug": "samhud",
+"name": "Samhud",
+"daily": 4
+},
+{
+"slug": "faw",
+"name": "Faw",
+"daily": 4
+},
+{
+"slug": "deir",
+"name": "Deir",
+"daily": 2
+},
+{
+"slug": "shaghab",
+"name": "Shaghab",
+"daily": 2
+},
+{
+"slug": "idisat",
+"name": "Idisat",
+"daily": 2
+},
+{
+"slug": "kelabeyah",
+"name": "Kelabeyah",
+"daily": 2
+},
+{
+"slug": "mataenah",
+"name": "Mataenah",
+"daily": 2
+},
+{
+"slug": "maelah",
+"name": "Maelah",
+"daily": 2
+},
+{
+"slug": "gazirat-rageh",
+"name": "Gazirat Rageh",
+"daily": 2
+},
+{
+"slug": "nagaa-abo-said",
+"name": "Nagaa Abo Said",
+"daily": 2
+},
+{
+"slug": "alexandria",
+"name": "Misr Station",
+"daily": 102
+},
+{
+"slug": "sidi-gaber",
+"name": "Sidi Gaber",
+"daily": 102
+},
+{
+"slug": "amreyah",
+"name": "Amreyah",
+"daily": 16
+},
+{
+"slug": "naval-college",
+"name": "Naval College",
+"daily": 16
+},
+{
+"slug": "mamurah",
+"name": "Mamurah",
+"daily": 16
+},
+{
+"slug": "moharam-beek",
+"name": "Moharam Beek",
+"daily": 16
+},
+{
+"slug": "burj-arab-airport",
+"name": "Burj Arab Airport",
+"daily": 16
+},
+{
+"slug": "burj-arab-o",
+"name": "Burj Arab O",
+"daily": 14
+},
+{
+"slug": "abd-qader",
+"name": "Abd Qader",
+"daily": 14
+},
+{
+"slug": "ekeingy-maryout",
+"name": "Ekeingy Maryout",
+"daily": 14
+},
+{
+"slug": "maryout",
+"name": "Maryout",
+"daily": 14
+},
+{
+"slug": "baheeg",
+"name": "Baheeg",
+"daily": 12
+},
+{
+"slug": "metras",
+"name": "Metras",
+"daily": 11
+},
+{
+"slug": "genenet-qbaary",
+"name": "Genenet Qbaary",
+"daily": 11
+},
+{
+"slug": "tafaro",
+"name": "Tafaro",
+"daily": 10
+},
+{
+"slug": "gharbaniat",
+"name": "Gharbaniat",
+"daily": 10
+},
+{
+"slug": "sidi-mergheb",
+"name": "Sidi Mergheb",
+"daily": 10
+},
+{
+"slug": "mowaslet-max",
+"name": "Mowaslet Max",
+"daily": 10
+},
+{
+"slug": "25-jan",
+"name": "25 Jan",
+"daily": 2
+},
+{
+"slug": "hadrah",
+"name": "Hadrah",
+"daily": 2
+},
+{
+"slug": "burj-arab-n",
+"name": "Burj Arab N",
+"daily": 2
+},
+{
+"slug": "minya",
+"name": "Minya",
+"daily": 88
+},
+{
+"slug": "mallawi",
+"name": "Mallawi",
+"daily": 53
+},
+{
+"slug": "maghagha",
+"name": "Maghagha",
+"daily": 51
+},
+{
+"slug": "beni-mazar",
+"name": "Beni Mazar",
+"daily": 37
+},
+{
+"slug": "dayr-mawas",
+"name": "Dayr Mawas",
+"daily": 27
+},
+{
+"slug": "samalut",
+"name": "Samalut",
+"daily": 26
+},
+{
+"slug": "abo-qurqas",
+"name": "Abo Qurqas",
+"daily": 24
+},
+{
+"slug": "matay",
+"name": "Matay",
+"daily": 24
+},
+{
+"slug": "rawda",
+"name": "Rawda",
+"daily": 12
+},
+{
+"slug": "damaris",
+"name": "Damaris",
+"daily": 8
+},
+{
+"slug": "aba-wakf",
+"name": "Aba Wakf",
+"daily": 2
+},
+{
+"slug": "abyuha",
+"name": "Abyuha",
+"daily": 2
+},
+{
+"slug": "itlidim",
+"name": "Itlidim",
+"daily": 2
+},
+{
+"slug": "mahras",
+"name": "Mahras",
+"daily": 2
+},
+{
+"slug": "beni-ahmed",
+"name": "Beni Ahmed",
+"daily": 2
+},
+{
+"slug": "amarna",
+"name": "Amarna",
+"daily": 2
+},
+{
+"slug": "textile-factory",
+"name": "Textile Factory",
+"daily": 2
+},
+{
+"slug": "massarat-malawi",
+"name": "Massarat Malawi",
+"daily": 2
+},
+{
+"slug": "malatya",
+"name": "Malatya",
+"daily": 2
+},
+{
+"slug": "mansafis",
+"name": "Mansafis",
+"daily": 2
+},
+{
+"slug": "asyut",
+"name": "Asyut",
+"daily": 108
+},
+{
+"slug": "dayrout",
+"name": "Dayrout",
+"daily": 43
+},
+{
+"slug": "abo-tij",
+"name": "Abo Tij",
+"daily": 38
+},
+{
+"slug": "sidfa",
+"name": "Sidfa",
+"daily": 35
+},
+{
+"slug": "manfalut",
+"name": "Manfalut",
+"daily": 33
+},
+{
+"slug": "qusiyyah",
+"name": "Qusiyyah",
+"daily": 32
+},
+{
+"slug": "manqabad",
+"name": "Manqabad",
+"daily": 13
+},
+{
+"slug": "awlad-ilyas",
+"name": "Awlad Ilyas",
+"daily": 6
+},
+{
+"slug": "azhar-university",
+"name": "Azhar University",
+"daily": 6
+},
+{
+"slug": "mutiah",
+"name": "Mutiah",
+"daily": 4
+},
+{
+"slug": "nekhaylah",
+"name": "Nekhaylah",
+"daily": 4
+},
+{
+"slug": "baqur",
+"name": "Baqur",
+"daily": 4
+},
+{
+"slug": "beni-qorah",
+"name": "Beni Qorah",
+"daily": 4
+},
+{
+"slug": "shatb",
+"name": "Shatb",
+"daily": 4
+},
+{
+"slug": "jarf",
+"name": "Jarf",
+"daily": 2
+},
+{
+"slug": "hawatkah",
+"name": "Hawatkah",
+"daily": 2
+},
+{
+"slug": "beni-hussein",
+"name": "Beni Hussein",
+"daily": 2
+},
+{
+"slug": "beni-shakeir",
+"name": "Beni Shakeir",
+"daily": 2
+},
+{
+"slug": "sanabo",
+"name": "Sanabo",
+"daily": 2
+},
+{
+"slug": "fazarah",
+"name": "Fazarah",
+"daily": 2
+},
+{
+"slug": "nagaa-sabee",
+"name": "Nagaa Sabee",
+"daily": 2
+},
+{
+"slug": "cairo",
+"name": "Ramses",
+"daily": 268
+},
+{
+"slug": "zawya-hamraa",
+"name": "Zawya Hamraa",
+"daily": 31
+},
+{
+"slug": "robaikey",
+"name": "Robaikey",
+"daily": 4
+},
+{
+"slug": "shorouk",
+"name": "Shorouk",
+"daily": 4
+},
+{
+"slug": "obour",
+"name": "Obour",
+"daily": 4
+},
+{
+"slug": "badr",
+"name": "Badr",
+"daily": 4
+},
+{
+"slug": "darb-haj",
+"name": "Darb Haj",
+"daily": 4
+},
+{
+"slug": "adly-mansour",
+"name": "Adly Mansour",
+"daily": 4
+},
+{
+"slug": "beni-suef",
+"name": "Beni Suef",
+"daily": 75
+},
+{
+"slug": "wasta",
+"name": "Wasta",
+"daily": 69
+},
+{
+"slug": "fashn",
+"name": "Fashn",
+"daily": 31
+},
+{
+"slug": "biba",
+"name": "Biba",
+"daily": 26
+},
+{
+"slug": "werash",
+"name": "Werash",
+"daily": 20
+},
+{
+"slug": "kom-abo-rady",
+"name": "Kom Abo Rady",
+"daily": 20
+},
+{
+"slug": "nasser",
+"name": "Nasser",
+"daily": 16
+},
+{
+"slug": "raqqah",
+"name": "Raqqah",
+"daily": 10
+},
+{
+"slug": "ashmant",
+"name": "Ashmant",
+"daily": 7
+},
+{
+"slug": "atwab",
+"name": "Atwab",
+"daily": 4
+},
+{
+"slug": "maymun",
+"name": "Maymun",
+"daily": 4
+},
+{
+"slug": "taha-bishah",
+"name": "Taha Bishah",
+"daily": 3
+},
+{
+"slug": "tansa",
+"name": "Tansa",
+"daily": 3
+},
+{
+"slug": "zaytoun-q",
+"name": "Zaytoun Q",
+"daily": 2
+},
+{
+"slug": "fant",
+"name": "Fant",
+"daily": 2
+},
+{
+"slug": "beni-hidayr",
+"name": "Beni Hidayr",
+"daily": 2
+},
+{
+"slug": "suds",
+"name": "Suds",
+"daily": 2
+},
+{
+"slug": "luxor",
+"name": "Luxor",
+"daily": 78
+},
+{
+"slug": "esna",
+"name": "Esna",
+"daily": 47
+},
+{
+"slug": "armant",
+"name": "Armant",
+"daily": 25
+},
+{
+"slug": "zayniyyah",
+"name": "Zayniyyah",
+"daily": 4
+},
+{
+"slug": "karnak",
+"name": "Karnak",
+"daily": 4
+},
+{
+"slug": "boghdady",
+"name": "Boghdady",
+"daily": 2
+},
+{
+"slug": "radwania",
+"name": "Radwania",
+"daily": 2
+},
+{
+"slug": "toud",
+"name": "Toud",
+"daily": 2
+},
+{
+"slug": "wehdaa",
+"name": "Wehdaa",
+"daily": 2
+},
+{
+"slug": "nagaa-gossor",
+"name": "Nagaa Gossor",
+"daily": 2
+},
+{
+"slug": "hammam",
+"name": "Hammam",
+"daily": 15
+},
+{
+"slug": "rowaysat",
+"name": "Rowaysat",
+"daily": 12
+},
+{
+"slug": "dabaa",
+"name": "Dabaa",
+"daily": 12
+},
+{
+"slug": "alamein",
+"name": "Alamein",
+"daily": 12
+},
+{
+"slug": "ameed",
+"name": "Ameed",
+"daily": 12
+},
+{
+"slug": "sidi-abd-rahman",
+"name": "Sidi Abd Rahman",
+"daily": 12
+},
+{
+"slug": "ghazal",
+"name": "Ghazal",
+"daily": 9
+},
+{
+"slug": "gabbasat",
+"name": "Gabbasat",
+"daily": 8
+},
+{
+"slug": "tal-issa",
+"name": "Tal Issa",
+"daily": 8
+},
+{
+"slug": "galal",
+"name": "Galal",
+"daily": 8
+},
+{
+"slug": "ras-hekmah",
+"name": "Ras Hekmah",
+"daily": 8
+},
+{
+"slug": "fokah",
+"name": "Fokah",
+"daily": 8
+},
+{
+"slug": "marsa-matruh",
+"name": "Marsa Matruh",
+"daily": 8
+},
+{
+"slug": "samla",
+"name": "Samla",
+"daily": 7
+},
+{
+"slug": "sidi-henash",
+"name": "Sidi Henash",
+"daily": 7
+},
+{
+"slug": "grawlah",
+"name": "Grawlah",
+"daily": 5
+},
+{
+"slug": "atnoh",
+"name": "Atnoh",
+"daily": 4
+},
+{
+"slug": "fardyah",
+"name": "Fardyah",
+"daily": 4
+},
+{
+"slug": "sidi-hanosh",
+"name": "Sidi Hanosh",
+"daily": 4
+},
+{
+"slug": "sidi-shbeeb",
+"name": "Sidi Shbeeb",
+"daily": 4
+},
+{
+"slug": "damietta",
+"name": "Damietta",
+"daily": 26
+},
+{
+"slug": "kafr-saad",
+"name": "Kafr Saad",
+"daily": 26
+},
+{
+"slug": "tawfiqiah-b",
+"name": "Tawfiqiah B",
+"daily": 16
+},
+{
+"slug": "swalem",
+"name": "Swalem",
+"daily": 16
+},
+{
+"slug": "basatin-kafr-battikh",
+"name": "Basatin Kafr Battikh",
+"daily": 16
+},
+{
+"slug": "kafr-battikh",
+"name": "Kafr Battikh",
+"daily": 16
+},
+{
+"slug": "kafr-saad-b",
+"name": "Kafr Saad B",
+"daily": 16
+},
+{
+"slug": "gamasa",
+"name": "Gamasa",
+"daily": 9
+},
+{
+"slug": "faiyum",
+"name": "Faiyum",
+"daily": 24
+},
+{
+"slug": "rous",
+"name": "Rous",
+"daily": 20
+},
+{
+"slug": "edwah",
+"name": "Edwah",
+"daily": 20
+},
+{
+"slug": "nasiriyah",
+"name": "Nasiriyah",
+"daily": 20
+},
+{
+"slug": "sila",
+"name": "Sila",
+"daily": 20
+},
+{
+"slug": "amereyat-fayoum",
+"name": "Amereyat Fayoum",
+"daily": 20
+},
+{
+"slug": "suez",
+"name": "Suez",
+"daily": 20
+},
+{
+"slug": "jenefh",
+"name": "Jenefh",
+"daily": 16
+},
+{
+"slug": "abo-halab",
+"name": "Abo Halab",
+"daily": 14
+},
+{
+"slug": "ganayen",
+"name": "Ganayen",
+"daily": 14
+},
+{
+"slug": "shaloofh",
+"name": "Shaloofh",
+"daily": 14
+},
+{
+"slug": "amer",
+"name": "Amer",
+"daily": 14
+},
+{
+"slug": "64-km",
+"name": "64 Km",
+"daily": 14
+},
+{
+"slug": "agrod-n",
+"name": "Agrod N",
+"daily": 4
+},
+{
+"slug": "jabal-jufra",
+"name": "Jabal Jufra",
+"daily": 4
+},
+{
+"slug": "jabal-obaid",
+"name": "Jabal Obaid",
+"daily": 4
+},
+{
+"slug": "wadi-sail",
+"name": "Wadi Sail",
+"daily": 4
+},
+{
+"slug": "port-said",
+"name": "Port Said",
+"daily": 22
+},
+{
+"slug": "tenh",
+"name": "Tenh",
+"daily": 6
+},
+{
+"slug": "ras-esh",
+"name": "Ras Esh",
+"daily": 6
+},
+{
+"slug": "cap",
+"name": "Cap",
+"daily": 5
+},
+{
+"slug": "raswaa",
+"name": "Raswaa",
+"daily": 4
+},
+{
+"slug": "30th-of-june",
+"name": "30th of June",
+"daily": 4
+},
+{
+"slug": "bir-al-abd",
+"name": "Bir Al Abd",
+"daily": 4
+},
+{
+"slug": "baloza",
+"name": "Baloza",
+"daily": 4
+},
+{
+"slug": "rommana",
+"name": "Rommana",
+"daily": 4
+},
+{
+"slug": "el-salam-north-sinai",
+"name": "El Salam North Sinai",
+"daily": 4
+},
+{
+"slug": "nagila",
+"name": "Nagila",
+"daily": 4
+}
+]

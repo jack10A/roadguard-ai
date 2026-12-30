@@ -1,0 +1,59 @@
+{
+ "stations_with_area": 649,
+ "stations_matched": 90,
+ "segments_assigned_by_station": 3453,
+ "segments_total": 4128,
+ "km_by_region": {
+  "Central": {
+   "latitude_heuristic": 2184.8,
+   "enr_station_area": 1037.7
+  },
+  "East Delta": {
+   "latitude_heuristic": 888.2,
+   "enr_station_area": 1367.4
+  },
+  "West Delta": {
+   "latitude_heuristic": 816.3,
+   "enr_station_area": 1294.7
+  },
+  "Mid Delta": {
+   "latitude_heuristic": 873.2,
+   "enr_station_area": 747.8
+  },
+  "Mid Region": {
+   "latitude_heuristic": 398.0,
+   "enr_station_area": 529.4
+  },
+  "South": {
+   "latitude_heuristic": 1334.0,
+   "enr_station_area": 1517.4
+  }
+ },
+ "predicted_2025": {
+  "Central": 56.5,
+  "East Delta": 31.3,
+  "West Delta": 30.8,
+  "Mid Delta": 33.9,
+  "Mid Region": 17.4,
+  "South": 50.0
+ },
+ "actual_2025": {
+  "Central": 36,
+  "East Delta": 16,
+  "West Delta": 19,
+  "Mid Delta": 41,
+  "Mid Region": 41,
+  "South": 17
+ },
+ "error": {
+  "Central": 20.5,
+  "East Delta": 15.3,
+  "West Delta": 11.8,
+  "Mid Delta": -7.1,
+  "Mid Region": -23.6,
+  "South": 33.0
+ },
+ "spearman": -0.257,
+ "mae": 18.55,
+ "national_scale_error_pct": 29.4
+}

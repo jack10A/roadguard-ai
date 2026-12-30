@@ -1,0 +1,237 @@
+{
+ "segments": 1999,
+ "provenance": {
+  "aadt": {
+   "segments_real": 105,
+   "segments": 1999,
+   "share_real": 0.053
+  },
+  "costs": {
+   "segments_real": 0,
+   "segments": 1999,
+   "share_real": 0.0
+  },
+  "fog_index": {
+   "segments_real": 0,
+   "segments": 1999,
+   "share_real": 0.0
+  },
+  "geometry": {
+   "segments_real": 1999,
+   "segments": 1999,
+   "share_real": 1.0
+  },
+  "highway_class": {
+   "segments_real": 1999,
+   "segments": 1999,
+   "share_real": 1.0
+  },
+  "incidents": {
+   "segments_real": 0,
+   "segments": 1999,
+   "share_real": 0.0
+  },
+  "junction_density": {
+   "segments_real": 0,
+   "segments": 1999,
+   "share_real": 0.0
+  },
+  "lanes": {
+   "segments_real": 999,
+   "segments": 1999,
+   "share_real": 0.5
+  },
+  "lit": {
+   "segments_real": 46,
+   "segments": 1999,
+   "share_real": 0.023
+  },
+  "name": {
+   "segments_real": 1999,
+   "segments": 1999,
+   "share_real": 1.0
+  },
+  "pavement_condition": {
+   "segments_real": 0,
+   "segments": 1999,
+   "share_real": 0.0
+  },
+  "speed_kph": {
+   "segments_real": 773,
+   "segments": 1999,
+   "share_real": 0.387
+  },
+  "surface": {
+   "segments_real": 1087,
+   "segments": 1999,
+   "share_real": 0.544
+  },
+  "truck_share": {
+   "segments_real": 105,
+   "segments": 1999,
+   "share_real": 0.053
+  }
+ },
+ "features": [
+  {
+   "feature": "log_aadt",
+   "field": "traffic volume",
+   "source": "simulated AADT / TfC 2024",
+   "weight": 0.9,
+   "weight_x_sd": 0.636,
+   "leverage_on_ranking": 0.1667
+  },
+  {
+   "feature": "pci_deficit",
+   "field": "pavement condition",
+   "source": "simulated inspection",
+   "weight": 0.6471,
+   "weight_x_sd": 0.084,
+   "leverage_on_ranking": 0.1658
+  },
+  {
+   "feature": "iu_x_junction",
+   "field": "interaction",
+   "source": "derived",
+   "weight": 0.6107,
+   "weight_x_sd": 0.1467,
+   "leverage_on_ranking": 0.1104
+  },
+  {
+   "feature": "backlog_norm",
+   "field": "maintenance history",
+   "source": "simulated orders",
+   "weight": 0.7191,
+   "weight_x_sd": 0.1641,
+   "leverage_on_ranking": 0.0698
+  },
+  {
+   "feature": "fog_index",
+   "field": "weather",
+   "source": "simulated",
+   "weight": 0.3289,
+   "weight_x_sd": 0.0668,
+   "leverage_on_ranking": 0.0297
+  },
+  {
+   "feature": "eb_log_rate",
+   "field": "incident history",
+   "source": "simulated incidents",
+   "weight": 0.2604,
+   "weight_x_sd": 0.0194,
+   "leverage_on_ranking": 0.0235
+  },
+  {
+   "feature": "iu_x_truck",
+   "field": "interaction",
+   "source": "derived",
+   "weight": 0.2609,
+   "weight_x_sd": 0.041,
+   "leverage_on_ranking": 0.0133
+  },
+  {
+   "feature": "junction_norm",
+   "field": "junctions",
+   "source": "simulated",
+   "weight": 0.224,
+   "weight_x_sd": 0.0605,
+   "leverage_on_ranking": 0.0127
+  },
+  {
+   "feature": "interurban",
+   "field": "region",
+   "source": "derived from osm",
+   "weight": -0.218,
+   "weight_x_sd": 0.0817,
+   "leverage_on_ranking": 0.0124
+  },
+  {
+   "feature": "drain_deficit",
+   "field": "drainage",
+   "source": "simulated survey",
+   "weight": 0.1204,
+   "weight_x_sd": 0.0213,
+   "leverage_on_ranking": 0.0048
+  },
+  {
+   "feature": "iu_x_speed",
+   "field": "interaction",
+   "source": "derived",
+   "weight": 0.1261,
+   "weight_x_sd": 0.0387,
+   "leverage_on_ranking": 0.0043
+  },
+  {
+   "feature": "speed_norm",
+   "field": "operating speed",
+   "source": "simulated",
+   "weight": 0.1143,
+   "weight_x_sd": 0.0308,
+   "leverage_on_ranking": 0.0036
+  },
+  {
+   "feature": "truck_share",
+   "field": "vehicle mix",
+   "source": "simulated",
+   "weight": -0.1124,
+   "weight_x_sd": 0.0155,
+   "leverage_on_ranking": 0.0026
+  },
+  {
+   "feature": "light_deficit",
+   "field": "lighting",
+   "source": "simulated survey",
+   "weight": 0.0856,
+   "weight_x_sd": 0.0245,
+   "leverage_on_ranking": 0.0025
+  },
+  {
+   "feature": "serious_share",
+   "field": "incident history",
+   "source": "simulated incidents",
+   "weight": 0.0856,
+   "weight_x_sd": 0.0337,
+   "leverage_on_ranking": 0.0024
+  },
+  {
+   "feature": "curvature",
+   "field": "geometry",
+   "source": "osm geometry",
+   "weight": 0.0768,
+   "weight_x_sd": 0.0039,
+   "leverage_on_ranking": 0.0022
+  },
+  {
+   "feature": "night_inc_share",
+   "field": "incident history",
+   "source": "simulated incidents",
+   "weight": 0.0418,
+   "weight_x_sd": 0.0144,
+   "leverage_on_ranking": 0.0007
+  },
+  {
+   "feature": "iu_x_light",
+   "field": "interaction",
+   "source": "derived",
+   "weight": 0.0432,
+   "weight_x_sd": 0.0144,
+   "leverage_on_ranking": 0.0006
+  },
+  {
+   "feature": "bridge",
+   "field": "geometry",
+   "source": "osm",
+   "weight": 0.0152,
+   "weight_x_sd": 0.0017,
+   "leverage_on_ranking": 0.0001
+  },
+  {
+   "feature": "rain_inc_share",
+   "field": "incident history",
+   "source": "simulated incidents",
+   "weight": 0.0041,
+   "weight_x_sd": 0.0008,
+   "leverage_on_ranking": 0.0
+  }
+ ]
+}

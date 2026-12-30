@@ -1,0 +1,330 @@
+{
+ "seeds": [
+  20261230,
+  20260101,
+  20260704
+ ],
+ "runs": [
+  {
+   "seed": 20261230,
+   "segments": 4128,
+   "network_expected": 311.4,
+   "network_realised": 317,
+   "variants": {
+    "current_practice": {
+     "precision": {
+      "@10": 0.1,
+      "@25": 0.08,
+      "@50": 0.14
+     },
+     "ndcg@25": 0.1942,
+     "spearman": 0.4547,
+     "capture@25": 0.0189,
+     "ci25": [
+      0.0,
+      0.2
+     ]
+    },
+    "crossings_only": {
+     "precision": {
+      "@10": 0.1,
+      "@25": 0.08,
+      "@50": 0.14
+     },
+     "ndcg@25": 0.2011,
+     "spearman": 0.3787,
+     "capture@25": 0.0189,
+     "ci25": [
+      0.0,
+      0.24
+     ]
+    },
+    "model_rate": {
+     "precision": {
+      "@10": 0.1,
+      "@25": 0.24,
+      "@50": 0.34
+     },
+     "ndcg@25": 0.474,
+     "spearman": 0.7817,
+     "capture@25": 0.0662,
+     "ci25": [
+      0.12,
+      0.44
+     ]
+    },
+    "model_count": {
+     "precision": {
+      "@10": 0.5,
+      "@25": 0.68,
+      "@50": 0.68
+     },
+     "ndcg@25": 0.867,
+     "spearman": 0.9358,
+     "capture@25": 0.1104,
+     "ci25": [
+      0.52,
+      0.84
+     ]
+    },
+    "oracle": {
+     "precision": {
+      "@10": 1.0,
+      "@25": 1.0,
+      "@50": 1.0
+     },
+     "ndcg@25": 1.0,
+     "spearman": 1.0,
+     "capture@25": 0.1325
+    }
+   }
+  },
+  {
+   "seed": 20260101,
+   "segments": 4128,
+   "network_expected": 306.8,
+   "network_realised": 298,
+   "variants": {
+    "current_practice": {
+     "precision": {
+      "@10": 0.0,
+      "@25": 0.08,
+      "@50": 0.18
+     },
+     "ndcg@25": 0.1628,
+     "spearman": 0.4243,
+     "capture@25": 0.0168,
+     "ci25": [
+      0.0,
+      0.2
+     ]
+    },
+    "crossings_only": {
+     "precision": {
+      "@10": 0.0,
+      "@25": 0.08,
+      "@50": 0.08
+     },
+     "ndcg@25": 0.1567,
+     "spearman": 0.362,
+     "capture@25": 0.0235,
+     "ci25": [
+      0.0,
+      0.2
+     ]
+    },
+    "model_rate": {
+     "precision": {
+      "@10": 0.2,
+      "@25": 0.2,
+      "@50": 0.32
+     },
+     "ndcg@25": 0.5661,
+     "spearman": 0.7669,
+     "capture@25": 0.057,
+     "ci25": [
+      0.04,
+      0.36
+     ]
+    },
+    "model_count": {
+     "precision": {
+      "@10": 0.4,
+      "@25": 0.56,
+      "@50": 0.66
+     },
+     "ndcg@25": 0.8584,
+     "spearman": 0.9276,
+     "capture@25": 0.104,
+     "ci25": [
+      0.4,
+      0.72
+     ]
+    },
+    "oracle": {
+     "precision": {
+      "@10": 1.0,
+      "@25": 1.0,
+      "@50": 1.0
+     },
+     "ndcg@25": 1.0,
+     "spearman": 1.0,
+     "capture@25": 0.1007
+    }
+   }
+  },
+  {
+   "seed": 20260704,
+   "segments": 4128,
+   "network_expected": 282.4,
+   "network_realised": 271,
+   "variants": {
+    "current_practice": {
+     "precision": {
+      "@10": 0.0,
+      "@25": 0.04,
+      "@50": 0.04
+     },
+     "ndcg@25": 0.2062,
+     "spearman": 0.4199,
+     "capture@25": 0.0074,
+     "ci25": [
+      0.0,
+      0.12
+     ]
+    },
+    "crossings_only": {
+     "precision": {
+      "@10": 0.0,
+      "@25": 0.04,
+      "@50": 0.06
+     },
+     "ndcg@25": 0.2094,
+     "spearman": 0.3529,
+     "capture@25": 0.0074,
+     "ci25": [
+      0.0,
+      0.16
+     ]
+    },
+    "model_rate": {
+     "precision": {
+      "@10": 0.2,
+      "@25": 0.28,
+      "@50": 0.36
+     },
+     "ndcg@25": 0.4871,
+     "spearman": 0.7813,
+     "capture@25": 0.048,
+     "ci25": [
+      0.12,
+      0.48
+     ]
+    },
+    "model_count": {
+     "precision": {
+      "@10": 0.2,
+      "@25": 0.52,
+      "@50": 0.62
+     },
+     "ndcg@25": 0.8016,
+     "spearman": 0.9261,
+     "capture@25": 0.0627,
+     "ci25": [
+      0.36,
+      0.72
+     ]
+    },
+    "oracle": {
+     "precision": {
+      "@10": 1.0,
+      "@25": 1.0,
+      "@50": 1.0
+     },
+     "ndcg@25": 1.0,
+     "spearman": 1.0,
+     "capture@25": 0.0886
+    }
+   }
+  }
+ ],
+ "mean": {
+  "current_practice": {
+   "precision@10": 0.0333,
+   "precision@25": 0.0667,
+   "precision@50": 0.12,
+   "ndcg@25": 0.1877,
+   "spearman": 0.433,
+   "capture@25": 0.0144,
+   "ci25_by_seed": [
+    [
+     0.0,
+     0.2
+    ],
+    [
+     0.0,
+     0.2
+    ],
+    [
+     0.0,
+     0.12
+    ]
+   ]
+  },
+  "crossings_only": {
+   "precision@10": 0.0333,
+   "precision@25": 0.0667,
+   "precision@50": 0.0933,
+   "ndcg@25": 0.1891,
+   "spearman": 0.3645,
+   "capture@25": 0.0166,
+   "ci25_by_seed": [
+    [
+     0.0,
+     0.24
+    ],
+    [
+     0.0,
+     0.2
+    ],
+    [
+     0.0,
+     0.16
+    ]
+   ]
+  },
+  "model_rate": {
+   "precision@10": 0.1667,
+   "precision@25": 0.24,
+   "precision@50": 0.34,
+   "ndcg@25": 0.5091,
+   "spearman": 0.7766,
+   "capture@25": 0.0571,
+   "ci25_by_seed": [
+    [
+     0.12,
+     0.44
+    ],
+    [
+     0.04,
+     0.36
+    ],
+    [
+     0.12,
+     0.48
+    ]
+   ]
+  },
+  "model_count": {
+   "precision@10": 0.3667,
+   "precision@25": 0.5867,
+   "precision@50": 0.6533,
+   "ndcg@25": 0.8423,
+   "spearman": 0.9298,
+   "capture@25": 0.0924,
+   "ci25_by_seed": [
+    [
+     0.52,
+     0.84
+    ],
+    [
+     0.4,
+     0.72
+    ],
+    [
+     0.36,
+     0.72
+    ]
+   ]
+  },
+  "oracle": {
+   "precision@10": 1.0,
+   "precision@25": 1.0,
+   "precision@50": 1.0,
+   "ndcg@25": 1.0,
+   "spearman": 1.0,
+   "capture@25": 0.1073
+  }
+ },
+ "note": "rail: hidden truth is the latent accident rate per train-km times exposure; precision@k is against the true top k by expected accidents"
+}

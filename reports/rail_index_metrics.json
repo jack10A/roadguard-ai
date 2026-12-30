@@ -1,0 +1,70 @@
+{
+ "incidents_placed": 44,
+ "segments_with_incident": 32,
+ "base_rate": 0.00775,
+ "index_classified": {
+  "10": {
+   "hits": 0,
+   "precision": 0.0,
+   "lift": 0.0
+  },
+  "25": {
+   "hits": 0,
+   "precision": 0.0,
+   "lift": 0.0
+  },
+  "50": {
+   "hits": 0,
+   "precision": 0.0,
+   "lift": 0.0
+  },
+  "100": {
+   "hits": 1,
+   "precision": 0.01,
+   "lift": 1.29
+  },
+  "412": {
+   "hits": 2,
+   "precision": 0.0049,
+   "lift": 0.63
+  }
+ },
+ "poisson_cv": {
+  "10": {
+   "hits": 0,
+   "precision": 0.0,
+   "lift": 0.0
+  },
+  "25": {
+   "hits": 0,
+   "precision": 0.0,
+   "lift": 0.0
+  },
+  "50": {
+   "hits": 0,
+   "precision": 0.0,
+   "lift": 0.0
+  },
+  "100": {
+   "hits": 3,
+   "precision": 0.03,
+   "lift": 3.87
+  },
+  "412": {
+   "hits": 6,
+   "precision": 0.0146,
+   "lift": 1.88
+  }
+ },
+ "poisson_coefficients": {
+  "intercept": -2.914,
+  "log1p_crossings": -0.045,
+  "log1p_population": 0.299,
+  "log1p_traffic": 0.038,
+  "log1p_length": -2.941
+ },
+ "severity": {
+  "total_weight": 80.8,
+  "share_of_weight_in_top_decile": 0.042
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "crossings": {
+  "level": 4116,
+  "separated": 526,
+  "segments_with_level": 1040
+ },
+ "distance_to_nearest_level_crossing_km": {
+  "accidents_median": 2.139,
+  "accidents_within_100m": 11.4,
+  "accidents_within_500m": 22.7,
+  "accidents_within_1km": 31.8,
+  "null_median_median": 3.627,
+  "null_median_p05": 2.497,
+  "null_median_p95": 6.064,
+  "p_value_permutation": 0.0,
+  "n_accidents": 44
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "seeds": [
+  20261230,
+  20260101,
+  20260704
+ ],
+ "variants": {
+  "shipped_rate": {
+   "precision@10": 0.1667,
+   "precision@10_range": [
+    0.1,
+    0.2
+   ],
+   "precision@25": 0.2,
+   "precision@25_range": [
+    0.16,
+    0.28
+   ],
+   "precision@50": 0.3533,
+   "precision@50_range": [
+    0.32,
+    0.4
+   ],
+   "precision@25_ci95_by_seed": [
+    [
+     0.04,
+     0.36
+    ],
+    [
+     0.08,
+     0.44
+    ],
+    [
+     0.04,
+     0.32
+    ]
+   ],
+   "ndcg@25": 0.6706,
+   "ndcg@25_range": [
+    0.6395,
+    0.7282
+   ]
+  },
+  "count": {
+   "precision@10": 0.3,
+   "precision@10_range": [
+    0.2,
+    0.4
+   ],
+   "precision@25": 0.2133,
+   "precision@25_range": [
+    0.2,
+    0.24
+   ],
+   "precision@50": 0.3533,
+   "precision@50_range": [
+    0.34,
+    0.38
+   ],
+   "precision@25_ci95_by_seed": [
+    [
+     0.08,
+     0.4
+    ],
+    [
+     0.12,
+     0.44
+    ],
+    [
+     0.08,
+     0.36
+    ]
+   ],
+   "paired_diff_p@25_by_seed": [
+    [
+     -0.08,
+     0.2,
+     0.042
+    ],
+    [
+     -0.12,
+     0.12,
+     -0.004
+    ],
+    [
+     -0.08,
+     0.16,
+     0.041
+    ]
+   ],
+   "wins_vs_rate": 2,
+   "ndcg@25": 0.7176,
+   "ndcg@25_range": [
+    0.6717,
+    0.7674
+   ]
+  },
+  "count_t": {
+   "precision@10": 0.2,
+   "precision@10_range": [
+    0.1,
+    0.3
+   ],
+   "precision@25": 0.2,
+   "precision@25_range": [
+    0.16,
+    0.28
+   ],
+   "precision@50": 0.3067,
+   "precision@50_range": [
+    0.28,
+    0.36
+   ],
+   "precision@25_ci95_by_seed": [
+    [
+     0.0,
+     0.32
+    ],
+    [
+     0.08,
+     0.44
+    ],
+    [
+     0.04,
+     0.36
+    ]
+   ],
+   "ndcg@25": 0.5953,
+   "ndcg@25_range": [
+    0.5939,
+    0.5976
+   ]
+  },
+  "count_eb": {
+   "precision@10": 0.2333,
+   "precision@10_range": [
+    0.1,
+    0.3
+   ],
+   "precision@25": 0.2133,
+   "precision@25_range": [
+    0.16,
+    0.24
+   ],
+   "precision@50": 0.34,
+   "precision@50_range": [
+    0.28,
+    0.44
+   ],
+   "precision@25_ci95_by_seed": [
+    [
+     0.04,
+     0.32
+    ],
+    [
+     0.08,
+     0.44
+    ],
+    [
+     0.12,
+     0.44
+    ]
+   ],
+   "ndcg@25": 0.6581,
+   "ndcg@25_range": [
+    0.633,
+    0.6889
+   ]
+  }
+ },
+ "cv": {
+  "20261230": {
+   "l2": 100.0,
+   "alpha": 0.25,
+   "val_loglik": -6350.83
+  },
+  "20260101": {
+   "l2": 100.0,
+   "alpha": 0.25,
+   "val_loglik": -6417.2
+  },
+  "20260704": {
+   "l2": 100.0,
+   "alpha": 0.1,
+   "val_loglik": -6348.67
+  }
+ },
+ "note": "rank target is expected incidents over the six-month window; shipped_rate is what the app does today (rank by rate)"
+}

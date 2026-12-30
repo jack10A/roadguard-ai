@@ -1,0 +1,27 @@
+{
+ "feature_names": [
+  "eb_log_rate",
+  "serious_share",
+  "night_inc_share",
+  "rain_inc_share",
+  "pci_deficit",
+  "log_aadt",
+  "light_deficit",
+  "curvature",
+  "drain_deficit",
+  "backlog_norm",
+  "bridge",
+  "speed_norm",
+  "truck_share",
+  "junction_norm",
+  "fog_index",
+  "interurban",
+  "iu_x_speed",
+  "iu_x_truck",
+  "iu_x_junction",
+  "iu_x_light"
+ ],
+ "train_rows": 36519,
+ "l2": 6.0,
+ "panel_rows": 47976
+}

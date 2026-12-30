@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="{{ lang }}" dir="{{ dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}RoadGuard AI{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mark">RG</div>
+      <div>
+        <div class="brand-name">RoadGuard AI</div>
+        <div class="brand-sub">{{ t("SAP internship") }}</div>
+      </div>
+    </div>
+    <a class="lang-switch" href="/lang/{{ switch_to }}?next={{ request.path }}" title="{{ switch_label }}">{{ switch_label }}</a>
+    <div class="asset-pick">
+      <span class="asset-label">{{ 'Asset type' if lang != 'ar' else 'نوع الأصل' }}</span>
+      {% if asset_types|length > 1 %}
+      <select onchange="location.href=location.pathname+'?asset='+this.value">
+        {% for a in asset_types %}<option value="{{ a.id }}" {{ 'selected' if a.id == selected_asset else '' }}>{{ a.label }}</option>{% endfor %}
+      </select>
+      {% else %}
+      <span class="asset-value">{{ asset_types[0].label if asset_types else 'Roads' }}</span>
+      {% endif %}
+    </div>
+    <nav class="nav">
+      <a href="/" class="{{ 'active' if request.path == '/' else '' }}"><span class="dot"></span>{{ t('Risk overview') }}</a>
+      <a href="/plan" class="{{ 'active' if request.path.startswith('/plan') else '' }}"><span class="dot"></span>{{ t('Maintenance plan') }}</a>
+      <a href="/orders" class="{{ 'active' if request.path.startswith('/orders') else '' }}"><span class="dot"></span>{{ t('SAP orders') }}</a>
+      <a href="/audit" class="{{ 'active' if request.path.startswith('/audit') else '' }}"><span class="dot"></span>{{ t('Audit trail') }}</a>
+      <a href="/sap/api/v1/$metadata" target="_blank"><span class="dot"></span>{{ t('Mock SAP API') }}</a>
+      <a href="/compare" class="{{ 'active' if request.path.startswith('/compare') else '' }}"><span class="dot"></span>{{ 'Road vs rail' if lang != 'ar' else 'الطرق مقابل السكك' }}</a>
+      <a href="/readiness" class="{{ 'active' if request.path.startswith('/readiness') else '' }}"><span class="dot"></span>{{ t('Data readiness') }}</a>
+      <a href="/about" class="{{ 'active' if request.path.startswith('/about') else '' }}"><span class="dot"></span>{{ t('About the data') }}</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span class="badge sim">{{ t("Simulated data") }}</span>
+      <p style="margin:8px 0 0">{{ t("Road geometry from OpenStreetMap. Every risk signal, incident, cost and crew is synthetic.") }}</p>
+    </div>
+  </aside>
+  <main class="main">
+    {% block content %}{% endblock %}
+    <div class="footer-note">
+      {{ t("RoadGuard AI - decision support prototype for the SAP internship project. The priority index is a percentile of predicted risk inside this simulated network, not an accident probability. Road geometry © OpenStreetMap contributors (ODbL). All operational data is simulated.") }}
+      <a href="/about">{{ t("What is real, what is simulated, and the limits") }}</a>.
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+function toast(msg){
+  const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show');
+  clearTimeout(window._tt); window._tt=setTimeout(()=>t.classList.remove('show'),3200);
+}
+const TIER_COLOR={CRITICAL:'#ff4d5e',HIGH:'#ff9f43',MEDIUM:'#ffd166',LOW:'#31d0aa'};
+</script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

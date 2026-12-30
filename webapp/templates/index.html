@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% block title %}RoadGuard AI - Risk overview{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h1>{% if selected_asset == 'rail' %}{{ 'Rail network risk' if lang != 'ar' else 'مخاطر شبكة السكك' }}{% else %}{{ t('Road network risk') }}{% endif %}</h1>
+    <div class="sub">{% if lang == 'ar' %}{{ kpis.segments }} مقطعاً &middot; {{ kpis.km }} كم &middot; {{ kpis.corridors }} طريقاً &middot; حُسِب <span class="mono" dir="ltr">{{ built_at[:16].replace('T',' ') }}</span>{% else %}{{ kpis.segments }} linear assets &middot; {{ kpis.km }} km &middot; {{ kpis.corridors }} corridors &middot; scored {{ built_at[:16].replace('T',' ') }}{% endif %}</div>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center">
+    <span class="badge sim">{{ t('Simulated') }}</span>
+    <span class="badge ok">{{ t('Model: outcome-calibrated') }}</span>
+  </div>
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi"><div class="label">{{ t('Critical segments') }}</div><div class="value">{{ kpis.critical }}</div>
+    <div class="note">{% if lang == 'ar' %}و{{ kpis.high }} في الفئة العالية{% else %}{{ kpis.high }} more in the high tier{% endif %}</div></div>
+  <div class="kpi"><div class="label">{{ t('Expected incidents / 6 months') }}</div><div class="value">{{ '{:,.0f}'.format(kpis.expected_incidents_6m) }}</div>
+    <div class="note">{{ t('model estimate across the network') }}</div></div>
+  <div class="kpi"><div class="label">{{ t('Segments with data gaps') }}</div><div class="value">{{ kpis.missing_data }}</div>
+    <div class="note">{{ t('missing or stale surveys') }}</div></div>
+  <div class="kpi"><div class="label">{{ t('Mean confidence') }}</div><div class="value">{{ '%.2f'|format(kpis.avg_confidence) }}</div>
+    <div class="note">{{ t('completeness and freshness') }}</div></div>
+  {% if selected_asset == 'rail' %}
+  <div class="kpi"><div class="label">{{ 'Level crossings in the network' if lang != 'ar' else 'مزلقانات في الشبكة' }}</div>
+    <div class="value">{{ rail_crossings }}</div>
+    <div class="note">{{ 'counted from OSM nodes within 120 m' if lang != 'ar' else 'معدودة من عقد OSM داخل ١٢٠ م' }}</div></div>
+  {% else %}
+  <div class="kpi"><div class="label">{{ t('3 stars or better (iRAP-style)') }}</div><div class="value">{{ irap_summary.share_3_star_or_better }}%</div>
+    <div class="note">{% if lang == 'ar' %}{{ kpis.segments }} مقطعاً تم تقييمه{% else %}{{ kpis.segments }} segments rated{% endif %}</div></div>
+  {% endif %}
+</div>
+
+<div class="grid-2">
+  <div class="card">
+    <div class="card-head"><h2>{{ t('Risk map') }}</h2><span class="dim" style="font-size:12px">{{ t('click a segment for evidence') }}</span></div>
+    <div class="map-wrap">
+      <div id="map"></div>
+      <div class="legend">
+        <span><i style="background:#ff4d5e"></i>{{ t('Critical') }}</span>
+        <span><i style="background:#ff9f43"></i>{{ t('High') }}</span>
+        <span><i style="background:#ffd166"></i>{{ t('Medium') }}</span>
+        <span><i style="background:#31d0aa"></i>{{ t('Low') }}</span>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>{{ t('Top priority now') }}</h2><a href="/plan" style="font-size:12.5px">{{ t('build a plan') }} {{ '\u2190' if lang == 'ar' else '\u2192' }}</a></div>
+    <table>
+      <thead><tr><th>#</th><th>{{ t('Segment') }}</th><th>{{ t('Corridor') }}</th><th class="num">{{ t('Score') }}</th></tr></thead>
+      <tbody>
+      {% for r in rows[:12] %}
+        <tr onclick="location.href='/segment/{{ r.segment_id }}'" style="cursor:pointer">
+          <td class="dim num">{{ r.rank }}</td>
+          <td><a href="/segment/{{ r.segment_id }}">{{ r.segment_id }}</a></td>
+          <td>{{ r.name }}</td>
+          <td class="num"><span class="pill {{ r.tier }}">{{ r.score|round(0)|int }}</span></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-top:16px">
+  <div class="card-head">
+    <h2>{{ t('Ranked segments') }}</h2>
+    <div style="display:flex;gap:6px">
+      <button class="btn ghost" data-filter="ALL" onclick="filterRows('ALL',this)">{{ t('All') }}</button>
+      <button class="btn ghost" data-filter="CRITICAL" onclick="filterRows('CRITICAL',this)">{{ t('Critical') }}</button>
+      <button class="btn ghost" data-filter="HIGH" onclick="filterRows('HIGH',this)">{{ t('High') }}</button>
+      <button class="btn ghost" data-filter="MEDIUM" onclick="filterRows('MEDIUM',this)">{{ t('Medium') }}</button>
+      <button class="btn ghost" data-filter="LOW" onclick="filterRows('LOW',this)">{{ t('Low') }}</button>
+    </div>
+  </div>
+  <table id="ranked">
+    <thead><tr>
+      <th>#</th><th>{{ t('Segment') }}</th><th>{{ t('Corridor') }}</th><th>{{ t('District') }}</th><th class="num">{{ t('Score') }}</th><th>{{ t('Tier') }}</th>
+      <th class="num">{{ t('Incidents 12m') }}</th><th class="num">{{ t('Predicted 6m') }}</th><th class="num">{{ t('iRAP') }}</th><th class="num">{{ t('Conf.') }}</th><th>{{ t('Data') }}</th><th></th>
+    </tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr data-tier="{{ r.tier }}">
+        <td class="dim num">{{ r.rank }}</td>
+        <td class="mono">{% if r.asset == 'rail' %}<a href="/rail/{{ r.segment_id }}">{{ r.segment_id }}</a>{% else %}{{ r.segment_id }}{% endif %}</td>
+        <td>{{ r.name }}</td>
+        <td class="muted">{{ r.district }}</td>
+        <td class="num score">{{ r.score|round(0)|int }}</td>
+        <td><span class="pill {{ r.tier }}">{{ r.tier }}</span></td>
+        <td class="num">{{ r.inc_12m }}</td>
+        <td class="num">{{ '%.2f'|format(r.pred_incidents_6m) }}</td>
+        <td class="num" title="iRAP-style star rating (vehicle occupants)">{% if r.stars is not none %}{{ '★' * r.stars }}<span class="dim">{{ '☆' * (5 - r.stars) }}</span>{% else %}<span class="dim">-</span>{% endif %}</td>
+        <td class="num">{{ '%.2f'|format(r.confidence) }}</td>
+        <td>{% if r.missing_data %}<span class="flag">{{ t('gaps') }}</span>{% else %}<span class="dim">{{ t('complete') }}</span>{% endif %}</td>
+        <td><a href="/segment/{{ r.segment_id }}">{{ t('open') }}</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <div class="empty">{% if lang == 'ar' %}يُعرض أعلى ٦٠ مقطعاً خطراً من {{ kpis.segments }}. استخدم الخريطة أو الواجهة البرمجية للشبكة كاملة.{% else %}Showing the 60 highest-risk segments of {{ kpis.segments }}. Use the map or the API for the full network.{% endif %}</div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const MAP_DATA = {{ map_data|tojson }};
+const map = L.map('map', {zoomControl:true, attributionControl:true}).setView([30.045, 31.245], 12);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution:'&copy; OpenStreetMap contributors', maxZoom:19
+}).addTo(map);
+const layers = L.featureGroup().addTo(map);
+MAP_DATA.forEach(s => {
+  if (!s.geom || s.geom.length < 2) return;
+  const line = L.polyline(s.geom, {color: TIER_COLOR[s.tier], weight: 4, opacity: .85});
+  line.bindPopup(`<b>${s.id}</b> &middot; ${s.name}<br>priority ${Math.round(s.score)}/100 &middot; ${s.inc} incidents / 12m<br><a href="/segment/${s.id}">open evidence</a>`);
+  line.on('mouseover', e => e.target.setStyle({weight:7, opacity:1}));
+  line.on('mouseout', e => e.target.setStyle({weight:4, opacity:.85}));
+  layers.addLayer(line);
+});
+map.fitBounds(layers.getBounds(), {padding:[18,18]});
+function filterRows(tier, btn){
+  document.querySelectorAll('#ranked tbody tr').forEach(tr => {
+    tr.style.display = (tier === 'ALL' || tr.dataset.tier === tier) ? '' : 'none';
+  });
+  document.querySelectorAll('[data-filter]').forEach(b => b.classList.remove('primary'));
+  btn.classList.add('primary');
+}
+</script>
+{% endblock %}

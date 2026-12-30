@@ -1,0 +1,61 @@
+date,place_en,place_ar,note,precision_class,latitude,longitude,segment_id,source
+2014-03-24,Giza,الجيزة,"minibus hit at crossing, 6 injured",exact,29.985189599999998,31.2064403,EGR-1121,https://www.maspero.eg/egypt/2014/03/24/251072/
+2014-04-10,Sharqia,الشرقية,"train derailed, 4 killed/injured",unplaced,,,,https://www.maspero.eg/egypt/2014/04/10/254866/
+2014,Dishna,دشنا,train hit vehicle at Dishna crossing,exact,26.12405615,32.46263845,EGR-0437,https://www.almasryalyoum.com/news/details/424013
+2014-07-08,Alexandria,الإسكندرية,"train hit microbus, 1 killed 4 injured",village,31.1931779,29.9056304,EGR-3390,https://www.maspero.eg/egypt/2014/07/08/258315/
+2014,Imbaba,إمبابة,"locomotive hit bus at Imbaba crossing, 9 injured",exact,30.073452600000003,31.227462199999998,EGR-1740,https://gate.ahram.org.eg/daily/News/11133/38/271893/
+2015-03-06,Darb El-Hag,درب الحاج,"train hit school bus, 7 children killed 24 injured",station_only,30.1713938,31.5420243,EGR-4027,https://www.bbc.com/arabic/middleeast/2015/03/150306_egypt_collision_7_killed
+2016-01-31,Ayyat,العياط,"train hit vehicle at Ayyat crossing, 7 killed",exact,29.6203237,31.25086015,EGR-0824,https://www.almasryalyoum.com/news/details/884519
+2016-04-16,Aswan,أسوان,"train hit taxi at Aswan crossing, 8 killed",exact,23.99537425,32.9109281,EGR-0717,https://www.dw.com/ar/a-19192729
+2016-09-07,Ayyat,العياط,"derailment at Kobri El-Bleida, 5 killed 27 injured",village,29.620682820996837,31.25616358233717,EGR-4098,https://ar.wikipedia.org/wiki/قائمة_حوادث_سكك_حديد_مصر
+2017-04-02,Qena,قنا,"train hit truck at El-Sawahleya crossing, 4 killed",exact,26.16329335,32.72699135,EGR-4061,https://www.almasryalyoum.com/news/details/1111264
+2017-06-03,Matrouh,مطروح,"train hit car at Matrouh crossing, 2 killed",unplaced,,,,https://www.youm7.com/story/2017/6/3/3267481
+2017-08-11,Khorshid,خورشيد,"rear-end collision near Khorshid, 41 killed 132 injured",unplaced,,,,https://www.youm7.com/story/2017/8/11/3362938
+2017-08-31,Al-Hadra,الحضرة,"train hit car at Hadra crossing, 1 killed",exact,31.21322255,29.9179299,EGR-1980,https://ar.wikipedia.org/wiki/قائمة_حوادث_سكك_حديد_مصر
+2018-02-28,Kom Hamada,كوم حمادة,"freight and passenger train collision, 12 killed 39 injured",village,30.758324634741687,30.69810555496661,EGR-0709,https://arabic.cnn.com/middle-east/2018/02/28/egypt-train-accident
+2018-11-28,Tafahna El-Azab,تفهنا العزب,"agricultural tractor at Tafahna El-Azab crossing, 4 killed",unplaced,,,,https://www.masrawy.com/news/news_egypt/details/2018/11/28/1470072/
+2018,Zagazig,الزقازيق,"car hit by Zagazig-Tanta train, driver killed",village,30.5829633,31.5047149,EGR-1531,https://auto.ahram.org.eg/News/61228.aspx
+2019-02-27,Ramses Station,محطة رمسيس,"train hit buffer stop and caught fire, 28 killed 52 injured",station_only,30.0629995,31.2462331,EGR-1716,https://ar.wikipedia.org/wiki/قائمة_حوادث_سكك_حديد_مصر
+2019-02-27,Alamein,العلمين,"train hit pickup on Alamein line, 1 killed 6 injured",village,30.82728862420339,28.94720972366158,EGR-0860,https://www.youm7.com/story/2019/2/27/4156059
+2019-10-02,Rashid,رشيد,"train hit car at Rashid, Beheira, 3 killed",village,31.4071127,30.4189876,EGR-3228,https://www.youm7.com/story/2019/10/2/4441994
+2019-10-29,Luxor,الأقصر,"train hit car at Badran crossing, 5 killed 4 injured",exact,25.6338679,32.5969025,EGR-0755,https://www.youm7.com/story/2019/10/29/4479938
+2019-12-20,Mit Ghamr,ميت غمر,"El-Soufi crossing, 9 killed",exact,30.7167403,31.271075449999998,EGR-1697,https://www.youm7.com/story/2019/12/20/4554582
+2020-01-05,Aswan,أسوان,car entered closed crossing on Cairo-Aswan line,exact,23.99537425,32.9109281,EGR-0717,https://www.youm7.com/story/2020/1/5/
+2020,Hosh Issa,حوش عيسى,"train hit car at Hosh Issa, Beheira, 2 killed",village,30.790897,30.2847754,EGR-2703,https://www.elwatannews.com/news/details/4741086
+2020-12-12,El-Khoy,الخوى,"tow truck entered Aswan crossing, driver killed",unplaced,,,,https://akhbarelyom.com/news/newdetails/3191839/1/
+2021-02-03,Fazara,فزارة,"train hit truck at Fazara crossing, Asyut, 3 killed",exact,31.38034305,30.4318803,EGR-2098,https://gate.ahram.org.eg/News/2571483.aspx
+2021-03-26,Tahta,طهطا,"rear-end collision, Sohag, 32 killed 108 injured",village,26.7722911,31.502546,EGR-0829,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt
+2021-04-15,Minya al-Qamh,منية القمح,"derailment, 15 injured",unplaced,,,,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt
+2021-04-18,Toukh,طوخ,"derailment, 23 killed 139 injured",village,30.353475554203634,31.197545079114132,EGR-1041,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt
+2021-07-02,Asyut,أسيوط,"train hit half-truck, driver killed",village,27.1830944,31.1851852,EGR-0750,https://www.masrawy.com/news/news_egypt/details/2021/7/2/2049662/
+2022-06-17,Mallawi,ملوي,four people struck at crossing east of station,unplaced,,,,https://ar.wikipedia.org/wiki/قائمة_حوادث_سكك_حديد_مصر
+2022,Faqous,فاقوس,"train hit microbus at Faqous, 3 killed",village,30.7252667,31.7970143,EGR-0696,https://gate.ahram.org.eg/News/3681791.aspx
+2022-09-02,Sharqia,الشرقية,"train hit car at crossing, 2 killed 10 injured",unplaced,,,,https://www.youm7.com/story/2022/9/2/
+2022,Baltan,بلتان,"two people struck at Baltan crossing, Qalyubia",unplaced,,,,https://www.elwatannews.com/news/details/6065992
+2022,El-Qased,القاصد,"person entered El-Qased crossing, Tanta",unplaced,,,,https://www.almasryalyoum.com/news/details/2521748
+2023-01-11,Luxor,الأقصر,woman struck at Luxor crossing,exact,25.6338679,32.5969025,EGR-0755,https://www.youm7.com/story/2023/1/11/
+2023-02-08,Qena,قنا,person struck at Qena crossing,exact,26.16329335,32.72699135,EGR-4061,https://www.youm7.com/story/2023/2/8/
+2023-03-07,Qalyub,قليوب,"train hit end of track at platform, 4 killed 23 injured",village,30.181471816318638,31.20644147407364,EGR-1645,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt
+2023-06-02,Abu El-Matamir,أبو المطامير,"train hit tuk-tuk, Beheira, 6 killed",village,30.8345334,30.1000285,EGR-2402,https://www.youm7.com/story/2023/6/2/
+2023-09-10,Minya,المنيا,three struck at Minya crossing,exact,28.096606700000002,30.7525416,EGR-0516,https://www.youm7.com/story/2023/9/10/
+2023,El-Khatara,الخطارة,"person struck at El-Khatara crossing, Aswan",exact,24.272152300000002,32.8942151,EGR-0979,https://www.alnaharegypt.com/print~973753
+2023,Daraw,دراو,man struck at Daraw crossing,exact,24.4054325,32.9271565,EGR-1038,https://www.akhbarmsr.news/41682
+2023,Zagazig,الزقازيق,car and Ismailia train collision,village,30.5829633,31.5047149,EGR-1531,https://www.alnaharegypt.com/995193
+2024-08-21,Borg El Arab,برج العرب,"trailer entered Borg El Arab crossing, 2 killed 3 injured",exact,30.896066349999998,29.5815186,EGR-2647,https://www.youm7.com/story/2024/8/21/
+2024-09-14,Zagazig,الزقازيق,"two passenger trains collided at block 5, 4 killed 49 injured",village,30.5829633,31.5047149,EGR-1531,"https://english.ahram.org.eg/NewsContentP/1/531826/Egypt/Three-killed,--injured-after-two-trains-collided-i.aspx"
+2024-10-13,Minya,المنيا,"collision near Maqousa crossing, 2 killed 21 injured",exact,28.096606700000002,30.7525416,EGR-0516,https://www.almasryalyoum.com/news/details/3281659
+2024,North Sinai,شمال سيناء,"train hit car at North Sinai crossing, 1 killed",unplaced,,,,https://ahlmasrnews.com/news/cases-news/13366003/
+2025-02-09,Alamein,العلمين,"train hit tricycle at Alamein crossing, 2 killed",village,30.82728862420339,28.94720972366158,EGR-0860,https://www.youm7.com/story/2025/2/9/
+2025-03-13,Ismailia,الإسماعيلية,"train hit minibus at unauthorised crossing, 8 killed",exact,30.58862375,32.27257045,EGR-1158,https://apnews.com/article/train-crash-mini-bus-egypt-ismailia-1783ca2f52495b39d2c7adbef68c0ce7
+2025-05-13,Beheira,البحيرة,tractor driver killed at Beheira crossing,unplaced,,,,https://www.masrawy.com/news/news_regions/details/2025/5/13/2786661/
+2025,El-Dabaa,الضبعة,"train and vehicle collision at El-Dabaa, Matrouh",village,31.027671472775154,28.444220919044437,EGR-0879,https://gate.ahram.org.eg/News/5166873.aspx
+2025,Faw,فاو,"young man struck at Faw crossing, Qena",unplaced,,,,https://www.elbalad.news/6575717
+2025-08-30,Matrouh,مطروح,"passenger train derailed, 3 killed 94 injured",unplaced,,,,https://www.bbc.com/news/articles/c627yqd3zwpo
+2026,Toukh,طوخ,student struck near El-Sanaye crossing,exact,30.32857445,31.2018628,EGR-1040,https://www.youm7.com/story/2026/12/28/
+2026,Nagaa El-Khotba,نجع الخطبة,"person struck at Nagaa El-Khotba crossing, Luxor",exact,25.6338679,32.5969025,EGR-0755,https://www.egypttelegraph.com/article/252684/
+2026-06-12,Suez,السويس,"car hit by train, Suez",village,29.9801127,32.5412151,EGR-1621,https://www.maspero.eg/accidents/2026/06/12/962350/
+2026,El-Shaloufa,الشلوفة,"train accident at El-Shaloufa crossing, Suez",unplaced,,,,https://gate.ahram.org.eg/News/5671799.aspx
+2026,Abu Sweir,أبوصوير,"two killed at Abu Sweir crossing, Ismailia",unplaced,,,,https://www.vetogate.com/5652742
+2026,Bani Qura,بني قرة,"person struck at Bani Qura crossing, Asyut",exact,27.42252325,30.84914175,EGR-0938,https://www.elbalad.news/6872150
+2026,El-Zamlouty,الزمّلوطي,plasterer struck at El-Zamlouty crossing,unplaced,,,,https://www.almasryalyoum.com/news/details/4168829
+2026-11-08,Ayyat,العياط,"rear-end collision, 7 killed 125 injured",village,29.620682820996837,31.25616358233717,EGR-4098,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Egypt

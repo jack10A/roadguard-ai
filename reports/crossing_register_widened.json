@@ -1,0 +1,15 @@
+{
+ "crossings": 2916,
+ "formal": 703,
+ "informal": 2213,
+ "accidents": {
+  "n": 43,
+  "median_km_before": 0.0,
+  "median_km_after": 0.616,
+  "within_100m_before": 22,
+  "within_100m_after": 6,
+  "within_1km_before": 27,
+  "within_1km_after": 30,
+  "moved_from_far_to_near": 6
+ }
+}

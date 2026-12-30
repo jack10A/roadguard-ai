@@ -1,0 +1,142 @@
+{
+ "class_counts": {
+  "exact": 22,
+  "unplaced": 17,
+  "village": 19,
+  "station_only": 2
+ },
+ "placed": 43,
+ "moved_out_of_station_only": 41,
+ "proximity": [
+  {
+   "label": "station only (before)",
+   "n": 2,
+   "median_km": 4.795,
+   "within_100m_pct": 0.0,
+   "within_1km_pct": 0.0
+  },
+  {
+   "label": "village or landmark",
+   "n": 19,
+   "median_km": 3.217,
+   "within_100m_pct": 0.0,
+   "within_1km_pct": 26.3
+  },
+  {
+   "label": "named crossing (placed AT a crossing: circular)",
+   "n": 22,
+   "median_km": 0.0,
+   "within_100m_pct": 100.0,
+   "within_1km_pct": 100.0
+  },
+  {
+   "label": "all placed",
+   "n": 43,
+   "median_km": 0.0,
+   "within_100m_pct": 51.2,
+   "within_1km_pct": 62.8
+  },
+  {
+   "label": "exact + between-stations",
+   "n": 22,
+   "median_km": 0.0,
+   "within_100m_pct": 100.0,
+   "within_1km_pct": 100.0
+  }
+ ],
+ "metrics": {
+  "all": {
+   "segments": 34,
+   "base_rate": 0.00824,
+   "at_k": {
+    "10": {
+     "hits": 0,
+     "precision": 0.0,
+     "lift": 0.0
+    },
+    "25": {
+     "hits": 0,
+     "precision": 0.0,
+     "lift": 0.0
+    },
+    "50": {
+     "hits": 1,
+     "precision": 0.02,
+     "lift": 2.43
+    },
+    "100": {
+     "hits": 2,
+     "precision": 0.02,
+     "lift": 2.43
+    },
+    "412": {
+     "hits": 6,
+     "precision": 0.0146,
+     "lift": 1.77
+    }
+   }
+  },
+  "better": {
+   "segments": 17,
+   "base_rate": 0.00412,
+   "at_k": {
+    "10": {
+     "hits": 0,
+     "precision": 0.0,
+     "lift": 0.0
+    },
+    "25": {
+     "hits": 0,
+     "precision": 0.0,
+     "lift": 0.0
+    },
+    "50": {
+     "hits": 0,
+     "precision": 0.0,
+     "lift": 0.0
+    },
+    "100": {
+     "hits": 0,
+     "precision": 0.0,
+     "lift": 0.0
+    },
+    "412": {
+     "hits": 2,
+     "precision": 0.0049,
+     "lift": 1.18
+    }
+   }
+  },
+  "wider": {
+   "segments": 32,
+   "base_rate": 0.00775,
+   "at_k": {
+    "10": {
+     "hits": 0,
+     "precision": 0.0,
+     "lift": 0.0
+    },
+    "25": {
+     "hits": 0,
+     "precision": 0.0,
+     "lift": 0.0
+    },
+    "50": {
+     "hits": 1,
+     "precision": 0.02,
+     "lift": 2.58
+    },
+    "100": {
+     "hits": 2,
+     "precision": 0.02,
+     "lift": 2.58
+    },
+    "412": {
+     "hits": 6,
+     "precision": 0.0146,
+     "lift": 1.88
+    }
+   }
+  }
+ }
+}
