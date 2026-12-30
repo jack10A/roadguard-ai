@@ -1,13 +1,18 @@
 # RoadGuard AI
 
-[![Live demo](https://img.shields.io/badge/demo-live-brightgreen?style=flat-square)](https://roadguard-ai-ggnt.onrender.com)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen?style=flat-square)](https://jackroadguard.pythonanywhere.com/)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat-square)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-53%20passing-brightgreen?style=flat-square)](tests/test_roadguard.py)
 [![Python](https://img.shields.io/badge/python-3.11-blue?style=flat-square)](requirements.txt)
 
-**Live demo: <https://roadguard-ai-ggnt.onrender.com>** - the whole app, running on a free
-instance. It sleeps when idle, so the first request can take up to a minute to wake it. It runs
-with no SAP key, so the SAP order read shows the mock; everything else is the real build.
+**Live demo: <https://jackroadguard.pythonanywhere.com/>** - the whole app, always on, no sign-in.
+It runs with no SAP key, so the SAP order read shows the mock there; everything else is the real
+build.
+
+**Second deployment: <https://roadguard-ai-ggnt.onrender.com>** - this one carries the live SAP
+sandbox read on the orders page. It sits on a free instance that sleeps when idle, so the first
+request can take a couple of minutes to wake and a phone may give up before it does; reload if it
+does not open.
 
 Road risk intelligence for SAP maintenance planning, on the **national Egyptian road
 network**. RoadGuard scores every road segment, explains why with numbers it can point at,
